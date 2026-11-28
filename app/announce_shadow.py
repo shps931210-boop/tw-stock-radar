@@ -1,5 +1,6 @@
-"""公告後股價反應：通過事前登記門檻的規則（R2 月營收、Q1 季報）只做「影子紀錄」（2026-11-20）。
+"""公告後股價反應：通過事前登記門檻的規則（R2 月營收、Q1 季報、G2 營業利益率）只做「影子紀錄」（2026-11-20）。
 
+- 規則：R2 月營收、Q1 季報獲利驚喜、G2 季報營業利益率提升（11/28 加入）。
 - 訊號日收盤後封存名單到 history/predictions/announce/{訊號日}.json，已經存在就不覆寫（不得事後修改預測）。
 - 到期後用同一套成交規則（隔天開盤買、到期日開盤賣、扣成本）對帳 0050，寫 history/predictions/announce/results.json。
 - 不影響正式選股或買賣計畫；要升級必須有足夠的前瞻結果，並經使用者同意。
@@ -14,12 +15,13 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+from . import announce2_study as A2
 from . import announce_study as A
 from . import config, db
 from . import pit_backtest as pb
 
 DIR = config.ROOT / "history" / "predictions" / "announce"
-RULES = {"R2": A.NAMES["R2"], "Q1": A.NAMES["Q1"]}
+RULES = {"R2": A.NAMES["R2"], "Q1": A.NAMES["Q1"], "G2": A2.NAMES["G2"]}  # G2：11/28 第二輪通過（docs/result_announce2_1128.md）
 MIN_SEALED_TO_JUDGE = 5
 
 
@@ -54,7 +56,7 @@ def due_today(days: list[str]) -> dict:
 
 
 def _exit_index(dates: list[str], rule: str, i_sig: int) -> int | None:
-    if rule == "Q1":
+    if rule in ("Q1", "G2"):
         j = i_sig + 1 + A.HOLD
     else:
         nm = pd.Period(dates[i_sig][:7], "M") + 1
@@ -71,7 +73,7 @@ def seal(D: dict, due: dict, out: Path = DIR) -> list[str]:
         return []
     rec = {"schema_version": 1, "signal_date": sig, "generated_at": config.now().isoformat(timespec="seconds"),
            "status": "shadow", "prereg": "docs/prereg_announce_1120.md", "study": "history/backtest/announce.json",
-           "trade": "訊號日收盤後封存，隔一個交易日開盤買，等權 10 檔；R2 持有到下個月訊號日的隔天開盤，Q1 持有 20 個交易日；扣成本＋滑價 0.2%",
+           "trade": "訊號日收盤後封存，隔一個交易日開盤買，等權 10 檔；R2 持有到下個月訊號日的隔天開盤，Q1、G2 持有 20 個交易日；扣成本＋滑價 0.2%",
            "rules": {}}
     if "R2" in due:
         P = A.monthly_picks(D, A.surge_table(D["rev"]), pd.Period(due["R2"], "M"), i)
@@ -79,6 +81,9 @@ def seal(D: dict, due: dict, out: Path = DIR) -> list[str]:
     if "Q1" in due:
         P = A.quarterly_picks(D, A.sue_table(D["fin"]), due["Q1"], i)
         rec["rules"]["Q1"] = {"name": RULES["Q1"], "period": due["Q1"], "picks": P["Q1"], "universe": P["universe"]}
+        if D.get("fin_m") is not None:
+            G = A.quarterly_picks(D, A2.margin_table(D["fin_m"], "operating_income"), due["Q1"], i)
+            rec["rules"]["G2"] = {"name": RULES["G2"], "period": due["Q1"], "picks": G["Q1"], "universe": G["universe"]}
     out.mkdir(parents=True, exist_ok=True)
     f.write_text(json.dumps(rec, ensure_ascii=False, indent=1), "utf-8")
     return list(rec["rules"])
@@ -121,6 +126,8 @@ def main(dbname: str = "stocks.db") -> dict:
     if not due and not have:
         return {"sealed": [], "note": "今天不是訊號日，也還沒有封存紀錄"}
     D = A.load(dbname)
+    with db.connect(dbname) as con:
+        D["fin_m"] = db.read(con, "SELECT stock_id, period, revenue, operating_income FROM financials")
     sealed = seal(D, due) if due and D["dates"][-1] == days[-1] else []
     res = score(D)
     return {"due": due, "sealed": sealed, "summary": res["summary"]}

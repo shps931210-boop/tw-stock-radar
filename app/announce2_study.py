@@ -83,7 +83,9 @@ def monthly(D: dict, idx: pd.Series) -> list[dict]:
         row = {"ym": str(ym), "signal": dates[i], "M2": A.hold(D, m2, a, b) | {"picks": m2}}
         up = regime_up(D, idx, i)
         bench = D["bo"].iloc[b] / D["bo"].iloc[a] - 1
-        if up:
+        if up and not np.isfinite(bench):
+            row["W1"] = {}                               # 0050 當天沒有開盤價（2025-06 分割），和 announce_study.hold 一樣跳過
+        elif up:
             net = float(bench - (0 if prev_0050 else COST_0050))
             row["W1"] = {"net": net, "bench": float(bench), "excess": net - float(bench), "n": 1, "big_loss": 0.0, "in_0050": True}
             prev_0050 = True
