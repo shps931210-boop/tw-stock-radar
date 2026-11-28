@@ -76,3 +76,28 @@ class Shadow(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Round2(unittest.TestCase):
+    def test_margin_table_yoy_points(self):
+        from app import announce2_study as A2
+        per = [f"{y}-Q{q}" for y in (2024, 2025) for q in (1, 2, 3, 4)]
+        fin = pd.DataFrame({"stock_id": "1101", "period": per, "revenue": [100.0] * 8,
+                            "operating_income": [10.0] * 4 + [12.0, 10.0, 8.0, 10.0]})
+        M = A2.margin_table(fin, "operating_income")
+        self.assertAlmostEqual(M.loc["2025-Q1", "1101"], 2.0)    # 12% − 10%
+        self.assertAlmostEqual(M.loc["2025-Q3", "1101"], -2.0)
+        self.assertTrue(np.isnan(M.loc["2024-Q4", "1101"]))        # 沒有去年同季
+
+    def test_high_table_needs_history(self):
+        from app import announce2_study as A2
+        ym = pd.period_range("2025-01", "2025-12", freq="M")
+        rev = pd.DataFrame({"stock_id": "1101", "ym": [str(p) for p in ym], "revenue": [100.0] * 11 + [120.0]})
+        H = A2.high_table(rev)
+        self.assertAlmostEqual(H.loc[pd.Period("2025-12", "M"), "1101"], 0.2)
+        self.assertTrue(np.isnan(H.loc[pd.Period("2025-06", "M"), "1101"]))
+
+    def test_shadow_scores_g2_like_q1(self):
+        D = _D()
+        self.assertEqual(sh._exit_index(D["dates"], "G2", 2), sh._exit_index(D["dates"], "Q1", 2))
+        self.assertIn("G2", sh.RULES)
