@@ -101,3 +101,24 @@ class Round2(unittest.TestCase):
         D = _D()
         self.assertEqual(sh._exit_index(D["dates"], "G2", 2), sh._exit_index(D["dates"], "Q1", 2))
         self.assertIn("G2", sh.RULES)
+
+
+class Round4(unittest.TestCase):
+    def test_turn_table_only_loss_to_profit(self):
+        from app import announce4_study as A4
+        per = [f"{y}-Q{q}" for y in (2024, 2025) for q in (1, 2, 3, 4)]
+        fin = pd.DataFrame({"stock_id": "1101", "period": per, "eps": [-1.0, 0.5, -0.2, 0.0, 0.8, 0.6, -0.1, 0.3]})
+        T = A4.turn_table(fin)
+        self.assertAlmostEqual(T.loc["2025-Q1", "1101"], 1.8)       # −1.0 → 0.8
+        self.assertTrue(np.isnan(T.loc["2025-Q2", "1101"]))          # 去年同季已經賺錢
+        self.assertTrue(np.isnan(T.loc["2025-Q3", "1101"]))          # 這一季還是虧
+        self.assertAlmostEqual(T.loc["2025-Q4", "1101"], 0.3)        # 0 → 0.3
+
+    def test_streak_needs_six_months(self):
+        from app import announce4_study as A4
+        ym = pd.period_range("2024-01", "2025-12", freq="M")
+        rev = pd.DataFrame({"stock_id": "1101", "ym": [str(p) for p in ym], "revenue": [100.0] * 12 + [110.0] * 12})
+        S = A4.streak_table(rev)
+        self.assertTrue(np.isnan(S.loc[pd.Period("2025-05", "M"), "1101"]))
+        self.assertEqual(S.loc[pd.Period("2025-06", "M"), "1101"], 6)
+        self.assertIn("E1", sh.RULES)

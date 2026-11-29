@@ -1,6 +1,6 @@
 """公告後股價反應：通過事前登記門檻的規則（R2 月營收、Q1 季報、G2 營業利益率）只做「影子紀錄」（2026-11-20）。
 
-- 規則：R2 月營收、Q1 季報獲利驚喜、G2 季報營業利益率提升（11/28 加入）。
+- 規則：R2 月營收、Q1 季報獲利驚喜、G2 季報營業利益率提升（11/28 加入）、E1 季報虧轉盈（11/29 加入）。
 - 訊號日收盤後封存名單到 history/predictions/announce/{訊號日}.json，已經存在就不覆寫（不得事後修改預測）。
 - 到期後用同一套成交規則（隔天開盤買、到期日開盤賣、扣成本）對帳 0050，寫 history/predictions/announce/results.json。
 - 不影響正式選股或買賣計畫；要升級必須有足夠的前瞻結果，並經使用者同意。
@@ -16,12 +16,13 @@ import numpy as np
 import pandas as pd
 
 from . import announce2_study as A2
+from . import announce4_study as A4
 from . import announce_study as A
 from . import config, db
 from . import pit_backtest as pb
 
 DIR = config.ROOT / "history" / "predictions" / "announce"
-RULES = {"R2": A.NAMES["R2"], "Q1": A.NAMES["Q1"], "G2": A2.NAMES["G2"]}  # G2：11/28 第二輪通過（docs/result_announce2_1128.md）
+RULES = {"R2": A.NAMES["R2"], "Q1": A.NAMES["Q1"], "G2": A2.NAMES["G2"], "E1": A4.NAMES["E1"]}  # G2：11/28 通過（docs/result_announce2_1128.md）；E1：11/29 通過（docs/result_announce4_1129.md）
 MIN_SEALED_TO_JUDGE = 5
 
 
@@ -56,7 +57,7 @@ def due_today(days: list[str]) -> dict:
 
 
 def _exit_index(dates: list[str], rule: str, i_sig: int) -> int | None:
-    if rule in ("Q1", "G2"):
+    if rule in ("Q1", "G2", "E1"):
         j = i_sig + 1 + A.HOLD
     else:
         nm = pd.Period(dates[i_sig][:7], "M") + 1
@@ -73,7 +74,7 @@ def seal(D: dict, due: dict, out: Path = DIR) -> list[str]:
         return []
     rec = {"schema_version": 1, "signal_date": sig, "generated_at": config.now().isoformat(timespec="seconds"),
            "status": "shadow", "prereg": "docs/prereg_announce_1120.md", "study": "history/backtest/announce.json",
-           "trade": "訊號日收盤後封存，隔一個交易日開盤買，等權 10 檔；R2 持有到下個月訊號日的隔天開盤，Q1、G2 持有 20 個交易日；扣成本＋滑價 0.2%",
+           "trade": "訊號日收盤後封存，隔一個交易日開盤買，等權 10 檔；R2 持有到下個月訊號日的隔天開盤，Q1、G2、E1 持有 20 個交易日；扣成本＋滑價 0.2%",
            "rules": {}}
     if "R2" in due:
         P = A.monthly_picks(D, A.surge_table(D["rev"]), pd.Period(due["R2"], "M"), i)
@@ -84,6 +85,8 @@ def seal(D: dict, due: dict, out: Path = DIR) -> list[str]:
         if D.get("fin_m") is not None:
             G = A.quarterly_picks(D, A2.margin_table(D["fin_m"], "operating_income"), due["Q1"], i)
             rec["rules"]["G2"] = {"name": RULES["G2"], "period": due["Q1"], "picks": G["Q1"], "universe": G["universe"]}
+        T = A.quarterly_picks(D, A4.turn_table(D["fin"]), due["Q1"], i)
+        rec["rules"]["E1"] = {"name": RULES["E1"], "period": due["Q1"], "picks": T["Q1"], "universe": T["universe"]}
     out.mkdir(parents=True, exist_ok=True)
     f.write_text(json.dumps(rec, ensure_ascii=False, indent=1), "utf-8")
     return list(rec["rules"])
