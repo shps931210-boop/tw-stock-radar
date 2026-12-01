@@ -1,0 +1,1332 @@
+{
+ "schema_version": 1,
+ "signal_date": "2026-11-02",
+ "horizon": 20,
+ "entry": "2026-11-03",
+ "exit": "2026-12-01",
+ "bench_0050": -5.37,
+ "taiex": -8.46,
+ "taiex_window": [
+  "2026-11-02",
+  "2026-11-30"
+ ],
+ "bench_0050_close": -6.92,
+ "cost_pct": 0.585,
+ "rule": "訊號日收盤後封存，隔一個交易日開盤買，第 h 個交易日後開盤賣（還原除權息），扣成本 0.585%。0050 同一段期間（開盤到開盤）；加權指數只有收盤價，用訊號日收盤到出場前一天收盤，並附上 0050 同一段收盤口徑，兩者才能互相比較。買不到的不算進平均。",
+ "created_at": "2026-12-01T15:23:24",
+ "shadow": {
+  "file": "2026-11-02.json",
+  "generated_at": "2026-11-02T15:35:16",
+  "model_hash": "57beb6f1f2",
+  "model_version": "2026-10-31-57beb6f1f2",
+  "on_time": true,
+  "n": 746,
+  "models": {
+   "v21": {
+    "name": "V21（正式模型的分數）",
+    "ic": -0.025,
+    "ic_n": 745,
+    "stocks": [
+     {
+      "id": "2451",
+      "name": "創見",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -12.23,
+      "net": -12.82,
+      "excess": -7.45,
+      "pred": 88.5,
+      "rank": 1
+     },
+     {
+      "id": "2605",
+      "name": "新興",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -11.1,
+      "net": -11.68,
+      "excess": -6.31,
+      "pred": 80.5,
+      "rank": 2
+     },
+     {
+      "id": "2615",
+      "name": "萬海",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -18.66,
+      "net": -19.25,
+      "excess": -13.88,
+      "pred": 78.2,
+      "rank": 3
+     },
+     {
+      "id": "2851",
+      "name": "中再保",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -14.51,
+      "net": -15.09,
+      "excess": -9.73,
+      "pred": 77.1,
+      "rank": 4
+     },
+     {
+      "id": "2059",
+      "name": "川湖",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -15.66,
+      "net": -16.25,
+      "excess": -10.88,
+      "pred": 76.0,
+      "rank": 5
+     },
+     {
+      "id": "5386",
+      "name": "青雲",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -37.53,
+      "net": -38.11,
+      "excess": -32.75,
+      "pred": 74.8,
+      "rank": 6
+     },
+     {
+      "id": "2637",
+      "name": "慧洋-KY",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -11.8,
+      "net": -12.38,
+      "excess": -7.02,
+      "pred": 74.6,
+      "rank": 7
+     },
+     {
+      "id": "4967",
+      "name": "十銓",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -11.11,
+      "net": -11.7,
+      "excess": -6.33,
+      "pred": 74.3,
+      "rank": 8
+     },
+     {
+      "id": "5515",
+      "name": "建國",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -14.05,
+      "net": -14.64,
+      "excess": -9.27,
+      "pred": 73.7,
+      "rank": 9
+     },
+     {
+      "id": "6651",
+      "name": "全宇昕",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -1.92,
+      "net": -2.51,
+      "excess": 2.86,
+      "pred": 73.7,
+      "rank": 10
+     }
+    ],
+    "n": 10,
+    "filled": 10,
+    "unfilled": [],
+    "stale": [],
+    "mean_net": -15.44,
+    "up_hit": 0.0,
+    "beat_0050": 10.0,
+    "mean_excess": -10.08,
+    "big_loss": 90.0,
+    "worst": [
+     {
+      "id": "5386",
+      "name": "青雲",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -37.53,
+      "net": -38.11,
+      "excess": -32.75,
+      "pred": 74.8,
+      "rank": 6
+     },
+     {
+      "id": "2615",
+      "name": "萬海",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -18.66,
+      "net": -19.25,
+      "excess": -13.88,
+      "pred": 78.2,
+      "rank": 3
+     },
+     {
+      "id": "2059",
+      "name": "川湖",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -15.66,
+      "net": -16.25,
+      "excess": -10.88,
+      "pred": 76.0,
+      "rank": 5
+     }
+    ]
+   },
+   "ridge": {
+    "name": "Ridge（候選）",
+    "ic": 0.205,
+    "ic_n": 745,
+    "stocks": [
+     {
+      "id": "6669",
+      "name": "緯穎",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -3.92,
+      "net": -4.51,
+      "excess": 0.86,
+      "pred": 0.5915,
+      "rank": 1
+     },
+     {
+      "id": "2855",
+      "name": "統一證",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -11.93,
+      "net": -12.52,
+      "excess": -7.15,
+      "pred": 0.5787,
+      "rank": 2
+     },
+     {
+      "id": "2545",
+      "name": "皇翔",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -5.79,
+      "net": -6.38,
+      "excess": -1.01,
+      "pred": 0.5737,
+      "rank": 3
+     },
+     {
+      "id": "2636",
+      "name": "台驊控股",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -1.0,
+      "net": -1.58,
+      "excess": 3.79,
+      "pred": 0.5708,
+      "rank": 4
+     },
+     {
+      "id": "3231",
+      "name": "緯創",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -7.78,
+      "net": -8.36,
+      "excess": -3.0,
+      "pred": 0.5686,
+      "rank": 5
+     },
+     {
+      "id": "2897",
+      "name": "王道銀行",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -6.48,
+      "net": -7.07,
+      "excess": -1.7,
+      "pred": 0.5664,
+      "rank": 6
+     },
+     {
+      "id": "2376",
+      "name": "技嘉",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -20.72,
+      "net": -21.3,
+      "excess": -15.93,
+      "pred": 0.5649,
+      "rank": 7
+     },
+     {
+      "id": "3260",
+      "name": "威剛",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -15.57,
+      "net": -16.15,
+      "excess": -10.79,
+      "pred": 0.5603,
+      "rank": 8
+     },
+     {
+      "id": "2451",
+      "name": "創見",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -12.23,
+      "net": -12.82,
+      "excess": -7.45,
+      "pred": 0.5597,
+      "rank": 9
+     },
+     {
+      "id": "2607",
+      "name": "榮運",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -6.83,
+      "net": -7.41,
+      "excess": -2.05,
+      "pred": 0.5593,
+      "rank": 10
+     }
+    ],
+    "n": 10,
+    "filled": 10,
+    "unfilled": [],
+    "stale": [],
+    "mean_net": -9.81,
+    "up_hit": 0.0,
+    "beat_0050": 20.0,
+    "mean_excess": -4.44,
+    "big_loss": 40.0,
+    "worst": [
+     {
+      "id": "2376",
+      "name": "技嘉",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -20.72,
+      "net": -21.3,
+      "excess": -15.93,
+      "pred": 0.5649,
+      "rank": 7
+     },
+     {
+      "id": "3260",
+      "name": "威剛",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -15.57,
+      "net": -16.15,
+      "excess": -10.79,
+      "pred": 0.5603,
+      "rank": 8
+     },
+     {
+      "id": "2451",
+      "name": "創見",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -12.23,
+      "net": -12.82,
+      "excess": -7.45,
+      "pred": 0.5597,
+      "rank": 9
+     }
+    ]
+   },
+   "lgbm": {
+    "name": "LightGBM（候選）",
+    "ic": 0.095,
+    "ic_n": 745,
+    "stocks": [
+     {
+      "id": "6182",
+      "name": "合晶",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -24.48,
+      "net": -25.07,
+      "excess": -19.7,
+      "pred": 0.6148,
+      "rank": 1
+     },
+     {
+      "id": "6274",
+      "name": "台燿",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -30.04,
+      "net": -30.63,
+      "excess": -25.26,
+      "pred": 0.6101,
+      "rank": 2
+     },
+     {
+      "id": "3026",
+      "name": "禾伸堂",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -35.77,
+      "net": -36.36,
+      "excess": -30.99,
+      "pred": 0.5999,
+      "rank": 3
+     },
+     {
+      "id": "6669",
+      "name": "緯穎",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -3.92,
+      "net": -4.51,
+      "excess": 0.86,
+      "pred": 0.5924,
+      "rank": 4
+     },
+     {
+      "id": "8996",
+      "name": "高力",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -25.25,
+      "net": -25.84,
+      "excess": -20.47,
+      "pred": 0.5834,
+      "rank": 5
+     },
+     {
+      "id": "2855",
+      "name": "統一證",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -11.93,
+      "net": -12.52,
+      "excess": -7.15,
+      "pred": 0.5818,
+      "rank": 6
+     },
+     {
+      "id": "3532",
+      "name": "台勝科",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -40.97,
+      "net": -41.55,
+      "excess": -36.19,
+      "pred": 0.5777,
+      "rank": 7
+     },
+     {
+      "id": "1558",
+      "name": "伸興",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -4.23,
+      "net": -4.82,
+      "excess": 0.55,
+      "pred": 0.5743,
+      "rank": 8
+     },
+     {
+      "id": "8358",
+      "name": "金居",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -25.86,
+      "net": -26.45,
+      "excess": -21.08,
+      "pred": 0.573,
+      "rank": 9
+     },
+     {
+      "id": "6515",
+      "name": "穎崴",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -15.26,
+      "net": -15.85,
+      "excess": -10.48,
+      "pred": 0.5683,
+      "rank": 10
+     }
+    ],
+    "n": 10,
+    "filled": 10,
+    "unfilled": [],
+    "stale": [],
+    "mean_net": -22.36,
+    "up_hit": 0.0,
+    "beat_0050": 20.0,
+    "mean_excess": -16.99,
+    "big_loss": 80.0,
+    "worst": [
+     {
+      "id": "3532",
+      "name": "台勝科",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -40.97,
+      "net": -41.55,
+      "excess": -36.19,
+      "pred": 0.5777,
+      "rank": 7
+     },
+     {
+      "id": "3026",
+      "name": "禾伸堂",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -35.77,
+      "net": -36.36,
+      "excess": -30.99,
+      "pred": 0.5999,
+      "rank": 3
+     },
+     {
+      "id": "6274",
+      "name": "台燿",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -30.04,
+      "net": -30.63,
+      "excess": -25.26,
+      "pred": 0.6101,
+      "rank": 2
+     }
+    ]
+   }
+  },
+  "eligible": true,
+  "excluded_why": null
+ },
+ "academic": {
+  "file": "2026-11-02.json",
+  "generated_at": "2026-11-02T15:35:37",
+  "on_time": true,
+  "eligible": false,
+  "excluded_why": "沒有記錄行情資料日，無法確認用的是訊號日資料",
+  "rule": "0.75×均衡型分數百分位＋0.25×MSURGE 百分位；沒有 MSURGE 的股票給中位數",
+  "overlap": 3,
+  "lists": {
+   "balanced": {
+    "name": "均衡型原始前 10 名（同一天）",
+    "stocks": [
+     {
+      "id": "3006",
+      "name": "晶豪科",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -20.2,
+      "net": -20.78,
+      "excess": -15.42,
+      "rank": 1,
+      "score": 90.7
+     },
+     {
+      "id": "2451",
+      "name": "創見",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -12.23,
+      "net": -12.82,
+      "excess": -7.45,
+      "rank": 2,
+      "score": 88.6
+     },
+     {
+      "id": "2605",
+      "name": "新興",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -11.1,
+      "net": -11.68,
+      "excess": -6.31,
+      "rank": 3,
+      "score": 80.4
+     },
+     {
+      "id": "2615",
+      "name": "萬海",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -18.66,
+      "net": -19.25,
+      "excess": -13.88,
+      "rank": 4,
+      "score": 78.1
+     },
+     {
+      "id": "2851",
+      "name": "中再保",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -14.51,
+      "net": -15.09,
+      "excess": -9.73,
+      "rank": 5,
+      "score": 77.2
+     },
+     {
+      "id": "2059",
+      "name": "川湖",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -15.66,
+      "net": -16.25,
+      "excess": -10.88,
+      "rank": 6,
+      "score": 75.9
+     },
+     {
+      "id": "4967",
+      "name": "十銓",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -11.11,
+      "net": -11.7,
+      "excess": -6.33,
+      "rank": 7,
+      "score": 75.4
+     },
+     {
+      "id": "5386",
+      "name": "青雲",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -37.53,
+      "net": -38.11,
+      "excess": -32.75,
+      "rank": 8,
+      "score": 74.8
+     },
+     {
+      "id": "2637",
+      "name": "慧洋-KY",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -11.8,
+      "net": -12.38,
+      "excess": -7.02,
+      "rank": 9,
+      "score": 74.7
+     },
+     {
+      "id": "5515",
+      "name": "建國",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -14.05,
+      "net": -14.64,
+      "excess": -9.27,
+      "rank": 10,
+      "score": 73.6
+     }
+    ],
+    "n": 10,
+    "filled": 10,
+    "unfilled": [],
+    "stale": [],
+    "mean_net": -17.27,
+    "up_hit": 0.0,
+    "beat_0050": 0.0,
+    "mean_excess": -11.9,
+    "big_loss": 100.0,
+    "worst": [
+     {
+      "id": "5386",
+      "name": "青雲",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -37.53,
+      "net": -38.11,
+      "excess": -32.75,
+      "rank": 8,
+      "score": 74.8
+     },
+     {
+      "id": "3006",
+      "name": "晶豪科",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -20.2,
+      "net": -20.78,
+      "excess": -15.42,
+      "rank": 1,
+      "score": 90.7
+     },
+     {
+      "id": "2615",
+      "name": "萬海",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -18.66,
+      "net": -19.25,
+      "excess": -13.88,
+      "rank": 4,
+      "score": 78.1
+     }
+    ]
+   },
+   "balanced_msurge": {
+    "name": "均衡型＋月營收驚喜（學術候選，影子）",
+    "stocks": [
+     {
+      "id": "2615",
+      "name": "萬海",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -18.66,
+      "net": -19.25,
+      "excess": -13.88,
+      "rank": 1,
+      "score": 78.1
+     },
+     {
+      "id": "3081",
+      "name": "聯亞",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -27.11,
+      "net": -27.7,
+      "excess": -22.33,
+      "rank": 2,
+      "score": 72.2
+     },
+     {
+      "id": "3006",
+      "name": "晶豪科",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -20.2,
+      "net": -20.78,
+      "excess": -15.42,
+      "rank": 3,
+      "score": 90.7
+     },
+     {
+      "id": "4973",
+      "name": "廣穎",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -18.6,
+      "net": -19.19,
+      "excess": -13.82,
+      "rank": 4,
+      "score": 69.9
+     },
+     {
+      "id": "3356",
+      "name": "奇偶",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -19.72,
+      "net": -20.3,
+      "excess": -14.94,
+      "rank": 5,
+      "score": 69.9
+     },
+     {
+      "id": "2605",
+      "name": "新興",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -11.1,
+      "net": -11.68,
+      "excess": -6.31,
+      "rank": 6,
+      "score": 80.4
+     },
+     {
+      "id": "2360",
+      "name": "致茂",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -21.58,
+      "net": -22.17,
+      "excess": -16.8,
+      "rank": 7,
+      "score": 68.4
+     },
+     {
+      "id": "8299",
+      "name": "群聯",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": 4.1,
+      "net": 3.51,
+      "excess": 8.88,
+      "rank": 8,
+      "score": 71.4
+     },
+     {
+      "id": "6187",
+      "name": "萬潤",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -31.0,
+      "net": -31.59,
+      "excess": -26.22,
+      "rank": 9,
+      "score": 70.4
+     },
+     {
+      "id": "3624",
+      "name": "光頡",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -17.7,
+      "net": -18.28,
+      "excess": -12.91,
+      "rank": 10,
+      "score": 68.3
+     }
+    ],
+    "n": 10,
+    "filled": 10,
+    "unfilled": [],
+    "stale": [],
+    "mean_net": -18.74,
+    "up_hit": 10.0,
+    "beat_0050": 10.0,
+    "mean_excess": -13.38,
+    "big_loss": 90.0,
+    "worst": [
+     {
+      "id": "6187",
+      "name": "萬潤",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -31.0,
+      "net": -31.59,
+      "excess": -26.22,
+      "rank": 9,
+      "score": 70.4
+     },
+     {
+      "id": "3081",
+      "name": "聯亞",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -27.11,
+      "net": -27.7,
+      "excess": -22.33,
+      "rank": 2,
+      "score": 72.2
+     },
+     {
+      "id": "2360",
+      "name": "致茂",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -21.58,
+      "net": -22.17,
+      "excess": -16.8,
+      "rank": 7,
+      "score": 68.4
+     }
+    ]
+   }
+  },
+  "ic_V": 0.088,
+  "ic_E": -0.216
+ },
+ "official": {
+  "file": "2026-11-02.json",
+  "generated_at": "2026-11-02T15:33:19",
+  "model_version": "v1.1",
+  "model_hash": "ce1e61207b30",
+  "on_time": true,
+  "eligible": true,
+  "excluded_why": null,
+  "list_kind": "正式精選",
+  "modes": {
+   "stable": {
+    "name": "穩健型",
+    "stocks": [
+     {
+      "id": "2851",
+      "name": "中再保",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -14.51,
+      "net": -15.09,
+      "excess": -9.73,
+      "rank": 1,
+      "score": 83.3
+     },
+     {
+      "id": "2605",
+      "name": "新興",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -11.1,
+      "net": -11.68,
+      "excess": -6.31,
+      "rank": 2,
+      "score": 81.5
+     },
+     {
+      "id": "2615",
+      "name": "萬海",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -18.66,
+      "net": -19.25,
+      "excess": -13.88,
+      "rank": 3,
+      "score": 79.8
+     },
+     {
+      "id": "2637",
+      "name": "慧洋-KY",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -11.8,
+      "net": -12.38,
+      "excess": -7.02,
+      "rank": 4,
+      "score": 77.0
+     },
+     {
+      "id": "2006",
+      "name": "東和鋼鐵",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -10.98,
+      "net": -11.56,
+      "excess": -6.2,
+      "rank": 5,
+      "score": 72.9
+     },
+     {
+      "id": "2027",
+      "name": "大成鋼",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -9.82,
+      "net": -10.4,
+      "excess": -5.04,
+      "rank": 6,
+      "score": 71.5
+     },
+     {
+      "id": "6532",
+      "name": "瑞耘",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -22.53,
+      "net": -23.12,
+      "excess": -17.75,
+      "rank": 7,
+      "score": 71.2
+     },
+     {
+      "id": "2330",
+      "name": "台積電",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -1.3,
+      "net": -1.89,
+      "excess": 3.48,
+      "rank": 8,
+      "score": 71.1
+     },
+     {
+      "id": "2606",
+      "name": "裕民",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -9.41,
+      "net": -9.99,
+      "excess": -4.63,
+      "rank": 9,
+      "score": 71.0
+     },
+     {
+      "id": "2603",
+      "name": "長榮",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -7.34,
+      "net": -7.92,
+      "excess": -2.56,
+      "rank": 10,
+      "score": 70.9
+     }
+    ],
+    "n": 10,
+    "filled": 10,
+    "unfilled": [],
+    "stale": [],
+    "mean_net": -12.33,
+    "up_hit": 0.0,
+    "beat_0050": 10.0,
+    "mean_excess": -6.96,
+    "big_loss": 70.0,
+    "worst": [
+     {
+      "id": "6532",
+      "name": "瑞耘",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -22.53,
+      "net": -23.12,
+      "excess": -17.75,
+      "rank": 7,
+      "score": 71.2
+     },
+     {
+      "id": "2615",
+      "name": "萬海",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -18.66,
+      "net": -19.25,
+      "excess": -13.88,
+      "rank": 3,
+      "score": 79.8
+     },
+     {
+      "id": "2851",
+      "name": "中再保",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -14.51,
+      "net": -15.09,
+      "excess": -9.73,
+      "rank": 1,
+      "score": 83.3
+     }
+    ]
+   },
+   "balanced": {
+    "name": "均衡型",
+    "stocks": [
+     {
+      "id": "3006",
+      "name": "晶豪科",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -20.2,
+      "net": -20.78,
+      "excess": -15.42,
+      "rank": 1,
+      "score": 90.7
+     },
+     {
+      "id": "2451",
+      "name": "創見",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -12.23,
+      "net": -12.82,
+      "excess": -7.45,
+      "rank": 2,
+      "score": 88.6
+     },
+     {
+      "id": "2605",
+      "name": "新興",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -11.1,
+      "net": -11.68,
+      "excess": -6.31,
+      "rank": 3,
+      "score": 80.4
+     },
+     {
+      "id": "2615",
+      "name": "萬海",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -18.66,
+      "net": -19.25,
+      "excess": -13.88,
+      "rank": 4,
+      "score": 78.1
+     },
+     {
+      "id": "2851",
+      "name": "中再保",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -14.51,
+      "net": -15.09,
+      "excess": -9.73,
+      "rank": 5,
+      "score": 77.2
+     },
+     {
+      "id": "2059",
+      "name": "川湖",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -15.66,
+      "net": -16.25,
+      "excess": -10.88,
+      "rank": 6,
+      "score": 75.9
+     },
+     {
+      "id": "4967",
+      "name": "十銓",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -11.11,
+      "net": -11.7,
+      "excess": -6.33,
+      "rank": 7,
+      "score": 75.4
+     },
+     {
+      "id": "5386",
+      "name": "青雲",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -37.53,
+      "net": -38.11,
+      "excess": -32.75,
+      "rank": 8,
+      "score": 74.8
+     },
+     {
+      "id": "2637",
+      "name": "慧洋-KY",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -11.8,
+      "net": -12.38,
+      "excess": -7.02,
+      "rank": 9,
+      "score": 74.7
+     },
+     {
+      "id": "2855",
+      "name": "統一證",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -11.93,
+      "net": -12.52,
+      "excess": -7.15,
+      "rank": 10,
+      "score": 72.8
+     }
+    ],
+    "n": 10,
+    "filled": 10,
+    "unfilled": [],
+    "stale": [],
+    "mean_net": -17.06,
+    "up_hit": 0.0,
+    "beat_0050": 0.0,
+    "mean_excess": -11.69,
+    "big_loss": 100.0,
+    "worst": [
+     {
+      "id": "5386",
+      "name": "青雲",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -37.53,
+      "net": -38.11,
+      "excess": -32.75,
+      "rank": 8,
+      "score": 74.8
+     },
+     {
+      "id": "3006",
+      "name": "晶豪科",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -20.2,
+      "net": -20.78,
+      "excess": -15.42,
+      "rank": 1,
+      "score": 90.7
+     },
+     {
+      "id": "2615",
+      "name": "萬海",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -18.66,
+      "net": -19.25,
+      "excess": -13.88,
+      "rank": 4,
+      "score": 78.1
+     }
+    ]
+   },
+   "aggressive": {
+    "name": "積極型",
+    "stocks": [
+     {
+      "id": "2305",
+      "name": "全友",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -29.04,
+      "net": -29.62,
+      "excess": -24.25,
+      "rank": 1,
+      "score": 85.0
+     },
+     {
+      "id": "3498",
+      "name": "陽程",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -32.52,
+      "net": -33.11,
+      "excess": -27.74,
+      "rank": 2,
+      "score": 84.5
+     },
+     {
+      "id": "3167",
+      "name": "大量",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -27.58,
+      "net": -28.16,
+      "excess": -22.8,
+      "rank": 3,
+      "score": 83.3
+     },
+     {
+      "id": "4967",
+      "name": "十銓",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -11.11,
+      "net": -11.7,
+      "excess": -6.33,
+      "rank": 4,
+      "score": 82.9
+     },
+     {
+      "id": "2855",
+      "name": "統一證",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -11.93,
+      "net": -12.52,
+      "excess": -7.15,
+      "rank": 5,
+      "score": 82.0
+     },
+     {
+      "id": "6834",
+      "name": "天二科技",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -17.99,
+      "net": -18.58,
+      "excess": -13.21,
+      "rank": 6,
+      "score": 81.5
+     },
+     {
+      "id": "3443",
+      "name": "創意",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -16.79,
+      "net": -17.38,
+      "excess": -12.01,
+      "rank": 7,
+      "score": 80.8
+     },
+     {
+      "id": "6173",
+      "name": "信昌電",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -32.92,
+      "net": -33.51,
+      "excess": -28.14,
+      "rank": 8,
+      "score": 80.6
+     },
+     {
+      "id": "6672",
+      "name": "騰輝電子-KY",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -17.67,
+      "net": -18.25,
+      "excess": -12.89,
+      "rank": 9,
+      "score": 80.5
+     },
+     {
+      "id": "3653",
+      "name": "健策",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -8.84,
+      "net": -9.43,
+      "excess": -4.06,
+      "rank": 10,
+      "score": 79.0
+     }
+    ],
+    "n": 10,
+    "filled": 10,
+    "unfilled": [],
+    "stale": [],
+    "mean_net": -21.23,
+    "up_hit": 0.0,
+    "beat_0050": 0.0,
+    "mean_excess": -15.86,
+    "big_loss": 90.0,
+    "worst": [
+     {
+      "id": "6173",
+      "name": "信昌電",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -32.92,
+      "net": -33.51,
+      "excess": -28.14,
+      "rank": 8,
+      "score": 80.6
+     },
+     {
+      "id": "3498",
+      "name": "陽程",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -32.52,
+      "net": -33.11,
+      "excess": -27.74,
+      "rank": 2,
+      "score": 84.5
+     },
+     {
+      "id": "2305",
+      "name": "全友",
+      "status": "ok",
+      "status_text": "正常出場",
+      "ret": -29.04,
+      "net": -29.62,
+      "excess": -24.25,
+      "rank": 1,
+      "score": 85.0
+     }
+    ]
+   }
+  }
+ }
+}
