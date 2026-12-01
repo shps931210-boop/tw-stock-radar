@@ -1087,7 +1087,7 @@ function pickRow(s, k, raw) {
 function homePicks() {
   const M = SNAP.ai_modes, ks = ["stable", "balanced", "aggressive"].filter((k) => M[k]), k = ks.includes(store.get("hmode")) ? store.get("hmode") : "balanced";
   const xs = recRows(k).slice(0, 5);
-  return `<section class="card" id="hpick"><div class="card-h"><h2>AI 今日精選</h2><a href="#/ai" onclick="store.set('aipage',{...store.get('aipage',{}),mode:'${k}'})">完整名單 →</a></div>
+  return `<section class="card" id="hpick"><div class="card-h"><h2>AI 今日精選</h2>${noEdge() ? RESEARCH_PILL : ""}<a href="#/ai" onclick="store.set('aipage',{...store.get('aipage',{}),mode:'${k}'})">完整名單 →</a></div>
     <div class="seg" id="hmode" style="margin-bottom:6px">${ks.map((x) => `<button data-k="${x}" class="${x === k ? "on" : ""}">${esc(M[x].name)}</button>`).join("")}</div>
     <div class="pks">${xs.map((s) => pickRow(s, k)).join("") || `<p class="faint small">${SNAP.rankings_blocked ? "資料不完整，暫停排名" : "目前沒有可排名的股票"}</p>`}</div></section>`;
 }
@@ -1126,7 +1126,7 @@ function pageHome() {
   $("#app").innerHTML = `
     <form class="bigsearch" id="hs"><input id="hq" list="stockList" placeholder="輸入股票代號或名稱，例如 2330 或 台積電" aria-label="搜尋股票"><button class="btn lg">查看分析</button></form>
     <p class="small" id="hsmsg" style="margin:-8px 0 10px" hidden></p>
-    ${homeBuy()}
+    ${noEdge() ? homeAdvice() : homeBuy()}
     <section class="card" id="hmkt"><div class="card-h"><h2>今日大盤</h2><span class="pill ${stale ? "warn" : "s-ok"}">${SNAP.source === "demo" ? "模擬資料" : stale ? "資料待更新" : esc(day) + " 收盤"}</span></div>
       <div class="mk-wrap"><div class="mk-l">
       <div class="mk-top">
@@ -1142,6 +1142,7 @@ function pageHome() {
       <div class="mk-ch"><div class="mk-chh"><span class="small"><b>加權指數走勢</b> <span id="hixc" class="num"></span></span>
         <div class="seg sm" id="ixr">${IXR.map(([k, l]) => `<button data-r="${k}" class="${k === ixRange() ? "on" : ""}">${l}</button>`).join("")}</div></div>
         <div class="chart xs" id="hix" role="img" aria-label="加權指數走勢圖"></div></div></div></section>
+    ${noEdge() ? homeBuy() : ""}
     ${homePicks()}
     ${homeWatch()}`;
   const onMode = (e) => { const b = e.target.closest("button"); if (!b) return; store.set("hmode", b.dataset.k); $("#hpick").outerHTML = homePicks(); $("#hmode").onclick = onMode; };
@@ -4307,6 +4308,29 @@ function quickCard(s, d) {
     <div class="qj-next"><button class="btn sm" data-star="${esc(s.stock_id)}" data-txt="1">${watch()[s.stock_id] ? "★ 已在自選股" : "☆ 加入自選股"}</button><button class="btn sm ghost" data-go="trend">看更多技術面</button><button class="btn sm ghost" data-go="ai">AI 預測紀錄</button>
       <button class="btn sm ghost" data-go="fin" data-to="j-peer">和同業比較</button><a class="btn sm ghost" href="#/alerts">設定提醒</a><a class="btn sm ghost" href="#/portfolio/add/${esc(s.stock_id)}">記一筆交易</a></div></section>`;
 }
+// ---------- 2026-12-01 今天的建議：沒有證據贏 0050 時直接建議以 0050 為主（app/advice.py 算，這裡只顯示） ----------
+const ADV = () => SNAP.advice || null;
+const noEdge = () => { const a = ADV(); return !!a && a.stance !== "picks"; };
+const RESEARCH_PILL = '<span class="pill warn" title="歷史回測和真實到期紀錄都沒有贏 0050">研究用・目前沒有贏 0050 的證據</span>';
+function homeAdvice() {
+  const a = ADV(); if (!a) return "";
+  const e50 = BYID["0050"], bt = a.backtest, fw = a.forward;
+  const btLine = bt ? `<li>${esc(bt.start.slice(0, 4))} 年 ${esc(bt.start.slice(5, 7))} 月到 ${esc(bt.end.slice(0, 4))} 年 ${esc(bt.end.slice(5, 7))} 月的歷史回測，三種模式每月換一次前 ${bt.top} 名：${bt.modes.map((m) => `${esc(m.name)} <b class="num">${pctTxt(m.total)}</b>`).join("、")}；同期 0050 <b class="num">${pctTxt(bt.bench_total)}</b>（已扣成本）。</li>` : "";
+  const fwLine = fw ? `<li>從 ${esc(fw.first)} 開始每天開盤前封存、事後到期的真實預測：已到期 ${fw.batches} 批，前 10 名平均每 20 個交易日比 0050 <b class="num ${signCls(fw.net_excess)}">${pctTxt(fw.net_excess)}</b>（已扣成本）。</li>` : "";
+  const plLine = a.plans && !a.plans.any_passed ? "<li>個股頁「三項條件都符合」「四項條件都符合」這兩個買進結論，回測也都沒有贏 0050。</li>" : "";
+  const rules = (a.rules || []).map((r) => `<li><b>${esc(r.rule)}</b>　${esc(r.name)}：${r.matured ? `已到期 ${r.matured} 批，平均比 0050 <span class="num ${signCls(r.mean_excess)}">${pctTxt(r.mean_excess)}</span>、贏 ${fmtNum(r.beat_share, 0)}% 的批次` : r.sealed ? `已封存 ${r.sealed} 批，還沒到期` : "還沒有封存紀錄"}${r.edge ? '　<span class="pill good">目前有優勢</span>' : r.need ? `<span class="faint">（還差 ${r.need} 批才判斷）</span>` : '<span class="faint">（沒有優勢）</span>'}</li>`).join("");
+  if (a.stance === "picks") return "";
+  return `<section class="card" id="hadv"><div class="card-h"><h2>${esc(a.headline)}</h2>${e50 ? `<span class="faint small num">0050 收盤 ${fmtNum(e50.close, 2)}</span>` : ""}</div>
+    <p style="margin:0 0 6px">這個網站的標準是「可以虧，但不能輸 0050」。照目前的證據，<b>我們的選股沒有贏過 0050</b>，所以主要資金放 0050 比較好；想自己挑股票的話，建議只用一小部分資金。</p>
+    <ul class="small" style="margin:0 0 8px;padding-left:18px">${btLine}${fwLine}${plLine}</ul>
+    <h3 style="margin:10px 0 4px;font-size:15px">正在觀察、還沒證明的規則</h3>
+    <ul class="small" style="margin:0;padding-left:18px">${rules}</ul>
+    <p class="faint small" style="margin:8px 0 0">${esc(a.rule.note)}。0050 長期跟著台灣大型股走，也會跌，不保證賺錢。研究參考，不是投資建議。</p></section>`;
+}
+function vs0050Line() {
+  if (!noEdge()) return "";
+  return `<div class="banner small" style="margin:0 0 10px"><b>和 0050 比：</b>這檔目前沒有證據會贏 0050。想買的話，建議只用小部分資金，主要部位放 0050。</div>`;
+}
 // ---------- 2026-11-18 買賣計畫：能不能買、合理價、進場、出場（app/buyplan.py 算，這裡只顯示） ----------
 const BUYCLS = { buy: "good", wait_price: "", wait_signal: "", watch: "", avoid: "warn", na: "" };
 function swingEvidence() {
@@ -4353,6 +4377,7 @@ function planCard(s, d) {
       "論點失效：連續兩季 EPS 年減，或月營收連續 3 個月年減 10% 以上"] : exitLines(P, s.close);
   return `<section class="card bplan" id="bplan"><div class="card-h"><h2>現在能不能買？</h2>${seg}</div>
     <p class="faint small" style="margin:-4px 0 8px">${esc(s.date)} 收盤後判斷</p>
+    ${vs0050Line()}
     <div class="bp-v"><span class="pill ${BUYCLS[P.key] || ""} lg">${esc(P.label)}</span><span class="num bp-px">${fmtNum(s.close)}</span></div>
     <ul class="bp-why">${(P.why || []).map((w) => `<li>${esc(w)}</li>`).join("")}</ul>
     ${F && s.close && (F.base >= s.close * 2 || F.base <= s.close / 2) ? `<div class="banner warn small" style="margin:0 0 10px"><b>合理價和股價差了一倍以上，請特別小心。</b>${F.base >= s.close * 2 ? "通常代表近四季獲利特別高（例如記憶體、航運、鋼鐵等景氣循環股在獲利高峰），市場預期獲利會下滑，用本益比算的合理價可能嚴重高估。" : "通常代表近四季獲利特別低或剛轉虧為盈，用本益比算的合理價可能嚴重低估。"}</div>` : ""}
@@ -4374,7 +4399,7 @@ function homeBuy() {
   const nWait = SNAP.stocks.filter((s) => s.plan?.buy?.key === "wait_signal").length, ev = swingEvidence();
   const W = Object.keys(watch()).map((id) => BYID[id]).filter(Boolean), out = W.filter((s) => { const P = s.plan?.buy; return P && (P.key === "avoid" || (P.ma60 != null && s.close < P.ma60) || (P.fair?.high != null && s.close >= P.fair.high)); });
   const why = (s) => { const P = s.plan.buy; return P.ma60 != null && s.close < P.ma60 ? "收盤跌破季線" : P.fair?.high != null && s.close >= P.fair.high ? "股價高於樂觀價" : P.label; };
-  return `<section class="card" id="hbuy"><div class="card-h"><h2>今天三項條件都符合的股票</h2><span class="faint small">${esc(SNAP.data_dates?.prices || "")} 收盤後・體質、價格、時機都符合</span></div>
+  return `<section class="card" id="hbuy"><div class="card-h"><h2>今天三項條件都符合的股票</h2>${noEdge() ? RESEARCH_PILL : ""}<span class="faint small">${esc(SNAP.data_dates?.prices || "")} 收盤後・體質、價格、時機都符合</span></div>
     ${L.length ? `<div class="tbl"><table class="wrap"><thead><tr><th>股票</th><th class="r">收盤</th><th class="r">合理價</th><th class="r">停損</th><th>怎麼進場</th></tr></thead><tbody>
       ${L.slice(0, 10).map((s) => { const P = s.plan.buy; return `<tr><td><a href="#/stock/${esc(s.stock_id)}"><b>${esc(s.name)}</b> <span class="faint num">${esc(s.stock_id)}</span></a><br><span class="faint small">AI ${fmtNum(s.ai?.modes?.balanced?.score, 0)} 分・${esc(s.industry || "")}</span></td>
         <td class="r num">${fmtNum(s.close)}</td><td class="r num">${P.fair ? fmtNum(P.fair.base) : "—"}</td><td class="r num">${P.stop != null ? fmtNum(P.stop) : "—"}</td><td class="small">${esc(P.entry || "")}</td></tr>`; }).join("")}</tbody></table></div>
