@@ -1,196 +1,196 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-02T14:10:55",
+ "generated_at": "2026-12-02T19:55:09",
  "source": "history/audit/fair_compare.json（開盤到開盤、扣成本、只算合格批次）",
- "fair_generated_at": "2026-12-02T14:10:54",
+ "fair_generated_at": "2026-12-02T19:54:45",
  "batches": {
-  "h5": 24,
-  "h20": 14
+  "h5": 25,
+  "h20": 15
  },
  "headline": "穩健型、均衡型、積極型目前輸 0050，還沒有達到「可以虧但不能輸 0050」。",
  "modes": {
   "stable": {
    "name": "穩健型",
    "h5": {
-    "n": 24,
+    "n": 25,
     "first": "2026-10-08",
-    "last": "2026-11-23",
-    "mean_excess": -0.72,
-    "beat_share": 45.8,
-    "lose_streak": 5,
-    "beta": 0.68,
-    "alpha": -1.12,
+    "last": "2026-11-24",
+    "mean_excess": -0.82,
+    "beat_share": 44.0,
+    "lose_streak": 6,
+    "beta": 0.69,
+    "alpha": -1.09,
     "up": {
-     "n": 8,
+     "n": 9,
      "excess": -3.29
     },
     "down": {
      "n": 16,
      "excess": 0.57
     },
-    "recent": -3.15,
-    "before": 1.02
+    "recent": -3.1,
+    "before": 0.7
    },
    "h20": {
-    "n": 14,
+    "n": 15,
     "first": "2026-10-12",
-    "last": "2026-11-02",
-    "mean_excess": 1.34,
-    "beat_share": 78.6,
-    "lose_streak": 2,
-    "beta": 0.6,
-    "alpha": -3.57,
+    "last": "2026-11-03",
+    "mean_excess": 1.14,
+    "beat_share": 73.3,
+    "lose_streak": 3,
+    "beta": 0.63,
+    "alpha": -3.12,
     "up": {
      "n": 0,
      "excess": null
     },
     "down": {
-     "n": 14,
-     "excess": 1.34
+     "n": 15,
+     "excess": 1.14
     },
-    "recent": 0.44,
-    "before": 3.6
+    "recent": 0.16,
+    "before": 3.1
    },
    "findings": [
     {
      "level": "bad",
      "code": "lose_0050",
-     "text": "穩健型最近 10 批平均輸 0050 3.15 個百分點（違反「不能輸 0050」）。"
+     "text": "穩健型最近 10 批平均輸 0050 3.10 個百分點（違反「不能輸 0050」）。"
     },
     {
      "level": "warn",
      "code": "low_beta",
-     "text": "穩健型跟大盤同漲同跌的程度只有 0050 的 0.68 倍：大盤跌時贏 0.57、大盤漲時輸 3.29。贏 0050 主要是跌得少，不是選得準。"
+     "text": "穩健型跟大盤同漲同跌的程度只有 0050 的 0.69 倍：大盤跌時贏 0.57、大盤漲時輸 3.29。贏 0050 主要是跌得少，不是選得準。"
     },
     {
      "level": "warn",
      "code": "bad_alpha",
-     "text": "穩健型扣掉大盤影響後，每批平均還差 1.12 個百分點：這是真的選錯股票。"
+     "text": "穩健型扣掉大盤影響後，每批平均還差 1.09 個百分點：這是真的選錯股票。"
     },
     {
      "level": "warn",
      "code": "worse",
-     "text": "穩健型最近 10 批（-3.15）比之前（+1.02）差，沒有進步。"
+     "text": "穩健型最近 10 批（-3.10）比之前（+0.70）差，沒有進步。"
     },
     {
      "level": "warn",
      "code": "streak",
-     "text": "穩健型已經連續 5 批輸 0050。"
+     "text": "穩健型已經連續 6 批輸 0050。"
     }
    ]
   },
   "balanced": {
    "name": "均衡型",
    "h5": {
-    "n": 24,
+    "n": 25,
     "first": "2026-10-08",
-    "last": "2026-11-23",
-    "mean_excess": -1.81,
-    "beat_share": 37.5,
+    "last": "2026-11-24",
+    "mean_excess": -1.55,
+    "beat_share": 40.0,
     "lose_streak": 0,
-    "beta": 1.05,
-    "alpha": -1.75,
+    "beta": 1.1,
+    "alpha": -1.46,
     "up": {
-     "n": 8,
-     "excess": -1.0
+     "n": 9,
+     "excess": -0.37
     },
     "down": {
      "n": 16,
      "excess": -2.21
     },
-    "recent": -3.4,
-    "before": -0.66
+    "recent": -2.45,
+    "before": -0.94
    },
    "h20": {
-    "n": 14,
+    "n": 15,
     "first": "2026-10-12",
-    "last": "2026-11-02",
-    "mean_excess": -8.32,
+    "last": "2026-11-03",
+    "mean_excess": -8.48,
     "beat_share": 0.0,
-    "lose_streak": 14,
-    "beta": 1.0,
-    "alpha": -8.35,
+    "lose_streak": 15,
+    "beta": 0.94,
+    "alpha": -9.19,
     "up": {
      "n": 0,
      "excess": null
     },
     "down": {
-     "n": 14,
-     "excess": -8.32
+     "n": 15,
+     "excess": -8.48
     },
-    "recent": -9.46,
-    "before": -5.46
+    "recent": -10.0,
+    "before": -5.44
    },
    "findings": [
     {
      "level": "bad",
      "code": "lose_0050",
-     "text": "均衡型最近 10 批平均輸 0050 3.40 個百分點（違反「不能輸 0050」）。"
+     "text": "均衡型最近 10 批平均輸 0050 2.45 個百分點（違反「不能輸 0050」）。"
     },
     {
      "level": "warn",
      "code": "bad_alpha",
-     "text": "均衡型扣掉大盤影響後，每批平均還差 1.75 個百分點：這是真的選錯股票。"
+     "text": "均衡型扣掉大盤影響後，每批平均還差 1.46 個百分點：這是真的選錯股票。"
     },
     {
      "level": "warn",
      "code": "worse",
-     "text": "均衡型最近 10 批（-3.40）比之前（-0.66）差，沒有進步。"
+     "text": "均衡型最近 10 批（-2.45）比之前（-0.94）差，沒有進步。"
     },
     {
      "level": "bad",
      "code": "lose_0050_20d",
-     "text": "均衡型 20 日到期 14 批平均輸 0050 8.32 個百分點。"
+     "text": "均衡型 20 日到期 15 批平均輸 0050 8.48 個百分點。"
     }
    ]
   },
   "aggressive": {
    "name": "積極型",
    "h5": {
-    "n": 24,
+    "n": 25,
     "first": "2026-10-08",
-    "last": "2026-11-23",
-    "mean_excess": -5.0,
-    "beat_share": 8.3,
-    "lose_streak": 6,
+    "last": "2026-11-24",
+    "mean_excess": -4.85,
+    "beat_share": 8.0,
+    "lose_streak": 7,
     "beta": 1.31,
-    "alpha": -4.61,
+    "alpha": -4.59,
     "up": {
-     "n": 8,
-     "excess": -2.52
+     "n": 9,
+     "excess": -2.38
     },
     "down": {
      "n": 16,
      "excess": -6.24
     },
-    "recent": -3.93,
-    "before": -5.76
+    "recent": -3.66,
+    "before": -5.64
    },
    "h20": {
-    "n": 14,
+    "n": 15,
     "first": "2026-10-12",
-    "last": "2026-11-02",
-    "mean_excess": -20.0,
+    "last": "2026-11-03",
+    "mean_excess": -19.42,
     "beat_share": 0.0,
-    "lose_streak": 14,
-    "beta": 1.62,
-    "alpha": -12.48,
+    "lose_streak": 15,
+    "beta": 1.67,
+    "alpha": -11.75,
     "up": {
      "n": 0,
      "excess": null
     },
     "down": {
-     "n": 14,
-     "excess": -20.0
+     "n": 15,
+     "excess": -19.42
     },
-    "recent": -20.83,
-    "before": -17.92
+    "recent": -20.31,
+    "before": -17.63
    },
    "findings": [
     {
      "level": "bad",
      "code": "lose_0050",
-     "text": "積極型最近 10 批平均輸 0050 3.93 個百分點（違反「不能輸 0050」）。"
+     "text": "積極型最近 10 批平均輸 0050 3.66 個百分點（違反「不能輸 0050」）。"
     },
     {
      "level": "warn",
@@ -200,17 +200,17 @@
     {
      "level": "warn",
      "code": "bad_alpha",
-     "text": "積極型扣掉大盤影響後，每批平均還差 4.61 個百分點：這是真的選錯股票。"
+     "text": "積極型扣掉大盤影響後，每批平均還差 4.59 個百分點：這是真的選錯股票。"
     },
     {
      "level": "warn",
      "code": "streak",
-     "text": "積極型已經連續 6 批輸 0050。"
+     "text": "積極型已經連續 7 批輸 0050。"
     },
     {
      "level": "bad",
      "code": "lose_0050_20d",
-     "text": "積極型 20 日到期 14 批平均輸 0050 20.00 個百分點。"
+     "text": "積極型 20 日到期 15 批平均輸 0050 19.42 個百分點。"
     }
    ]
   }
@@ -220,7 +220,7 @@
   "rejected": 13,
   "shadow": 9,
   "adopted": 1,
-  "evidence_20d": 14,
+  "evidence_20d": 15,
   "since_last_adopted": 18,
   "findings": [
    {
