@@ -48,14 +48,11 @@ for (const [w, h, dev] of [[1280, 900, "電腦"], [390, 844, "手機"]]) {
     for (const r of ["5D", "1M", "1Y", "3M"]) { await page.click(`#ixr button[data-r="${r}"]`); await page.waitForTimeout(300); sw.push(r + ":" + ((await chartOk("#hix")).ok ? "有圖" : "沒圖")); }
     return [c.ok && sw.every((x) => x.endsWith("有圖")), `${c.kind} ${c.wh}，頂端 ${Math.round(top)}px；${sw.join("，")}`];
   });
-  await check(0, "首頁第一張卡：沒有證據贏 0050 時是「今天的建議」，否則是三項條件都符合的股票", async () => {
-    // 2026-12-01（docs/proposal_0050_default_1201.md）：選股沒有贏 0050 的證據時，第一張卡建議以 0050 為主，選股清單標示研究用
+  await check(0, "今天符合買進條件的股票（首頁第一張卡，附停損停利與可信度）", async () => {
+    // 2026-12-02 使用者：要知道哪些股票現在能買、怎麼進場、什麼時候出場；0050 只當比較
+    const r = await page.$eval("#hbuy", (el) => ({ top: el.getBoundingClientRect().top, txt: el.innerText }));
     const first = await page.$eval("#app section.card", (el) => el.id);
-    const r = await page.$eval(`#${first}`, (el) => ({ top: el.getBoundingClientRect().top, txt: el.innerText }));
-    const buy = await page.$eval("#hbuy", (el) => el.innerText);
-    const ok = first === "hadv" ? /0050/.test(r.txt) && /回測/.test(r.txt) && /研究用/.test(buy)
-      : first === "hbuy" && /可信度|回測/.test(r.txt);
-    return [ok && r.top < h * 0.6 && !/上漲機率/.test(r.txt + buy), `${first}，頂端 ${Math.round(r.top)}px`];
+    return [first === "hbuy" && r.top < h * 0.6 && /可信度/.test(r.txt) && /停損/.test(r.txt) && /和 0050 比|回測/.test(r.txt) && !/上漲機率/.test(r.txt), `頂端 ${Math.round(r.top)}px`];
   });
   await check(5, "AI 數字評分", async () => {
     const xs = await page.$$eval("#hpick .pk-sc b", (bs) => bs.map((b) => ({ t: b.innerText.trim(), fs: parseFloat(getComputedStyle(b).fontSize) })));

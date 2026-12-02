@@ -122,18 +122,54 @@ def score(D: dict, out: Path = DIR) -> dict:
     return res
 
 
+def current(D: dict, out: Path = DIR) -> dict | None:
+    """2026-12-02 網站「這個月證據最強的名單」：最近一次 R2 訊號日的 10 檔、選出後到今天的表現、預定出場日。
+    只是把影子規則目前的名單照實顯示（研究用），不是正式選股；名單在訊號日收盤後就固定，之後不改。"""
+    dates, last = D["dates"], len(D["dates"]) - 1
+    i = None
+    for k in range(last, max(last - 40, 0), -1):          # 最近一個「當月第一個 ≥ 11 日的交易日」
+        d, prev = dates[k], dates[k - 1]
+        if d[8:] >= "11" and (prev[:7] != d[:7] or prev[8:] < "11"):
+            i = k
+            break
+    if i is None:
+        return None
+    ym = pd.Period(dates[i][:7], "M") - 1
+    P = A.monthly_picks(D, A.surge_table(D["rev"]), ym, i)
+    j = _exit_index(dates, "R2", i)
+    rows = []
+    for sid in P["R2"]:
+        c = D["C"][sid]
+        e = i + 1 if i + 1 <= last else None
+        o_in = float(D["O"][sid].iloc[e]) if e is not None else float("nan")
+        now = float(c.iloc[last])
+        rows.append({"stock_id": sid, "close_at_signal": round(float(D["CR"][sid].iloc[i]), 2), "close_now": round(float(D["CR"][sid].iloc[last]), 2),
+                     "since_entry": round((now / o_in - 1) * 100, 2) if e is not None and np.isfinite(o_in) and o_in > 0 else None})
+    b_in = D["bo"].iloc[i + 1] if i + 1 <= last else np.nan
+    rec = {"schema_version": 1, "rule": "R2", "name": RULES["R2"], "revenue_month": str(ym), "signal_date": dates[i],
+           "entry_date": dates[i + 1] if i + 1 <= last else None, "exit_date": dates[j] if j is not None else None,
+           "as_of": dates[last], "picks": rows,
+           "bench_since_entry": round((float(D["bc"].iloc[last]) / float(b_in) - 1) * 100, 2) if np.isfinite(b_in) and b_in > 0 else None,
+           "exit_rule": "下個月營收公告後（11 日起第一個交易日）的隔天開盤換一批；沒有停損是這條規則回測時的做法",
+           "status": "shadow"}
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "current.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1), "utf-8")
+    return rec
+
+
 def main(dbname: str = "stocks.db") -> dict:
     days = trading_days(dbname)
     due = due_today(days)
-    have = list(DIR.glob("????-??-??.json")) if DIR.exists() else []
-    if not due and not have:
-        return {"sealed": [], "note": "今天不是訊號日，也還沒有封存紀錄"}
     D = A.load(dbname)
     with db.connect(dbname) as con:
         D["fin_m"] = db.read(con, "SELECT stock_id, period, revenue, operating_income FROM financials")
     sealed = seal(D, due) if due and D["dates"][-1] == days[-1] else []
     res = score(D)
-    return {"due": due, "sealed": sealed, "summary": res["summary"]}
+    try:
+        cur = current(D)
+    except Exception as e:  # noqa: BLE001  網站名單失敗不影響封存與對帳
+        cur = {"error": str(e)}
+    return {"due": due, "sealed": sealed, "summary": res["summary"], "current": (cur or {}).get("signal_date")}
 
 
 if __name__ == "__main__":

@@ -1,4 +1,7 @@
-"""今天的建議：沒有證據贏 0050 時，網站直接建議以 0050 為主（2026-12-01，docs/proposal_0050_default_1201.md）。
+"""和 0050 比的證據＋月營收強勢名單（R2）給首頁用。
+
+2026-12-01 原本提案「沒有證據時首頁直接建議 0050」（docs/proposal_0050_default_1201.md），12/2 使用者否決：
+網站主體仍是個股「能不能買、怎麼進場、何時出場」，0050 只當一行比較。stance／headline 只留作紀錄，前端不再用來改版面。
 
 只讀已經存在的結果檔，不改任何分數或選股：
 - history/backtest/ai_pit.json：三種模式前 10 名的歷史回測，和 0050 比總報酬。
@@ -93,6 +96,25 @@ def _rules(root: Path) -> list[dict]:
     return out
 
 
+def _r2(root: Path) -> dict | None:
+    """月營收名單（R2）：歷史回測（history/backtest/announce.json）＋這個月的名單與到今天的表現（announce_shadow.current）。"""
+    bt = ((_read(root / "history" / "backtest" / "announce.json") or {}).get("results") or {}).get("R2")
+    cur = _read(root / "history" / "predictions" / "announce" / "current.json")
+    if not bt and not cur:
+        return None
+    out = {"backtest": None, "current": None}
+    if bt:
+        out["backtest"] = {k: bt.get(k) for k in ("dev_excess", "dev_t", "dev_beat_share", "events_dev", "holdout_excess",
+                                                  "holdout_beat_share", "events_holdout", "big_loss_pct", "passed")}
+        out["backtest"] |= {"dev_from": "2019-01", "holdout_from": "2025-01"}
+    if cur and cur.get("picks"):
+        xs = [p["since_entry"] for p in cur["picks"] if p.get("since_entry") is not None]
+        avg = round(sum(xs) / len(xs), 2) if xs else None
+        b = cur.get("bench_since_entry")
+        out["current"] = {**cur, "avg_since_entry": avg, "excess_since_entry": round(avg - b, 2) if avg is not None and b is not None else None}
+    return out
+
+
 def build(root: Path | None = None) -> dict:
     root = root or config.ROOT
     bt, fw, pl, rules = _backtest(root), _forward(root), _plans(root), _rules(root)
@@ -106,7 +128,7 @@ def build(root: Path | None = None) -> dict:
             "edge": "今天的建議：以 0050 為主，有規則開始出現優勢",
             "picks": "AI 量化選股目前有贏 0050 的證據"}[stance]
     return {"schema_version": 1, "stance": stance, "headline": head, "backtest": bt, "forward": fw, "plans": pl,
-            "rules": rules, "edge_rules": [r["rule"] for r in edges],
+            "rules": rules, "r2": _r2(root), "edge_rules": [r["rule"] for r in edges],
             "rule": {"min_batches": EDGE_MIN_BATCHES, "min_mean": EDGE_MIN_MEAN, "min_beat": EDGE_MIN_BEAT,
                      "note": "某條規則前瞻到期至少 5 批、平均贏 0050、贏的批次過半，才會顯示有優勢；升級成正式建議要使用者同意"},
             "doc": "docs/proposal_0050_default_1201.md"}

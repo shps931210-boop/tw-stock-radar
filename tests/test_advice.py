@@ -65,5 +65,23 @@ class Build(unittest.TestCase):
             self.assertEqual(advice.build(root)["stance"], "picks")
 
 
+class R2Block(unittest.TestCase):
+    def test_current_month_vs_0050(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            _w(root, "history/backtest/announce.json", {"results": {"R2": {"dev_excess": 2.97, "holdout_excess": 5.3, "passed": True}}})
+            _w(root, "history/predictions/announce/current.json",
+               {"signal_date": "2026-11-11", "bench_since_entry": -10.0,
+                "picks": [{"stock_id": "1101", "since_entry": -20.0}, {"stock_id": "2330", "since_entry": 0.0}, {"stock_id": "9999", "since_entry": None}]})
+            r = advice.build(root)["r2"]
+        self.assertTrue(r["backtest"]["passed"])
+        self.assertEqual(r["current"]["avg_since_entry"], -10.0)      # 沒有價格的不算
+        self.assertEqual(r["current"]["excess_since_entry"], 0.0)
+
+    def test_absent(self):
+        with tempfile.TemporaryDirectory() as d:
+            self.assertIsNone(advice.build(Path(d))["r2"])
+
+
 if __name__ == "__main__":
     unittest.main()
