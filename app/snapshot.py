@@ -440,6 +440,11 @@ def build(demo: bool = False) -> dict:
         out["plan_audit"] = plan_audit.site_summary()
     except Exception:  # noqa: BLE001  沒有結果時卡片照舊顯示策略回測
         out["plan_audit"] = None
+    try:  # 2026-12-01 今天的建議：沒有證據贏 0050 時建議以 0050 為主（app/advice.py）
+        from . import advice
+        out["advice"] = advice.build()
+    except Exception:  # noqa: BLE001  沒有結果時首頁不顯示這張卡
+        out["advice"] = None
     if blocked:
         decision = {sid: {**d, "blocked": blocked} for sid, d in decision.items()}
         for r in rows:

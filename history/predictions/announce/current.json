@@ -1,0 +1,75 @@
+{
+ "schema_version": 1,
+ "rule": "R2",
+ "name": "月營收：營收驚喜＞0 且公告期股價強過 0050，兩者綜合最高 10 檔",
+ "revenue_month": "2026-10",
+ "signal_date": "2026-11-11",
+ "entry_date": "2026-11-12",
+ "exit_date": null,
+ "as_of": "2026-12-02",
+ "picks": [
+  {
+   "stock_id": "6617",
+   "close_at_signal": 126.5,
+   "close_now": 90.5,
+   "since_entry": -26.42
+  },
+  {
+   "stock_id": "1569",
+   "close_at_signal": 104.5,
+   "close_now": 81.8,
+   "since_entry": -22.83
+  },
+  {
+   "stock_id": "3701",
+   "close_at_signal": 63.2,
+   "close_now": 60.8,
+   "since_entry": -5.59
+  },
+  {
+   "stock_id": "9933",
+   "close_at_signal": 51.5,
+   "close_now": 58.6,
+   "since_entry": 14.9
+  },
+  {
+   "stock_id": "4927",
+   "close_at_signal": 59.5,
+   "close_now": 44.55,
+   "since_entry": -28.61
+  },
+  {
+   "stock_id": "5475",
+   "close_at_signal": 204.0,
+   "close_now": 166.0,
+   "since_entry": -20.11
+  },
+  {
+   "stock_id": "6708",
+   "close_at_signal": 90.7,
+   "close_now": 68.4,
+   "since_entry": -31.33
+  },
+  {
+   "stock_id": "6108",
+   "close_at_signal": 35.75,
+   "close_now": 35.35,
+   "since_entry": -10.05
+  },
+  {
+   "stock_id": "1802",
+   "close_at_signal": 76.7,
+   "close_now": 66.1,
+   "since_entry": -18.09
+  },
+  {
+   "stock_id": "6234",
+   "close_at_signal": 54.1,
+   "close_now": 47.55,
+   "since_entry": -10.28
+  }
+ ],
+ "bench_since_entry": -5.99,
+ "exit_rule": "下個月營收公告後（11 日起第一個交易日）的隔天開盤換一批；沒有停損是這條規則回測時的做法",
+ "status": "shadow"
+}

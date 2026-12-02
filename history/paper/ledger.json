@@ -4,7 +4,7 @@
  "rules": "訊號日收盤後的正式 AI 精選，隔一個交易日開盤買（＋0.1% 滑價）；收盤跌 10% 停損、漲 20% 停利、滿 20 個交易日到期，都在隔一個交易日開盤賣（－0.1% 滑價）。手續費 0.1425%、證交稅 0.3%（ETF 0.1%），成交量最多吃前一個交易日的 5%，開盤就漲停買不到、開盤就跌停賣不掉照實記；開盤成交只用開盤時已知的資訊。只模擬，不會送出任何真實委託。",
  "live_trading": false,
  "start_signal": "2026-10-27",
- "last_data": "2026-11-30",
+ "last_data": "2026-12-02",
  "first_entry": "2026-10-28",
  "books": {
   "stable": {
@@ -50,11 +50,11 @@
      "min_close": 80.3,
      "fill_note": null,
      "exit_signal_date": null,
-     "last_close": 90.1,
-     "last_date": "2026-11-30",
-     "held_days": 16,
-     "market_value": 188579.0,
-     "unreal_ret": 6.622,
+     "last_close": 85.7,
+     "last_date": "2026-12-02",
+     "held_days": 18,
+     "market_value": 179370.0,
+     "unreal_ret": 1.415,
      "pending_exit": null,
      "status": "open"
     },
@@ -97,11 +97,11 @@
      "min_close": 28.7,
      "fill_note": null,
      "exit_signal_date": null,
-     "last_close": 31.2,
-     "last_date": "2026-11-30",
-     "held_days": 16,
-     "market_value": 154565.0,
-     "unreal_ret": -1.66,
+     "last_close": 31.45,
+     "last_date": "2026-12-02",
+     "held_days": 18,
+     "market_value": 155803.0,
+     "unreal_ret": -0.872,
      "pending_exit": null,
      "status": "open"
     },
@@ -140,15 +140,15 @@
      "dividends": 0.0,
      "stop_price": 90.99,
      "target_price": 121.32,
-     "max_close": 100.5,
+     "max_close": 105.0,
      "min_close": 95.0,
      "fill_note": null,
      "exit_signal_date": null,
-     "last_close": 97.0,
-     "last_date": "2026-11-30",
-     "held_days": 7,
-     "market_value": 163348.0,
-     "unreal_ret": -4.193,
+     "last_close": 105.0,
+     "last_date": "2026-12-02",
+     "held_days": 9,
+     "market_value": 176820.0,
+     "unreal_ret": 3.709,
      "pending_exit": null,
      "status": "open"
     },
@@ -191,11 +191,11 @@
      "min_close": 39.8,
      "fill_note": null,
      "exit_signal_date": null,
-     "last_close": 41.8,
-     "last_date": "2026-11-30",
-     "held_days": 6,
-     "market_value": 164441.0,
-     "unreal_ret": 3.858,
+     "last_close": 41.2,
+     "last_date": "2026-12-02",
+     "held_days": 8,
+     "market_value": 162081.0,
+     "unreal_ret": 2.367,
      "pending_exit": null,
      "status": "open"
     },
@@ -238,11 +238,11 @@
      "min_close": 234.5,
      "fill_note": null,
      "exit_signal_date": null,
-     "last_close": 254.5,
-     "last_date": "2026-11-30",
-     "held_days": 6,
-     "market_value": 171278.0,
-     "unreal_ret": 8.964,
+     "last_close": 256.0,
+     "last_date": "2026-12-02",
+     "held_days": 8,
+     "market_value": 172288.0,
+     "unreal_ret": 9.606,
      "pending_exit": null,
      "status": "open"
     }
@@ -957,14 +957,28 @@
      "mv": 842212.0,
      "equity": 842285.0,
      "n": 5
+    },
+    {
+     "date": "2026-12-01",
+     "cash": 74.0,
+     "mv": 852307.0,
+     "equity": 852380.0,
+     "n": 5
+    },
+    {
+     "date": "2026-12-02",
+     "cash": 74.0,
+     "mv": 846362.0,
+     "equity": 846436.0,
+     "n": 5
     }
    ],
    "first_entry": "2026-10-28",
    "pending_sells": [],
    "kpi": {
-    "equity": 842285.0,
+    "equity": 846436.0,
     "cash": 74.0,
-    "ret": -15.772,
+    "ret": -15.356,
     "mdd": -21.3,
     "n_open": 5,
     "n_closed": 6,
@@ -1118,7 +1132,7 @@
   },
   "balanced": {
    "mode": "balanced",
-   "cash": 1.0,
+   "cash": 30635.0,
    "positions": [
     {
      "id": "B0011",
@@ -1159,11 +1173,11 @@
      "min_close": 211.0,
      "fill_note": null,
      "exit_signal_date": null,
-     "last_close": 247.0,
-     "last_date": "2026-11-30",
-     "held_days": 9,
-     "market_value": 182286.0,
-     "unreal_ret": 13.812,
+     "last_close": 238.5,
+     "last_date": "2026-12-02",
+     "held_days": 11,
+     "market_value": 176013.0,
+     "unreal_ret": 9.896,
      "pending_exit": null,
      "status": "open"
     },
@@ -1202,110 +1216,16 @@
      "dividends": 0.0,
      "stop_price": 163.96,
      "target_price": 218.62,
-     "max_close": 202.5,
+     "max_close": 209.0,
      "min_close": 171.5,
      "fill_note": null,
      "exit_signal_date": null,
-     "last_close": 202.5,
-     "last_date": "2026-11-30",
-     "held_days": 7,
-     "market_value": 174960.0,
-     "unreal_ret": 10.995,
+     "last_close": 204.0,
+     "last_date": "2026-12-02",
+     "held_days": 9,
+     "market_value": 176256.0,
+     "unreal_ret": 11.817,
      "pending_exit": null,
-     "status": "open"
-    },
-    {
-     "id": "B0013",
-     "mode": "balanced",
-     "sid": "2408",
-     "name": "南亞科",
-     "industry": "電子工業",
-     "signal_date": "2026-11-19",
-     "pick_file": "2026-11-19.v3.json",
-     "pick_generated_at": "2026-11-20T06:33:40",
-     "model_version": "v1.1",
-     "model_hash": "ce1e61207b30",
-     "data_dates": {
-      "prices": "2026-11-19",
-      "revenue": "2026-10",
-      "financials": "2026-Q3"
-     },
-     "rank": 2,
-     "score": 85.0,
-     "liq": "A",
-     "reason": "正式精選第 2 名，AI 量化評分 85.0；成長 99、品質 97",
-     "signal_close": 293.5,
-     "entry_date": "2026-11-20",
-     "entry_price": 276.7765,
-     "entry_open": 276.5,
-     "bought": 569,
-     "shares": 569,
-     "buy_value": 157485.83,
-     "buy_fee": 224,
-     "sold": 0,
-     "sell_fee": 0,
-     "sell_tax": 0,
-     "sell_value": 0.0,
-     "dividends": 0.0,
-     "stop_price": 249.1,
-     "target_price": 332.13,
-     "max_close": 338.5,
-     "min_close": 264.5,
-     "fill_note": null,
-     "exit_signal_date": "2026-11-30",
-     "last_close": 338.5,
-     "last_date": "2026-11-30",
-     "held_days": 7,
-     "market_value": 192606.0,
-     "unreal_ret": 22.127,
-     "pending_exit": "停利（收盤漲超過買進價 20%）",
-     "status": "open"
-    },
-    {
-     "id": "B0014",
-     "mode": "balanced",
-     "sid": "2344",
-     "name": "華邦電",
-     "industry": "電子工業",
-     "signal_date": "2026-11-19",
-     "pick_file": "2026-11-19.v3.json",
-     "pick_generated_at": "2026-11-20T06:33:40",
-     "model_version": "v1.1",
-     "model_hash": "ce1e61207b30",
-     "data_dates": {
-      "prices": "2026-11-19",
-      "revenue": "2026-10",
-      "financials": "2026-Q3"
-     },
-     "rank": 4,
-     "score": 80.7,
-     "liq": "A",
-     "reason": "正式精選第 4 名，AI 量化評分 80.7；成長 97、動能 92",
-     "signal_close": 98.0,
-     "entry_date": "2026-11-20",
-     "entry_price": 90.3903,
-     "entry_open": 90.3,
-     "bought": 1496,
-     "shares": 1496,
-     "buy_value": 135223.89,
-     "buy_fee": 192,
-     "sold": 0,
-     "sell_fee": 0,
-     "sell_tax": 0,
-     "sell_value": 0.0,
-     "dividends": 0.0,
-     "stop_price": 81.35,
-     "target_price": 108.47,
-     "max_close": 114.0,
-     "min_close": 89.2,
-     "fill_note": null,
-     "exit_signal_date": "2026-11-30",
-     "last_close": 114.0,
-     "last_date": "2026-11-30",
-     "held_days": 7,
-     "market_value": 170544.0,
-     "unreal_ret": 25.941,
-     "pending_exit": "停利（收盤漲超過買進價 20%）",
      "status": "open"
     },
     {
@@ -1343,15 +1263,109 @@
      "dividends": 0.0,
      "stop_price": 25.63,
      "target_price": 34.17,
-     "max_close": 31.55,
+     "max_close": 31.75,
      "min_close": 29.25,
      "fill_note": null,
      "exit_signal_date": null,
-     "last_close": 31.2,
-     "last_date": "2026-11-30",
-     "held_days": 6,
-     "market_value": 159432.0,
-     "unreal_ret": 9.401,
+     "last_close": 31.45,
+     "last_date": "2026-12-02",
+     "held_days": 8,
+     "market_value": 160710.0,
+     "unreal_ret": 10.278,
+     "pending_exit": null,
+     "status": "open"
+    },
+    {
+     "id": "B0016",
+     "mode": "balanced",
+     "sid": "2408",
+     "name": "南亞科",
+     "industry": "電子工業",
+     "signal_date": "2026-11-30",
+     "pick_file": "2026-11-30.json",
+     "pick_generated_at": "2026-12-01T03:02:33",
+     "model_version": "v1.1",
+     "model_hash": "ce1e61207b30",
+     "data_dates": {
+      "prices": "2026-11-30",
+      "revenue": "2026-10",
+      "financials": "2026-Q3"
+     },
+     "rank": 2,
+     "score": 82.4,
+     "liq": "A",
+     "reason": "正式精選第 2 名，AI 量化評分 82.4；成長 99、品質 97",
+     "signal_close": 338.5,
+     "entry_date": "2026-12-01",
+     "entry_price": 369.8695,
+     "entry_open": 369.5,
+     "bought": 475,
+     "shares": 475,
+     "buy_value": 175688.01,
+     "buy_fee": 250,
+     "sold": 0,
+     "sell_fee": 0,
+     "sell_tax": 0,
+     "sell_value": 0.0,
+     "dividends": 0.0,
+     "stop_price": 332.88,
+     "target_price": 443.84,
+     "max_close": 369.0,
+     "min_close": 357.5,
+     "fill_note": null,
+     "exit_signal_date": null,
+     "last_close": 357.5,
+     "last_date": "2026-12-02",
+     "held_days": 2,
+     "market_value": 169812.0,
+     "unreal_ret": -3.482,
+     "pending_exit": null,
+     "status": "open"
+    },
+    {
+     "id": "B0017",
+     "mode": "balanced",
+     "sid": "2344",
+     "name": "華邦電",
+     "industry": "電子工業",
+     "signal_date": "2026-11-30",
+     "pick_file": "2026-11-30.json",
+     "pick_generated_at": "2026-12-01T03:02:33",
+     "model_version": "v1.1",
+     "model_hash": "ce1e61207b30",
+     "data_dates": {
+      "prices": "2026-11-30",
+      "revenue": "2026-10",
+      "financials": "2026-Q3"
+     },
+     "rank": 3,
+     "score": 80.0,
+     "liq": "A",
+     "reason": "正式精選第 3 名，AI 量化評分 80.0；成長 97、動能 92",
+     "signal_close": 114.0,
+     "entry_date": "2026-12-01",
+     "entry_price": 116.6165,
+     "entry_open": 116.5,
+     "bought": 1506,
+     "shares": 1506,
+     "buy_value": 175624.45,
+     "buy_fee": 250,
+     "sold": 0,
+     "sell_fee": 0,
+     "sell_tax": 0,
+     "sell_value": 0.0,
+     "dividends": 0.0,
+     "stop_price": 104.95,
+     "target_price": 139.94,
+     "max_close": 122.0,
+     "min_close": 114.0,
+     "fill_note": null,
+     "exit_signal_date": null,
+     "last_close": 114.0,
+     "last_date": "2026-12-02",
+     "held_days": 2,
+     "market_value": 171684.0,
+     "unreal_ret": -2.383,
      "pending_exit": null,
      "status": "open"
     }
@@ -1876,6 +1890,110 @@
      "bench_ret": -11.808,
      "status": "closed",
      "excess": -0.801
+    },
+    {
+     "id": "B0013",
+     "mode": "balanced",
+     "sid": "2408",
+     "name": "南亞科",
+     "industry": "電子工業",
+     "signal_date": "2026-11-19",
+     "pick_file": "2026-11-19.v3.json",
+     "pick_generated_at": "2026-11-20T06:33:40",
+     "model_version": "v1.1",
+     "model_hash": "ce1e61207b30",
+     "data_dates": {
+      "prices": "2026-11-19",
+      "revenue": "2026-10",
+      "financials": "2026-Q3"
+     },
+     "rank": 2,
+     "score": 85.0,
+     "liq": "A",
+     "reason": "正式精選第 2 名，AI 量化評分 85.0；成長 99、品質 97",
+     "signal_close": 293.5,
+     "entry_date": "2026-11-20",
+     "entry_price": 276.7765,
+     "entry_open": 276.5,
+     "bought": 569,
+     "buy_value": 157485.83,
+     "buy_fee": 224,
+     "sell_fee": 299,
+     "sell_tax": 630,
+     "sell_value": 210035.25449999998,
+     "dividends": 0.0,
+     "stop_price": 249.1,
+     "target_price": 332.13,
+     "max_close": 338.5,
+     "min_close": 264.5,
+     "fill_note": null,
+     "exit_signal_date": "2026-11-30",
+     "last_close": 338.5,
+     "last_date": "2026-11-30",
+     "held_days": 7,
+     "shares": 569,
+     "exit_date": "2026-12-01",
+     "exit_price": 369.1305,
+     "exit_reason": "停利（收盤漲超過買進價 20%）",
+     "exit_kind": "target",
+     "gross_ret": 33.368,
+     "net_ret": 32.589,
+     "pnl": 51396.0,
+     "bench_ret": 11.175,
+     "status": "closed",
+     "excess": 21.414
+    },
+    {
+     "id": "B0014",
+     "mode": "balanced",
+     "sid": "2344",
+     "name": "華邦電",
+     "industry": "電子工業",
+     "signal_date": "2026-11-19",
+     "pick_file": "2026-11-19.v3.json",
+     "pick_generated_at": "2026-11-20T06:33:40",
+     "model_version": "v1.1",
+     "model_hash": "ce1e61207b30",
+     "data_dates": {
+      "prices": "2026-11-19",
+      "revenue": "2026-10",
+      "financials": "2026-Q3"
+     },
+     "rank": 4,
+     "score": 80.7,
+     "liq": "A",
+     "reason": "正式精選第 4 名，AI 量化評分 80.7；成長 97、動能 92",
+     "signal_close": 98.0,
+     "entry_date": "2026-11-20",
+     "entry_price": 90.3903,
+     "entry_open": 90.3,
+     "bought": 1496,
+     "buy_value": 135223.89,
+     "buy_fee": 192,
+     "sell_fee": 248,
+     "sell_tax": 522,
+     "sell_value": 174109.716,
+     "dividends": 0.0,
+     "stop_price": 81.35,
+     "target_price": 108.47,
+     "max_close": 114.0,
+     "min_close": 89.2,
+     "fill_note": null,
+     "exit_signal_date": "2026-11-30",
+     "last_close": 114.0,
+     "last_date": "2026-11-30",
+     "held_days": 7,
+     "shares": 1496,
+     "exit_date": "2026-12-01",
+     "exit_price": 116.3835,
+     "exit_reason": "停利（收盤漲超過買進價 20%）",
+     "exit_kind": "target",
+     "gross_ret": 28.757,
+     "net_ret": 28.005,
+     "pnl": 37924.0,
+     "bench_ret": 11.175,
+     "status": "closed",
+     "excess": 16.83
     }
    ],
    "orders": [
@@ -2215,6 +2333,56 @@
      "price": 28.4784,
      "status": "filled",
      "why": null
+    },
+    {
+     "date": "2026-12-01",
+     "side": "sell",
+     "sid": "2408",
+     "name": "南亞科",
+     "want": 569,
+     "reason": "停利（收盤漲超過買進價 20%）",
+     "filled": 569,
+     "price": 369.1305,
+     "status": "filled",
+     "why": null
+    },
+    {
+     "date": "2026-12-01",
+     "side": "sell",
+     "sid": "2344",
+     "name": "華邦電",
+     "want": 1496,
+     "reason": "停利（收盤漲超過買進價 20%）",
+     "filled": 1496,
+     "price": 116.3835,
+     "status": "filled",
+     "why": null
+    },
+    {
+     "date": "2026-12-01",
+     "side": "buy",
+     "sid": "2408",
+     "name": "南亞科",
+     "signal_date": "2026-11-30",
+     "rank": 2,
+     "want": 475,
+     "filled": 475,
+     "price": 369.8695,
+     "status": "filled",
+     "why": null
+    },
+    {
+     "date": "2026-12-01",
+     "side": "buy",
+     "sid": "2344",
+     "name": "華邦電",
+     "signal_date": "2026-11-30",
+     "rank": 3,
+     "want": 1506,
+     "filled": 1506,
+     "price": 116.6165,
+     "status": "filled",
+     "why": null
     }
    ],
    "curve": [
@@ -2385,40 +2553,45 @@
      "mv": 879828.0,
      "equity": 879830.0,
      "n": 5
+    },
+    {
+     "date": "2026-12-01",
+     "cash": 30635.0,
+     "mv": 887432.0,
+     "equity": 918067.0,
+     "n": 5
+    },
+    {
+     "date": "2026-12-02",
+     "cash": 30635.0,
+     "mv": 854475.0,
+     "equity": 885110.0,
+     "n": 5
     }
    ],
    "first_entry": "2026-10-28",
-   "pending_sells": [
-    {
-     "sid": "2408",
-     "reason": "停利（收盤漲超過買進價 20%）"
-    },
-    {
-     "sid": "2344",
-     "reason": "停利（收盤漲超過買進價 20%）"
-    }
-   ],
+   "pending_sells": [],
    "kpi": {
-    "equity": 879830.0,
-    "cash": 1.0,
-    "ret": -12.017,
+    "equity": 885110.0,
+    "cash": 30635.0,
+    "ret": -11.489,
     "mdd": -26.99,
     "n_open": 5,
-    "n_closed": 10,
-    "realized": -243348.0,
-    "fees": 6001,
-    "taxes": 4837,
+    "n_closed": 12,
+    "realized": -154028.0,
+    "fees": 7048,
+    "taxes": 5989,
     "unfilled": {
      "開盤就在跌停價，賣不掉": 2
     }
    },
    "odds": {
-    "n": 5,
+    "n": 6,
     "enough": false,
     "label": "樣本不足，只能看方向",
     "early": {
-     "target": 0,
-     "stop": 5,
+     "target": 2,
+     "stop": 4,
      "expiry": 0
     },
     "rule": "只算進場後 20 個交易日都已過完的批次；同一天收盤只會觸發一種出場（先看停損，再看停利，最後看到期）；買不到的不算交易，另外列出",
@@ -2427,15 +2600,15 @@
      "pct": 0.0,
      "ci95": [
       0,
-      43.4
+      39.0
      ]
     },
     "stop": {
-     "n": 5,
+     "n": 6,
      "pct": 100.0,
      "ci95": [
-      56.6,
-      100
+      61.0,
+      100.0
      ]
     },
     "expiry": {
@@ -2443,16 +2616,16 @@
      "pct": 0.0,
      "ci95": [
       0,
-      43.4
+      39.0
      ]
     },
-    "mean_ret": -11.968,
+    "mean_ret": -11.979,
     "ci95_ret": [
-     -14.154,
-     -9.782
+     -13.764,
+     -10.193
     ],
     "win_pct": 0.0,
-    "mean_excess": -0.773
+    "mean_excess": -1.681
    },
    "review": [
     {
@@ -2547,9 +2720,7 @@
       "選股：比同期 0050 差",
       "進場：開盤比訊號日收盤高 3% 以上才買到（追高）"
      ],
-     "notes": {
-      "exit": "停損後還不到 10 個交易日，之後再判斷"
-     }
+     "notes": {}
     },
     {
      "id": "B0003",
@@ -2670,15 +2841,15 @@
      "dividends": 0.0,
      "stop_price": 147.75,
      "target_price": 197.0,
-     "max_close": 174.0,
+     "max_close": 175.0,
      "min_close": 165.0,
      "fill_note": null,
      "exit_signal_date": null,
-     "last_close": 174.0,
-     "last_date": "2026-11-30",
-     "held_days": 16,
-     "market_value": 169302.0,
-     "unreal_ret": 5.841,
+     "last_close": 175.0,
+     "last_date": "2026-12-02",
+     "held_days": 18,
+     "market_value": 170275.0,
+     "unreal_ret": 6.449,
      "pending_exit": null,
      "status": "open"
     },
@@ -2717,15 +2888,15 @@
      "dividends": 0.0,
      "stop_price": 101.35,
      "target_price": 135.13,
-     "max_close": 124.5,
+     "max_close": 125.0,
      "min_close": 110.0,
      "fill_note": null,
      "exit_signal_date": null,
-     "last_close": 121.0,
-     "last_date": "2026-11-30",
-     "held_days": 7,
-     "market_value": 105754.0,
-     "unreal_ret": 7.295,
+     "last_close": 122.0,
+     "last_date": "2026-12-02",
+     "held_days": 9,
+     "market_value": 106628.0,
+     "unreal_ret": 8.182,
      "pending_exit": null,
      "status": "open"
     },
@@ -2764,15 +2935,15 @@
      "dividends": 0.0,
      "stop_price": 44.82,
      "target_price": 59.76,
-     "max_close": 58.3,
+     "max_close": 59.1,
      "min_close": 51.9,
      "fill_note": null,
      "exit_signal_date": null,
-     "last_close": 58.3,
-     "last_date": "2026-11-30",
-     "held_days": 6,
-     "market_value": 153620.0,
-     "unreal_ret": 16.903,
+     "last_close": 58.6,
+     "last_date": "2026-12-02",
+     "held_days": 8,
+     "market_value": 154411.0,
+     "unreal_ret": 17.505,
      "pending_exit": null,
      "status": "open"
     },
@@ -2811,15 +2982,15 @@
      "dividends": 0.0,
      "stop_price": 225.22,
      "target_price": 300.3,
-     "max_close": 254.5,
+     "max_close": 256.0,
      "min_close": 249.0,
      "fill_note": null,
      "exit_signal_date": null,
-     "last_close": 254.5,
-     "last_date": "2026-11-30",
-     "held_days": 4,
-     "market_value": 124196.0,
-     "unreal_ret": 1.554,
+     "last_close": 256.0,
+     "last_date": "2026-12-02",
+     "held_days": 6,
+     "market_value": 124928.0,
+     "unreal_ret": 2.152,
      "pending_exit": null,
      "status": "open"
     },
@@ -2858,15 +3029,15 @@
      "dividends": 0.0,
      "stop_price": 1396.39,
      "target_price": 1861.86,
-     "max_close": 1625.0,
+     "max_close": 1720.0,
      "min_close": 1625.0,
      "fill_note": null,
      "exit_signal_date": null,
-     "last_close": 1625.0,
-     "last_date": "2026-11-30",
-     "held_days": 1,
-     "market_value": 110500.0,
-     "unreal_ret": 4.585,
+     "last_close": 1635.0,
+     "last_date": "2026-12-02",
+     "held_days": 3,
+     "market_value": 111180.0,
+     "unreal_ret": 5.229,
      "pending_exit": null,
      "status": "open"
     }
@@ -4551,14 +4722,28 @@
      "mv": 663372.0,
      "equity": 664686.0,
      "n": 5
+    },
+    {
+     "date": "2026-12-01",
+     "cash": 1313.0,
+     "mv": 675679.0,
+     "equity": 676992.0,
+     "n": 5
+    },
+    {
+     "date": "2026-12-02",
+     "cash": 1313.0,
+     "mv": 667422.0,
+     "equity": 668735.0,
+     "n": 5
     }
    ],
    "first_entry": "2026-10-28",
    "pending_sells": [],
    "kpi": {
-    "equity": 664686.0,
+    "equity": 668735.0,
     "cash": 1313.0,
-    "ret": -33.531,
+    "ret": -33.127,
     "mdd": -37.42,
     "n_open": 5,
     "n_closed": 18,
@@ -4571,12 +4756,12 @@
     }
    },
    "odds": {
-    "n": 5,
+    "n": 9,
     "enough": false,
     "label": "樣本不足，只能看方向",
     "early": {
      "target": 1,
-     "stop": 12,
+     "stop": 8,
      "expiry": 0
     },
     "rule": "只算進場後 20 個交易日都已過完的批次；同一天收盤只會觸發一種出場（先看停損，再看停利，最後看到期）；買不到的不算交易，另外列出",
@@ -4585,14 +4770,14 @@
      "pct": 0.0,
      "ci95": [
       0,
-      43.4
+      29.9
      ]
     },
     "stop": {
-     "n": 5,
+     "n": 9,
      "pct": 100.0,
      "ci95": [
-      56.6,
+      70.1,
       100
      ]
     },
@@ -4601,16 +4786,16 @@
      "pct": 0.0,
      "ci95": [
       0,
-      43.4
+      29.9
      ]
     },
-    "mean_ret": -11.596,
+    "mean_ret": -11.035,
     "ci95_ret": [
-     -14.57,
-     -8.622
+     -12.754,
+     -9.317
     ],
     "win_pct": 0.0,
-    "mean_excess": -4.231
+    "mean_excess": -4.361
    },
    "review": [
     {
@@ -4785,9 +4970,7 @@
       "進場：開盤比訊號日收盤高 3% 以上才買到（追高）",
       "風控：虧損超過 12%（停損沒守住，例如跳空）"
      ],
-     "notes": {
-      "exit": "停損後還不到 10 個交易日，之後再判斷"
-     }
+     "notes": {}
     },
     {
      "id": "A0010",
@@ -4804,9 +4987,7 @@
       "選股：比同期 0050 差",
       "持有：曾經賺 10% 以上，最後卻虧損出場"
      ],
-     "notes": {
-      "exit": "停損後還不到 10 個交易日，之後再判斷"
-     }
+     "notes": {}
     },
     {
      "id": "A0016",
@@ -5051,57 +5232,45 @@
     "date": "2026-11-30",
     "e0050": 892160.0,
     "taiex": 886144.0
+   },
+   {
+    "date": "2026-12-01",
+    "e0050": 901367.0,
+    "taiex": 895206.0
+   },
+   {
+    "date": "2026-12-02",
+    "e0050": 895843.0,
+    "taiex": 888998.0
    }
   ],
   "shares": 9207,
   "price": 108.4583,
   "e0050": {
-   "ret": -10.784,
+   "ret": -10.416,
    "mdd": -22.27
   },
   "taiex": {
-   "ret": -11.386,
+   "ret": -11.1,
    "mdd": -23.39
   },
   "taiex_start": "open",
   "note": "0050：第一個進場日開盤用同樣 100 萬元買進（含手續費、滑價）放著；加權指數：從第一個進場日的證交所開盤指數換算，不含成本；開盤指數在 9:00 很多股票還沒成交，接近前一天收盤，和 0050 的可成交開盤價不完全同步，只能參考。"
  },
  "plan": {
-  "signal_date": "2026-11-30",
-  "entry_date": "2026-12-01",
-  "pick_file": "2026-11-30.json",
-  "generated_at": "2026-12-01T03:02:33",
+  "signal_date": "2026-12-02",
+  "entry_date": "2026-12-03",
+  "pick_file": "2026-12-02.v3.json",
+  "generated_at": "2026-12-02T22:03:08",
   "model_version": "v1.1",
   "buys": {
    "stable": [],
-   "balanced": [
-    {
-     "sid": "2603",
-     "name": "長榮",
-     "rank": 5,
-     "score": 78.7
-    },
-    {
-     "sid": "2615",
-     "name": "萬海",
-     "rank": 6,
-     "score": 78.4
-    }
-   ],
+   "balanced": [],
    "aggressive": []
   },
   "sells": {
    "stable": [],
-   "balanced": [
-    {
-     "sid": "2408",
-     "reason": "停利（收盤漲超過買進價 20%）"
-    },
-    {
-     "sid": "2344",
-     "reason": "停利（收盤漲超過買進價 20%）"
-    }
-   ],
+   "balanced": [],
    "aggressive": []
   }
  },
@@ -5314,6 +5483,28 @@
     "revenue": "2026-10",
     "financials": "2026-Q3"
    }
+  },
+  "2026-12-01": {
+   "file": "2026-12-01.json",
+   "generated_at": "2026-12-01T15:19:38",
+   "model_version": "v1.1",
+   "model_hash": "ce1e61207b30",
+   "data_dates": {
+    "prices": "2026-12-01",
+    "revenue": "2026-10",
+    "financials": "2026-Q3"
+   }
+  },
+  "2026-12-02": {
+   "file": "2026-12-02.v3.json",
+   "generated_at": "2026-12-02T22:03:08",
+   "model_version": "v1.1",
+   "model_hash": "ce1e61207b30",
+   "data_dates": {
+    "prices": "2026-12-02",
+    "revenue": "2026-10",
+    "financials": "2026-Q3"
+   }
   }
  },
  "note": "這是依固定規則的模擬交易（前瞻紀錄，從 2026-10-28 開盤開始），不是回測，也沒有送出任何真實委託。",
@@ -5322,9 +5513,9 @@
   "books": {
    "stable": {
     "kpi": {
-     "equity": 826239.0,
+     "equity": 830200.0,
      "cash": 172.0,
-     "ret": -17.376,
+     "ret": -16.98,
      "mdd": -22.74,
      "n_open": 5,
      "n_closed": 6,
@@ -5345,15 +5536,15 @@
    },
    "balanced": {
     "kpi": {
-     "equity": 881745.0,
-     "cash": 13178.0,
-     "ret": -11.825,
+     "equity": 887689.0,
+     "cash": 41358.0,
+     "ret": -11.231,
      "mdd": -26.64,
      "n_open": 5,
-     "n_closed": 9,
-     "realized": -239694.0,
-     "fees": 5517,
-     "taxes": 4346,
+     "n_closed": 11,
+     "realized": -150666.0,
+     "fees": 6561,
+     "taxes": 5492,
      "unfilled": {
       "開盤就在跌停價，賣不掉": 2
      }
@@ -5364,14 +5555,15 @@
      "2026-11-06.json",
      "2026-11-17.json",
      "2026-11-19.json",
-     "2026-11-20.json"
+     "2026-11-20.json",
+     "2026-11-30.json"
     ]
    },
    "aggressive": {
     "kpi": {
-     "equity": 664981.0,
+     "equity": 669033.0,
      "cash": 1308.0,
-     "ret": -33.502,
+     "ret": -33.097,
      "mdd": -37.39,
      "n_open": 5,
      "n_closed": 18,
@@ -5415,7 +5607,9 @@
    "2026-11-25": "2026-11-25.v4.json",
    "2026-11-26": "2026-11-26.v3.json",
    "2026-11-27": "2026-11-27.v2.json",
-   "2026-11-30": "2026-11-30.json"
+   "2026-11-30": "2026-11-30.json",
+   "2026-12-01": "2026-12-01.json",
+   "2026-12-02": "2026-12-02.v3.json"
   }
  }
 }
