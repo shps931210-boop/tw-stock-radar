@@ -48,10 +48,11 @@ for (const [w, h, dev] of [[1280, 900, "電腦"], [390, 844, "手機"]]) {
     for (const r of ["5D", "1M", "1Y", "3M"]) { await page.click(`#ixr button[data-r="${r}"]`); await page.waitForTimeout(300); sw.push(r + ":" + ((await chartOk("#hix")).ok ? "有圖" : "沒圖")); }
     return [c.ok && sw.every((x) => x.endsWith("有圖")), `${c.kind} ${c.wh}，頂端 ${Math.round(top)}px；${sw.join("，")}`];
   });
-  await check(0, "今天三項條件都符合的股票（首頁第一張卡）", async () => {
+  await check(0, "今天符合買進條件的股票（首頁第一張卡，附停損停利與可信度）", async () => {
+    // 2026-12-02 使用者：要知道哪些股票現在能買、怎麼進場、什麼時候出場；0050 只當比較
     const r = await page.$eval("#hbuy", (el) => ({ top: el.getBoundingClientRect().top, txt: el.innerText }));
     const first = await page.$eval("#app section.card", (el) => el.id);
-    return [first === "hbuy" && r.top < h * 0.6 && /可信度|回測/.test(r.txt) && !/上漲機率/.test(r.txt), `頂端 ${Math.round(r.top)}px`];
+    return [first === "hbuy" && r.top < h * 0.6 && /可信度/.test(r.txt) && /停損/.test(r.txt) && /和 0050 比|回測/.test(r.txt) && !/上漲機率/.test(r.txt), `頂端 ${Math.round(r.top)}px`];
   });
   await check(5, "AI 數字評分", async () => {
     const xs = await page.$$eval("#hpick .pk-sc b", (bs) => bs.map((b) => ({ t: b.innerText.trim(), fs: parseFloat(getComputedStyle(b).fontSize) })));
