@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T05:38:33",
+ "generated_at": "2026-12-03T11:00:27",
  "quality": {
-  "checked_at": "2026-12-03T05:38:33",
+  "checked_at": "2026-12-03T11:00:27",
   "sources": {
    "calendar": {
     "label": "休市日曆",
@@ -16,45 +16,45 @@
    "news_at": {
     "label": "公告／新聞最後更新",
     "ok": true,
-    "detail": "2026-12-03T05:38:27"
+    "detail": "2026-12-03T11:00:21"
    },
    "global": {
     "label": "國際市場",
-    "ok": true,
-    "detail": ""
+    "ok": false,
+    "detail": "WTI 原油只到 2026-12-01已過期"
    }
   },
-  "source_ok": "4/4",
-  "state": "ok",
+  "source_ok": "3/4",
+  "state": "degraded",
   "duplicates_removed": 5,
   "latest_event_at": "2026-12-02T22:21:00"
  },
  "upcoming_holidays": [
   "2027-01-01"
  ],
- "target_date": "2026-12-03",
+ "target_date": "2026-12-04",
  "today": "2026-12-03",
  "today_trading": true,
  "calendar_ok": true,
  "last_close": "2026-12-02",
  "status": {
   "mode": "collect",
-  "target_date": "2026-12-03",
+  "target_date": "2026-12-04",
   "since": "2026-12-02T13:30:00",
   "events": 75,
   "high": 3
  },
  "risk": {
-  "level": "偏低",
-  "score": -2,
+  "level": "偏高",
+  "score": 2,
   "reasons": [
-   "費城半導體 +4.71%（2026-12-01）上漲",
-   "台積電 ADR +3.54%（2026-12-01）上漲",
-   "那斯達克 +1.31%（2026-12-01）上漲",
-   "油價大漲 +4.77%（2026-12-01）"
+   "費城半導體 -2.59%（2026-12-02）下跌",
+   "台積電 ADR -2.04%（2026-12-02）下跌"
   ],
-  "stale": [],
-  "us_session_expected": "2026-12-01",
+  "stale": [
+   "WTI 原油只到 2026-12-01"
+  ],
+  "us_session_expected": "2026-12-02",
   "method": "規則判讀：費半、台積電 ADR、那斯達克漲跌幅門檻＋匯率、油價、高重要性負面公告數；不是預測"
  },
  "flags": [],
@@ -67,7 +67,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T14:26:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T14:26:00",
    "affected_tickers": [
     "9940"
@@ -89,7 +89,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T14:45:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T14:45:00",
    "affected_tickers": [
     "1471"
@@ -111,7 +111,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T16:55:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T16:55:00",
    "affected_tickers": [
     "2610"
@@ -133,7 +133,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T13:57:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T13:57:00",
    "affected_tickers": [
     "2414"
@@ -155,7 +155,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T13:59:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T13:59:00",
    "affected_tickers": [
     "6873"
@@ -177,7 +177,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T14:03:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T14:03:00",
    "affected_tickers": [
     "6235"
@@ -199,7 +199,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T14:06:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T14:06:00",
    "affected_tickers": [
     "1213"
@@ -221,7 +221,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T14:07:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T14:07:00",
    "affected_tickers": [
     "4915"
@@ -243,7 +243,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T14:09:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T14:09:00",
    "affected_tickers": [
     "4915"
@@ -265,7 +265,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T14:09:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T14:09:00",
    "affected_tickers": [
     "7631"
@@ -287,7 +287,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T14:33:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T14:33:00",
    "affected_tickers": [
     "1432"
@@ -309,7 +309,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T15:00:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T15:00:00",
    "affected_tickers": [
     "2498"
@@ -331,7 +331,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T15:01:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T15:01:00",
    "affected_tickers": [
     "9944"
@@ -353,7 +353,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T15:11:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T15:11:00",
    "affected_tickers": [
     "2312"
@@ -375,7 +375,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T15:13:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T15:13:00",
    "affected_tickers": [
     "3004"
@@ -397,7 +397,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T15:20:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T15:20:00",
    "affected_tickers": [
     "4961"
@@ -419,7 +419,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T15:22:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T15:22:00",
    "affected_tickers": [
     "2885"
@@ -441,7 +441,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T15:23:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T15:23:00",
    "affected_tickers": [
     "2301"
@@ -463,7 +463,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T15:25:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T15:25:00",
    "affected_tickers": [
     "2301"
@@ -485,7 +485,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T15:45:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T15:45:00",
    "affected_tickers": [
     "6191"
@@ -507,7 +507,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T15:47:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T15:47:00",
    "affected_tickers": [
     "1441"
@@ -529,7 +529,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T15:48:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T15:48:00",
    "affected_tickers": [
     "1303"
@@ -551,7 +551,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T15:57:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T15:57:00",
    "affected_tickers": [
     "3030"
@@ -573,7 +573,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T16:04:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T16:04:00",
    "affected_tickers": [
     "2383"
@@ -595,7 +595,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T16:17:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T16:17:00",
    "affected_tickers": [
     "5306"
@@ -617,7 +617,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T16:28:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T16:28:00",
    "affected_tickers": [
     "2442"
@@ -639,7 +639,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T16:40:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T16:40:00",
    "affected_tickers": [
     "3037"
@@ -661,7 +661,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T16:53:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T16:53:00",
    "affected_tickers": [
     "1590"
@@ -683,7 +683,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T16:56:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T16:56:00",
    "affected_tickers": [
     "6606"
@@ -705,7 +705,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T17:05:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T17:05:00",
    "affected_tickers": [
     "2248"
@@ -727,7 +727,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T17:13:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T17:13:00",
    "affected_tickers": [
     "6689"
@@ -749,7 +749,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T17:19:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T17:19:00",
    "affected_tickers": [
     "4720"
@@ -771,7 +771,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T17:25:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T17:25:00",
    "affected_tickers": [
     "8466"
@@ -793,7 +793,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T17:32:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T17:32:00",
    "affected_tickers": [
     "4720"
@@ -815,7 +815,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T17:33:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T17:33:00",
    "affected_tickers": [
     "6446"
@@ -837,7 +837,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T17:34:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T17:34:00",
    "affected_tickers": [
     "4720"
@@ -859,7 +859,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T17:42:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T17:42:00",
    "affected_tickers": [
     "1341"
@@ -881,7 +881,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T17:45:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T17:45:00",
    "affected_tickers": [
     "2379"
@@ -903,7 +903,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T17:48:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T17:48:00",
    "affected_tickers": [
     "2881"
@@ -925,7 +925,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-02T18:05:00",
    "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T05:38:33",
+   "fetched_at": "2026-12-03T11:00:28",
    "data_asof": "2026-12-02T18:05:00",
    "affected_tickers": [
     "3027"
@@ -949,24 +949,20 @@
    "price": 86.72,
    "chg_pct": 4.77
   },
-  "generated_at": "2026-12-03T05:38:33+08:00",
+  "generated_at": "2026-12-03T11:00:27+08:00",
   "source": "FinMind（USStockPrice、TaiwanExchangeRate、CrudeOilPrices）",
   "note": "美股日期是美國當地交易日；美國前一晚的收盤通常影響隔天台股開盤。這是外部市場資料，股栗子沒有另外驗證。",
   "markets": [
    {
     "symbol": "^SOX",
     "name": "費城半導體指數",
-    "date": "2026-12-01",
-    "close": 9883.19,
-    "prev_close": 9438.71,
-    "chg_pct": 4.71,
-    "streak": 3,
-    "ret_5d": 3.08,
+    "date": "2026-12-02",
+    "close": 9626.8,
+    "prev_close": 9883.19,
+    "chg_pct": -2.59,
+    "streak": -1,
+    "ret_5d": 8.99,
     "recent": [
-     [
-      "2026-11-23",
-      9588.05
-     ],
      [
       "2026-11-24",
       8832.5
@@ -986,23 +982,23 @@
      [
       "2026-12-01",
       9883.19
+     ],
+     [
+      "2026-12-02",
+      9626.8
      ]
     ]
    },
    {
     "symbol": "^IXIC",
     "name": "那斯達克綜合指數",
-    "date": "2026-12-01",
-    "close": 24800.05,
-    "prev_close": 24479.21,
-    "chg_pct": 1.31,
-    "streak": 3,
-    "ret_5d": 2.95,
+    "date": "2026-12-02",
+    "close": 24689.01,
+    "prev_close": 24800.05,
+    "chg_pct": -0.45,
+    "streak": -1,
+    "ret_5d": 4.03,
     "recent": [
-     [
-      "2026-11-23",
-      24089.56
-     ],
      [
       "2026-11-24",
       23733.54
@@ -1022,23 +1018,23 @@
      [
       "2026-12-01",
       24800.05
+     ],
+     [
+      "2026-12-02",
+      24689.01
      ]
     ]
    },
    {
     "symbol": "^GSPC",
     "name": "S&P 500 指數",
-    "date": "2026-12-01",
-    "close": 7404.2,
-    "prev_close": 7344.73,
-    "chg_pct": 0.81,
-    "streak": 3,
-    "ret_5d": 2.31,
+    "date": "2026-12-02",
+    "close": 7401.26,
+    "prev_close": 7404.2,
+    "chg_pct": -0.04,
+    "streak": -1,
+    "ret_5d": 2.78,
     "recent": [
-     [
-      "2026-11-23",
-      7237.17
-     ],
      [
       "2026-11-24",
       7201.09
@@ -1058,23 +1054,23 @@
      [
       "2026-12-01",
       7404.2
+     ],
+     [
+      "2026-12-02",
+      7401.26
      ]
     ]
    },
    {
     "symbol": "^DJI",
     "name": "道瓊工業指數",
-    "date": "2026-12-01",
-    "close": 50935.33,
-    "prev_close": 50823.73,
-    "chg_pct": 0.22,
-    "streak": 6,
-    "ret_5d": 2.7,
+    "date": "2026-12-02",
+    "close": 51257.32,
+    "prev_close": 50935.33,
+    "chg_pct": 0.63,
+    "streak": 7,
+    "ret_5d": 2.48,
     "recent": [
-     [
-      "2026-11-23",
-      49595.31
-     ],
      [
       "2026-11-24",
       50018.7
@@ -1094,23 +1090,23 @@
      [
       "2026-12-01",
       50935.33
+     ],
+     [
+      "2026-12-02",
+      51257.32
      ]
     ]
    },
    {
     "symbol": "TSM",
     "name": "台積電 ADR（美股）",
-    "date": "2026-12-01",
-    "close": 378.32,
-    "prev_close": 365.37,
-    "chg_pct": 3.54,
-    "streak": 3,
-    "ret_5d": 4.05,
+    "date": "2026-12-02",
+    "close": 370.61,
+    "prev_close": 378.32,
+    "chg_pct": -2.04,
+    "streak": -1,
+    "ret_5d": 6.13,
     "recent": [
-     [
-      "2026-11-23",
-      363.6
-     ],
      [
       "2026-11-24",
       349.2
@@ -1130,6 +1126,10 @@
      [
       "2026-12-01",
       378.32
+     ],
+     [
+      "2026-12-02",
+      370.61
      ]
     ]
    }
