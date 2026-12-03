@@ -4331,7 +4331,7 @@ function homeR2() {
     ${C ? `<h3 style="margin:10px 0 4px;font-size:15px">這個月的名單（${esc(C.revenue_month)} 營收，${esc(C.signal_date)} 選出）</h3>
       <div class="tbl"><table class="wrap cmp"><thead><tr><th>股票</th><th class="r">選出→現在</th><th class="r">進場後</th></tr></thead><tbody>${rows}</tbody></table></div>
       <p class="small" style="margin:6px 0 0">${C.avg_since_entry != null ? `${esc(C.entry_date)} 開盤進場到 ${esc(C.as_of)}：平均 <b class="num ${signCls(C.avg_since_entry)}">${pctTxt(C.avg_since_entry)}</b>，0050 ${pctTxt(C.bench_since_entry)}，比 0050 <b class="num ${signCls(C.excess_since_entry)}">${pctTxt(C.excess_since_entry)}</b>。` : ""}出場：${C.exit_date ? `${esc(C.exit_date)} 開盤` : "下個月 11 日起第一個交易日的隔天開盤"}換新名單。</p>` : ""}
-    <p class="faint small" style="margin:4px 0 0">這條規則是影子紀錄：名單在選出當天就固定，不會事後修改；還不是正式選股。停損參考來自個股買賣計畫（回測時沒有用停損）。研究參考，不是投資建議。</p></section>`;
+    <p class="faint small" style="margin:4px 0 0">這條規則是影子紀錄：名單在選出當天就固定，不會事後修改；還不是正式選股。停損參考來自個股買賣計畫；回測沒有證明停損能讓這份名單更好（跌 10% 停損：最慘月份少虧，但平均每月少賺，docs/result_r2stop_1203.md），原規則是抱滿一個月。研究參考，不是投資建議。</p></section>`;
 }
 // ---------- 2026-11-18 買賣計畫：能不能買、合理價、進場、出場（app/buyplan.py 算，這裡只顯示） ----------
 const BUYCLS = { buy: "good", wait_price: "", wait_signal: "", watch: "", avoid: "warn", na: "" };
