@@ -159,3 +159,22 @@ class PremarketQuality(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class HotCap(unittest.TestCase):
+    """2026-12-03 均衡、積極型：近 60 天波動在全市場前 20% 的股票不進前 10 名，往下補滿。"""
+    def test_hot_stock_moves_below_top10(self):
+        from app import liquidity as L
+        items = [(f"{i:04d}", 100 - i, "A", 10) for i in range(15)]
+        rec, exc = L.order(items, variant="A" if False else L.LIVE, hot={"0000", "0003"})
+        top = [x["id"] for x in rec[:L.TOP]]
+        self.assertNotIn("0000", top)
+        self.assertNotIn("0003", top)
+        self.assertEqual(len(top), L.TOP)
+        self.assertEqual(top[0], "0001")
+        self.assertEqual({x["eligibility"] for x in rec if x["id"] in ("0000", "0003")}, {"capped"})
+        self.assertEqual(exc, [])
+
+    def test_stable_mode_not_affected(self):
+        from app import liquidity as L
+        self.assertNotIn("stable", L.HOT_MODES)

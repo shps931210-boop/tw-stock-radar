@@ -123,6 +123,9 @@ def price_metrics(px: pd.DataFrame, idx: pd.Series | None) -> dict:
     m["spark"] = [float(f"{x:.4g}") for x in c[-60:]]
     m["stop_ref"] = _f(min(m.get("ma20") or c[-1], float(np.min(lo[-10:]))))
     # 風險
+    r60 = np.diff(np.log(c[-61:]))
+    if len(r60) >= 40:   # 2026-12-03 近 60 天年化波動（docs/result_overheat_1203.md：均衡、積極型高波動股不進前 10 名）
+        m["vol_60"] = float(np.std(r60, ddof=1) * math.sqrt(250) * 100)
     r = np.diff(np.log(c[-253:]))
     if len(r) >= 120:
         m["vol_1y"] = float(np.std(r) * math.sqrt(252) * 100)
