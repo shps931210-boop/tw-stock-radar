@@ -193,6 +193,9 @@ def score_frame(df: pd.DataFrame, cfg: dict, today) -> tuple[pd.DataFrame, dict]
     # ---------- 第三層：橫斷面百分位與多因子評分 ----------
     df["rs_rank"] = _pctrank(df.get("mom_12_1"), base) if "mom_12_1" in df else None
     df["vol_1y_pct"] = _pctrank(df.get("vol_1y"), base) if "vol_1y" in df else None
+    if "vol_60" in df:   # 百分位的母體和 overheat_study 相同：股價 ≥ 10 元、20 日平均成交金額 ≥ 5,000 萬
+        trad = (pd.to_numeric(df.get("close"), errors="coerce") >= 10) & (pd.to_numeric(df.get("avg_value_20"), errors="coerce") >= 5e7)
+        df["vol_60_pct"] = _pct_vs(pd.to_numeric(df["vol_60"], errors="coerce"), pd.to_numeric(df["vol_60"], errors="coerce").where(trad))
     nonfin = base & ~df["is_financial"]
     gaps = {f: [[] for _ in range(len(df))] for f in list(FACTORS) + ["momentum", "trend"]}
     for f, parts in FACTORS.items():
