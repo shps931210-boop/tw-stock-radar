@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-02T22:07:03",
+ "generated_at": "2026-12-03T15:15:22",
  "summary": {
   "first": "2026-10-16",
-  "last_data": "2026-12-02",
-  "today": "2026-12-02",
-  "expected": 32,
-  "sealed": 27,
-  "on_time": 26,
+  "last_data": "2026-12-03",
+  "today": "2026-12-03",
+  "expected": 33,
+  "sealed": 28,
+  "on_time": 27,
   "missing": [
    "2026-11-09",
    "2026-11-10",
@@ -23,7 +23,7 @@
    "2026-11-13"
   ],
   "unexplained": [],
-  "picks": 27,
+  "picks": 28,
   "pre_open": 8,
   "pre_open_on_time": 8,
   "pre_open_note": "盤前版＝盤前情報：開盤前依隔夜國際市場與收盤後公告更新風險標示，AI 分數沿用前一天收盤後封存的正式預測（還沒有驗證過的事件模型不改分數）。正式前瞻預測是收盤後封存、隔天開盤前就已存在的那一份。",
@@ -38,22 +38,22 @@
    }
   ],
   "matured": {
-   "5": 21,
-   "20": 11,
+   "5": 22,
+   "20": 12,
    "60": 0
   },
   "scorecard": {
-   "generated_at": "2026-12-02T19:53:22",
-   "days": 27,
-   "last": "2026-12-02",
+   "generated_at": "2026-12-03T15:11:14",
+   "days": 28,
+   "last": "2026-12-03",
    "matured": {
-    "5": 20,
-    "20": 11,
+    "5": 21,
+    "20": 12,
     "60": 0
    }
   },
   "next_due": {
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "horizon": "20"
   },
   "scorecard_lag": {
@@ -421,7 +421,7 @@
     },
     "20": {
      "due": "2026-12-03",
-     "matured": false
+     "matured": true
     },
     "60": {
      "due": "2027-01-29",
@@ -820,7 +820,7 @@
    "maturity": {
     "5": {
      "due": "2026-12-03",
-     "matured": false
+     "matured": true
     },
     "20": {
      "due": "2026-12-24",
@@ -968,6 +968,34 @@
     },
     "60": {
      "due": "2027-03-08",
+     "matured": false
+    }
+   }
+  },
+  {
+   "date": "2026-12-03",
+   "trading": true,
+   "entry": "2026-12-04",
+   "picks": true,
+   "pre_open": false,
+   "sealed": true,
+   "generated_at": "2026-12-03T15:10:34",
+   "on_time": true,
+   "model_version": "2026-12-01-8e34e07348",
+   "n": 796,
+   "status": "experimental",
+   "data_ok": true,
+   "maturity": {
+    "5": {
+     "due": "2026-12-11",
+     "matured": false
+    },
+    "20": {
+     "due": "2027-01-04",
+     "matured": false
+    },
+    "60": {
+     "due": "2027-03-09",
      "matured": false
     }
    }
