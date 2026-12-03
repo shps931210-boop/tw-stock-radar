@@ -1,7 +1,109 @@
 {
- "generated_at": "2026-12-02T22:06:01",
+ "generated_at": "2026-12-04T02:27:43",
  "new": [],
  "batches": [
+  {
+   "file": "2026-11-25_h5.json",
+   "signal_date": "2026-11-25",
+   "horizon": 5,
+   "exit": "2026-12-03",
+   "bench_0050": 6.0,
+   "taiex": 8.0,
+   "taiex_window": [
+    "2026-11-25",
+    "2026-12-02"
+   ],
+   "bench_0050_close": 7.75,
+   "corrected": false,
+   "shadow": {
+    "v21": {
+     "ic": 0.224,
+     "mean_net": 8.74,
+     "mean_excess": 2.73,
+     "up_hit": 100.0,
+     "beat_0050": 40.0,
+     "filled": 10
+    },
+    "ridge": {
+     "ic": 0.389,
+     "mean_net": 16.87,
+     "mean_excess": 10.86,
+     "up_hit": 100.0,
+     "beat_0050": 90.0,
+     "filled": 10
+    },
+    "lgbm": {
+     "ic": 0.351,
+     "mean_net": 13.08,
+     "mean_excess": 7.08,
+     "up_hit": 100.0,
+     "beat_0050": 90.0,
+     "filled": 10
+    }
+   },
+   "shadow_on_time": true,
+   "shadow_model": "018f0e6bd6",
+   "official": {
+    "stable": {
+     "mean_net": 3.32,
+     "mean_excess": -2.68,
+     "up_hit": 80.0,
+     "beat_0050": 10.0,
+     "filled": 10
+    },
+    "balanced": {
+     "mean_net": 10.21,
+     "mean_excess": 4.2,
+     "up_hit": 100.0,
+     "beat_0050": 50.0,
+     "filled": 10
+    },
+    "aggressive": {
+     "mean_net": 10.27,
+     "mean_excess": 4.26,
+     "up_hit": 90.0,
+     "beat_0050": 40.0,
+     "filled": 10
+    }
+   },
+   "academic": {
+    "balanced": {
+     "mean_net": 8.74,
+     "mean_excess": 2.73,
+     "beat_0050": 40.0,
+     "big_loss": 0.0,
+     "filled": 10
+    },
+    "balanced_msurge": {
+     "mean_net": 7.42,
+     "mean_excess": 1.41,
+     "beat_0050": 50.0,
+     "big_loss": 0.0,
+     "filled": 10
+    },
+    "aggressive": {
+     "mean_net": 7.32,
+     "mean_excess": 1.32,
+     "beat_0050": 50.0,
+     "big_loss": 10.0,
+     "filled": 10
+    },
+    "aggressive_volcap": {
+     "mean_net": 7.07,
+     "mean_excess": 1.06,
+     "beat_0050": 50.0,
+     "big_loss": 10.0,
+     "filled": 10
+    }
+   },
+   "official_kind": "正式精選",
+   "official_on_time": true,
+   "eligible": {
+    "shadow": true,
+    "official": true,
+    "academic": true
+   }
+  },
   {
    "file": "2026-11-24_h5.json",
    "signal_date": "2026-11-24",
@@ -981,6 +1083,94 @@
      "mean_excess": 1.44,
      "up_hit": 70.0,
      "beat_0050": 60.0,
+     "filled": 10
+    }
+   },
+   "academic": {
+    "balanced": {
+     "mean_net": null,
+     "mean_excess": null,
+     "beat_0050": null,
+     "big_loss": null,
+     "filled": 10
+    },
+    "balanced_msurge": {
+     "mean_net": null,
+     "mean_excess": null,
+     "beat_0050": null,
+     "big_loss": null,
+     "filled": 10
+    }
+   },
+   "official_kind": "正式精選",
+   "official_on_time": true,
+   "eligible": {
+    "shadow": true,
+    "official": true,
+    "academic": false
+   }
+  },
+  {
+   "file": "2026-11-04_h20.json",
+   "signal_date": "2026-11-04",
+   "horizon": 20,
+   "exit": "2026-12-03",
+   "bench_0050": -2.31,
+   "taiex": -3.95,
+   "taiex_window": [
+    "2026-11-04",
+    "2026-12-02"
+   ],
+   "bench_0050_close": -2.55,
+   "corrected": false,
+   "shadow": {
+    "v21": {
+     "ic": 0.054,
+     "mean_net": -11.33,
+     "mean_excess": -9.01,
+     "up_hit": 10.0,
+     "beat_0050": 10.0,
+     "filled": 10
+    },
+    "ridge": {
+     "ic": 0.128,
+     "mean_net": -10.56,
+     "mean_excess": -8.25,
+     "up_hit": 10.0,
+     "beat_0050": 10.0,
+     "filled": 10
+    },
+    "lgbm": {
+     "ic": 0.08,
+     "mean_net": -14.25,
+     "mean_excess": -11.94,
+     "up_hit": 0.0,
+     "beat_0050": 10.0,
+     "filled": 10
+    }
+   },
+   "shadow_on_time": true,
+   "shadow_model": "84867621e3",
+   "official": {
+    "stable": {
+     "mean_net": -4.07,
+     "mean_excess": -1.76,
+     "up_hit": 30.0,
+     "beat_0050": 30.0,
+     "filled": 10
+    },
+    "balanced": {
+     "mean_net": -12.13,
+     "mean_excess": -9.82,
+     "up_hit": 0.0,
+     "beat_0050": 0.0,
+     "filled": 10
+    },
+    "aggressive": {
+     "mean_net": -15.3,
+     "mean_excess": -12.99,
+     "up_hit": 0.0,
+     "beat_0050": 0.0,
      "filled": 10
     }
    },
@@ -3256,6 +3446,11 @@
   },
   {
    "file": "2026-11-03_h5.json",
+   "part": "academic",
+   "why": "沒有記錄行情資料日，無法確認用的是訊號日資料"
+  },
+  {
+   "file": "2026-11-04_h20.json",
    "part": "academic",
    "why": "沒有記錄行情資料日，無法確認用的是訊號日資料"
   },

@@ -77,12 +77,20 @@ def status(g: str, vol_pct, variant: str = LIVE) -> tuple[str, str | None]:
     return "normal", None
 
 
-def order(items: list[tuple], variant: str = LIVE, top: int = TOP) -> tuple[list[dict], list[dict]]:
-    """items：依原始排名排好的 (股票代號, 原始分數, 流動性等級, 波動率百分位)。
+# 2026-12-03（docs/result_overheat_1203.md，使用者 12/3 同意採用）：均衡型、積極型的高波動股不進前 10 名
+HOT_MODES = ("balanced", "aggressive")
+HOT_PCT = 80
+HOT_REASON = f"近 60 天波動在全市場前 {100 - HOT_PCT}%，不列入前 {TOP} 名（最近實盤這類股票輸 0050 最多）"
+
+
+def order(items: list[tuple], variant: str = LIVE, top: int = TOP, hot: set | None = None) -> tuple[list[dict], list[dict]]:
+    """items：依原始排名排好的 (股票代號, 原始分數, 流動性等級, 波動率百分位)。hot：這個模式要排到前 10 名以外的高波動股。
     回傳 (推薦順序, 被排除的)；每筆是 {id, raw, score, eligibility, reason}。原始分數不改，推薦分數只對受限股票封頂。"""
     normal, capped, excluded = [], [], []
     for sid, raw, g, vol in items:
         e, why = status(g, vol, variant)
+        if e == "normal" and hot and sid in hot:
+            e, why = "capped", HOT_REASON
         x = {"id": sid, "raw": raw, "score": raw, "eligibility": e, "reason": why}
         (normal if e == "normal" else capped if e == "capped" else excluded).append(x)
     head, rest = normal[:top], normal[top:]
@@ -131,7 +139,8 @@ def annotate(rows: list[dict], modes) -> None:
     for mode in modes:
         ranked = sorted((r for r in rows if r.get("ai", {}).get("modes", {}).get(mode, {}).get("rank")),
                         key=lambda r: r["ai"]["modes"][mode]["rank"])
-        rec, exc = order([(r["stock_id"], r["ai"]["modes"][mode]["score"], r["liq"]["grade"], r.get("vol_1y_pct")) for r in ranked if not r.get("disposition")])
+        hot = {r["stock_id"] for r in ranked if mode in HOT_MODES and (_num(r.get("vol_60_pct")) or 0) >= HOT_PCT}
+        rec, exc = order([(r["stock_id"], r["ai"]["modes"][mode]["score"], r["liq"]["grade"], r.get("vol_1y_pct")) for r in ranked if not r.get("disposition")], hot=hot)
         exc += [{"id": r["stock_id"], "reason": "處置股票，交易受限，不列入預設 AI 精選"} for r in ranked if r.get("disposition")]
         by = {r["stock_id"]: r for r in ranked}
         n_ok = sum(x["eligibility"] == "normal" for x in rec)

@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T11:00:27",
+ "generated_at": "2026-12-04T06:19:13",
  "quality": {
-  "checked_at": "2026-12-03T11:00:27",
+  "checked_at": "2026-12-04T06:19:13",
   "sources": {
    "calendar": {
     "label": "休市日曆",
@@ -11,50 +11,52 @@
    "announcements": {
     "label": "公司公告",
     "ok": true,
-    "detail": "上市 84 則、上櫃 58 則"
+    "detail": "上市 89 則、上櫃 50 則"
    },
    "news_at": {
     "label": "公告／新聞最後更新",
     "ok": true,
-    "detail": "2026-12-03T11:00:21"
+    "detail": "2026-12-04T06:19:06"
    },
    "global": {
     "label": "國際市場",
     "ok": false,
-    "detail": "WTI 原油只到 2026-12-01已過期"
+    "detail": "費城半導體只到 2026-12-02、台積電 ADR只到 2026-12-02、那斯達克只到 2026-12-02、WTI 原油只到 2026-12-01已過期"
    }
   },
   "source_ok": "3/4",
   "state": "degraded",
-  "duplicates_removed": 5,
-  "latest_event_at": "2026-12-02T22:21:00"
+  "duplicates_removed": 11,
+  "latest_event_at": "2026-12-03T21:13:00"
  },
  "upcoming_holidays": [
   "2027-01-01"
  ],
  "target_date": "2026-12-04",
- "today": "2026-12-03",
+ "today": "2026-12-04",
  "today_trading": true,
  "calendar_ok": true,
- "last_close": "2026-12-02",
+ "last_close": "2026-12-03",
  "status": {
-  "mode": "collect",
+  "mode": "sealed",
   "target_date": "2026-12-04",
-  "since": "2026-12-02T13:30:00",
-  "events": 75,
-  "high": 3
+  "since": "2026-12-03T13:30:00",
+  "events": 152,
+  "high": 8
  },
  "risk": {
-  "level": "偏高",
-  "score": 2,
+  "level": "中性",
+  "score": 0,
   "reasons": [
-   "費城半導體 -2.59%（2026-12-02）下跌",
-   "台積電 ADR -2.04%（2026-12-02）下跌"
+   "隔夜市場沒有明顯異常"
   ],
   "stale": [
+   "費城半導體只到 2026-12-02",
+   "台積電 ADR只到 2026-12-02",
+   "那斯達克只到 2026-12-02",
    "WTI 原油只到 2026-12-01"
   ],
-  "us_session_expected": "2026-12-02",
+  "us_session_expected": "2026-12-03",
   "method": "規則判讀：費半、台積電 ADR、那斯達克漲跌幅門檻＋匯率、油價、高重要性負面公告數；不是預測"
  },
  "flags": [],
@@ -120,6 +122,116 @@
     "航運業"
    ],
    "event_type": "財務危機",
+   "importance": 3,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": true
+  },
+  {
+   "id": "51700228422c4a3c",
+   "kind": "announcement",
+   "title": "代重要子公司VIA CPUPLATFORM CO., LTD. 公告董事會決議現金減資",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-03T14:11:00",
+   "first_seen_at": "2026-12-04T05:37:48",
+   "fetched_at": "2026-12-04T06:19:13",
+   "data_asof": "2026-12-03T14:11:00",
+   "affected_tickers": [
+    "2388"
+   ],
+   "affected_industries": [
+    "電子工業"
+   ],
+   "event_type": "減資／私募",
+   "importance": 3,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": true
+  },
+  {
+   "id": "2653d4fa280722cf",
+   "kind": "announcement",
+   "title": "公告本公司私募普通股收足股款暨訂立增資基準日",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-03T14:26:00",
+   "first_seen_at": "2026-12-04T05:37:48",
+   "fetched_at": "2026-12-04T06:19:13",
+   "data_asof": "2026-12-03T14:26:00",
+   "affected_tickers": [
+    "1527"
+   ],
+   "affected_industries": [
+    "電機機械"
+   ],
+   "event_type": "減資／私募",
+   "importance": 3,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": true
+  },
+  {
+   "id": "eb2e2293b9aa6800",
+   "kind": "announcement",
+   "title": "公告本公司限制員工權利新股收回註銷減資完成變更登記",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-03T15:15:00",
+   "first_seen_at": "2026-12-04T05:37:48",
+   "fetched_at": "2026-12-04T06:19:13",
+   "data_asof": "2026-12-03T15:15:00",
+   "affected_tickers": [
+    "5222"
+   ],
+   "affected_industries": [
+    "電子工業"
+   ],
+   "event_type": "減資／私募",
+   "importance": 3,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": false
+  },
+  {
+   "id": "33779c8196eea7f3",
+   "kind": "announcement",
+   "title": "代子公司群益私募股權(股)公司與群益創業投資(股)公司 公告合併案",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-03T16:15:00",
+   "first_seen_at": "2026-12-04T05:37:48",
+   "fetched_at": "2026-12-04T06:19:13",
+   "data_asof": "2026-12-03T16:15:00",
+   "affected_tickers": [
+    "6005"
+   ],
+   "affected_industries": [
+    "金融保險"
+   ],
+   "event_type": "合併收購",
+   "importance": 3,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": true
+  },
+  {
+   "id": "d74d53f62962a764",
+   "kind": "announcement",
+   "title": "代子公司柏承(南通)微電子科技有限公司公告董事會決議 減資事宜",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-03T17:29:00",
+   "first_seen_at": "2026-12-04T05:37:48",
+   "fetched_at": "2026-12-04T06:19:13",
+   "data_asof": "2026-12-03T17:29:00",
+   "affected_tickers": [
+    "6141"
+   ],
+   "affected_industries": [
+    "電子零組件業"
+   ],
+   "event_type": "減資／私募",
    "importance": 3,
    "direction": "不確定",
    "confidence": "官方公告",
@@ -828,119 +940,9 @@
    "direction": "不確定",
    "confidence": "官方公告",
    "novel": true
-  },
-  {
-   "id": "43db0b1eebb238bb",
-   "kind": "announcement",
-   "title": "代重要子公司德淵國際有限公司公告 董事會決議發放現金股利",
-   "source": "公開資訊觀測站（上市重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-02T17:34:00",
-   "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T11:00:28",
-   "data_asof": "2026-12-02T17:34:00",
-   "affected_tickers": [
-    "4720"
-   ],
-   "affected_industries": [
-    "化學生技醫療"
-   ],
-   "event_type": "股利",
-   "importance": 2,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": true
-  },
-  {
-   "id": "ae94041985eba018",
-   "kind": "announcement",
-   "title": "本公司受邀參加中國信託證券法人說明會，說明本公司之財務及營運概況",
-   "source": "公開資訊觀測站（上市重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-02T17:42:00",
-   "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T11:00:28",
-   "data_asof": "2026-12-02T17:42:00",
-   "affected_tickers": [
-    "1341"
-   ],
-   "affected_industries": [
-    "塑膠工業"
-   ],
-   "event_type": "法說會",
-   "importance": 2,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": true
-  },
-  {
-   "id": "9f70781b58098559",
-   "kind": "announcement",
-   "title": "代重要子公司REALTEK SINGAPORE PTE. LTD. 公告董事會決議發放股利",
-   "source": "公開資訊觀測站（上市重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-02T17:45:00",
-   "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T11:00:28",
-   "data_asof": "2026-12-02T17:45:00",
-   "affected_tickers": [
-    "2379"
-   ],
-   "affected_industries": [
-    "電子工業"
-   ],
-   "event_type": "股利",
-   "importance": 2,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": true
-  },
-  {
-   "id": "3927a0dfc7f6d4e5",
-   "kind": "announcement",
-   "title": "富邦金控代子公司台北富邦銀行公告擬取得富邦人壽保險 無擔保累積次順位普通公司債",
-   "source": "公開資訊觀測站（上市重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-02T17:48:00",
-   "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T11:00:28",
-   "data_asof": "2026-12-02T17:48:00",
-   "affected_tickers": [
-    "2881"
-   ],
-   "affected_industries": [
-    "金融保險"
-   ],
-   "event_type": "籌資",
-   "importance": 2,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": true
-  },
-  {
-   "id": "1a73110632da1c03",
-   "kind": "announcement",
-   "title": "代子公司盛齊綠能股份有限公司公告民事訴訟之判決結果",
-   "source": "公開資訊觀測站（上市重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-02T18:05:00",
-   "first_seen_at": "2026-12-03T05:36:22",
-   "fetched_at": "2026-12-03T11:00:28",
-   "data_asof": "2026-12-02T18:05:00",
-   "affected_tickers": [
-    "3027"
-   ],
-   "affected_industries": [
-    "電子工業"
-   ],
-   "event_type": "訴訟與調查",
-   "importance": 2,
-   "direction": "負面",
-   "confidence": "官方公告",
-   "novel": true
   }
  ],
- "event_count": 75,
+ "event_count": 152,
  "global": {
   "schema_version": 1,
   "oil": {
@@ -949,7 +951,7 @@
    "price": 86.72,
    "chg_pct": 4.77
   },
-  "generated_at": "2026-12-03T11:00:27+08:00",
+  "generated_at": "2026-12-04T06:19:12+08:00",
   "source": "FinMind（USStockPrice、TaiwanExchangeRate、CrudeOilPrices）",
   "note": "美股日期是美國當地交易日；美國前一晚的收盤通常影響隔天台股開盤。這是外部市場資料，股栗子沒有另外驗證。",
   "markets": [
@@ -1136,10 +1138,10 @@
   ],
   "fx_usd": {
    "name": "美元兌新台幣（台灣銀行即期中價）",
-   "date": "2026-12-02",
-   "rate": 33.02,
-   "prev": 32.955,
-   "chg": 0.065,
+   "date": "2026-12-03",
+   "rate": 32.95,
+   "prev": 33.02,
+   "chg": -0.07,
    "note": "數字變大代表新台幣貶值"
   },
   "warnings": []
