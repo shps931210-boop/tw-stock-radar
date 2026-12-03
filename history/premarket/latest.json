@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-04T05:37:57",
+ "generated_at": "2026-12-04T06:19:13",
  "quality": {
-  "checked_at": "2026-12-04T05:37:57",
+  "checked_at": "2026-12-04T06:19:13",
   "sources": {
    "calendar": {
     "label": "休市日曆",
@@ -16,12 +16,12 @@
    "news_at": {
     "label": "公告／新聞最後更新",
     "ok": true,
-    "detail": "2026-12-04T05:37:50"
+    "detail": "2026-12-04T06:19:06"
    },
    "global": {
     "label": "國際市場",
     "ok": false,
-    "detail": "WTI 原油只到 2026-12-01已過期"
+    "detail": "費城半導體只到 2026-12-02、台積電 ADR只到 2026-12-02、那斯達克只到 2026-12-02、WTI 原油只到 2026-12-01已過期"
    }
   },
   "source_ok": "3/4",
@@ -38,23 +38,25 @@
  "calendar_ok": true,
  "last_close": "2026-12-03",
  "status": {
-  "mode": "collect",
+  "mode": "sealed",
   "target_date": "2026-12-04",
   "since": "2026-12-03T13:30:00",
   "events": 152,
   "high": 8
  },
  "risk": {
-  "level": "偏高",
-  "score": 2,
+  "level": "中性",
+  "score": 0,
   "reasons": [
-   "費城半導體 -2.59%（2026-12-02）下跌",
-   "台積電 ADR -2.04%（2026-12-02）下跌"
+   "隔夜市場沒有明顯異常"
   ],
   "stale": [
+   "費城半導體只到 2026-12-02",
+   "台積電 ADR只到 2026-12-02",
+   "那斯達克只到 2026-12-02",
    "WTI 原油只到 2026-12-01"
   ],
-  "us_session_expected": "2026-12-02",
+  "us_session_expected": "2026-12-03",
   "method": "規則判讀：費半、台積電 ADR、那斯達克漲跌幅門檻＋匯率、油價、高重要性負面公告數；不是預測"
  },
  "flags": [],
@@ -133,7 +135,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-03T14:11:00",
    "first_seen_at": "2026-12-04T05:37:48",
-   "fetched_at": "2026-12-04T05:37:57",
+   "fetched_at": "2026-12-04T06:19:13",
    "data_asof": "2026-12-03T14:11:00",
    "affected_tickers": [
     "2388"
@@ -155,7 +157,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-03T14:26:00",
    "first_seen_at": "2026-12-04T05:37:48",
-   "fetched_at": "2026-12-04T05:37:57",
+   "fetched_at": "2026-12-04T06:19:13",
    "data_asof": "2026-12-03T14:26:00",
    "affected_tickers": [
     "1527"
@@ -177,7 +179,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-03T15:15:00",
    "first_seen_at": "2026-12-04T05:37:48",
-   "fetched_at": "2026-12-04T05:37:57",
+   "fetched_at": "2026-12-04T06:19:13",
    "data_asof": "2026-12-03T15:15:00",
    "affected_tickers": [
     "5222"
@@ -199,7 +201,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-03T16:15:00",
    "first_seen_at": "2026-12-04T05:37:48",
-   "fetched_at": "2026-12-04T05:37:57",
+   "fetched_at": "2026-12-04T06:19:13",
    "data_asof": "2026-12-03T16:15:00",
    "affected_tickers": [
     "6005"
@@ -221,7 +223,7 @@
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
    "published_at": "2026-12-03T17:29:00",
    "first_seen_at": "2026-12-04T05:37:48",
-   "fetched_at": "2026-12-04T05:37:57",
+   "fetched_at": "2026-12-04T06:19:13",
    "data_asof": "2026-12-03T17:29:00",
    "affected_tickers": [
     "6141"
@@ -949,7 +951,7 @@
    "price": 86.72,
    "chg_pct": 4.77
   },
-  "generated_at": "2026-12-04T05:37:56+08:00",
+  "generated_at": "2026-12-04T06:19:12+08:00",
   "source": "FinMind（USStockPrice、TaiwanExchangeRate、CrudeOilPrices）",
   "note": "美股日期是美國當地交易日；美國前一晚的收盤通常影響隔天台股開盤。這是外部市場資料，股栗子沒有另外驗證。",
   "markets": [
