@@ -1,0 +1,1519 @@
+{
+ "schema_version": 1,
+ "prereg": "docs/prereg_overheat_1203.md",
+ "generated_at": "2026-12-03T11:29:39",
+ "data_end": "2026-12-02",
+ "t_need": 2.7,
+ "pct": 0.8,
+ "history": {
+  "periods": 89,
+  "results": {
+   "stable": {
+    "name": "穩健型",
+    "base": {
+     "dev": {
+      "periods": 67,
+      "total": 123.88,
+      "bench_total": 188.49,
+      "avg_excess": -0.38,
+      "t_excess": -0.59,
+      "beat_0050": 44.8,
+      "mdd": -30.79,
+      "big_loss": 4.5
+     },
+     "holdout": {
+      "periods": 22,
+      "total": -11.58,
+      "bench_total": 91.06,
+      "avg_excess": -3.76,
+      "t_excess": -2.61,
+      "beat_0050": 31.8,
+      "mdd": -19.37,
+      "big_loss": 9.1
+     },
+     "halves": [
+      -0.76,
+      0.0
+     ],
+     "dev_up": -1.59,
+     "dev_down": 1.54,
+     "holdout_up": -6.99,
+     "holdout_down": 1.88
+    },
+    "OH": {
+     "dev": {
+      "periods": 67,
+      "total": 138.06,
+      "bench_total": 188.49,
+      "avg_excess": -0.28,
+      "t_excess": -0.45,
+      "beat_0050": 46.3,
+      "mdd": -27.49,
+      "big_loss": 4.5
+     },
+     "holdout": {
+      "periods": 22,
+      "total": -11.99,
+      "bench_total": 91.06,
+      "avg_excess": -3.78,
+      "t_excess": -2.62,
+      "beat_0050": 31.8,
+      "mdd": -19.74,
+      "big_loss": 9.1
+     },
+     "halves": [
+      -0.69,
+      0.11
+     ],
+     "dev_up": -1.44,
+     "dev_down": 1.53,
+     "holdout_up": -7.02,
+     "holdout_down": 1.88,
+     "vs_base": {
+      "dev": 0.09,
+      "t": 0.74,
+      "halves": [
+       0.07,
+       0.11
+      ],
+      "holdout": -0.02
+     },
+     "improves": false,
+     "checks": {
+      "開發段平均贏 0050 且 t ≥ 2.7": false,
+      "開發段前後兩半都贏 0050": false,
+      "保留段平均贏 0050": false
+     },
+     "passed": false,
+     "avg_removed": 0.19
+    },
+    "V80": {
+     "dev": {
+      "periods": 67,
+      "total": 122.39,
+      "bench_total": 188.49,
+      "avg_excess": -0.38,
+      "t_excess": -0.61,
+      "beat_0050": 46.3,
+      "mdd": -30.45,
+      "big_loss": 4.5
+     },
+     "holdout": {
+      "periods": 22,
+      "total": -13.86,
+      "bench_total": 91.06,
+      "avg_excess": -3.88,
+      "t_excess": -2.67,
+      "beat_0050": 31.8,
+      "mdd": -21.45,
+      "big_loss": 9.1
+     },
+     "halves": [
+      -0.79,
+      0.01
+     ],
+     "dev_up": -1.49,
+     "dev_down": 1.36,
+     "holdout_up": -7.17,
+     "holdout_down": 1.88,
+     "vs_base": {
+      "dev": -0.01,
+      "t": -0.06,
+      "halves": [
+       -0.03,
+       0.01
+      ],
+      "holdout": -0.12
+     },
+     "improves": false,
+     "checks": {
+      "開發段平均贏 0050 且 t ≥ 2.7": false,
+      "開發段前後兩半都贏 0050": false,
+      "保留段平均贏 0050": false
+     },
+     "passed": false,
+     "avg_removed": 0.35
+    },
+    "M80": {
+     "dev": {
+      "periods": 67,
+      "total": 91.62,
+      "bench_total": 188.49,
+      "avg_excess": -0.6,
+      "t_excess": -0.89,
+      "beat_0050": 37.3,
+      "mdd": -34.74,
+      "big_loss": 4.5
+     },
+     "holdout": {
+      "periods": 22,
+      "total": -3.72,
+      "bench_total": 91.06,
+      "avg_excess": -3.33,
+      "t_excess": -2.32,
+      "beat_0050": 31.8,
+      "mdd": -17.06,
+      "big_loss": 9.1
+     },
+     "halves": [
+      -0.93,
+      -0.28
+     ],
+     "dev_up": -1.63,
+     "dev_down": 1.03,
+     "holdout_up": -6.24,
+     "holdout_down": 1.76,
+     "vs_base": {
+      "dev": -0.23,
+      "t": -0.69,
+      "halves": [
+       -0.17,
+       -0.28
+      ],
+      "holdout": 0.43
+     },
+     "improves": false,
+     "checks": {
+      "開發段平均贏 0050 且 t ≥ 2.7": false,
+      "開發段前後兩半都贏 0050": false,
+      "保留段平均贏 0050": false
+     },
+     "passed": false,
+     "avg_removed": 2.15
+    }
+   },
+   "balanced": {
+    "name": "均衡型",
+    "base": {
+     "dev": {
+      "periods": 67,
+      "total": 131.83,
+      "bench_total": 188.49,
+      "avg_excess": -0.26,
+      "t_excess": -0.27,
+      "beat_0050": 47.8,
+      "mdd": -33.16,
+      "big_loss": 4.5
+     },
+     "holdout": {
+      "periods": 22,
+      "total": -15.43,
+      "bench_total": 91.06,
+      "avg_excess": -3.84,
+      "t_excess": -2.14,
+      "beat_0050": 31.8,
+      "mdd": -29.76,
+      "big_loss": 4.5
+     },
+     "halves": [
+      -0.38,
+      -0.13
+     ],
+     "dev_up": -1.72,
+     "dev_down": 2.06,
+     "holdout_up": -6.3,
+     "holdout_down": 0.48
+    },
+    "OH": {
+     "dev": {
+      "periods": 67,
+      "total": 75.68,
+      "bench_total": 188.49,
+      "avg_excess": -0.7,
+      "t_excess": -0.81,
+      "beat_0050": 44.8,
+      "mdd": -35.76,
+      "big_loss": 6.0
+     },
+     "holdout": {
+      "periods": 22,
+      "total": -0.02,
+      "bench_total": 91.06,
+      "avg_excess": -3.06,
+      "t_excess": -1.78,
+      "beat_0050": 36.4,
+      "mdd": -28.94,
+      "big_loss": 4.5
+     },
+     "halves": [
+      -1.05,
+      -0.37
+     ],
+     "dev_up": -2.24,
+     "dev_down": 1.72,
+     "holdout_up": -5.4,
+     "holdout_down": 1.03,
+     "vs_base": {
+      "dev": -0.45,
+      "t": -1.04,
+      "halves": [
+       -0.67,
+       -0.23
+      ],
+      "holdout": 0.78
+     },
+     "improves": false,
+     "checks": {
+      "開發段平均贏 0050 且 t ≥ 2.7": false,
+      "開發段前後兩半都贏 0050": false,
+      "保留段平均贏 0050": false
+     },
+     "passed": false,
+     "avg_removed": 1.18
+    },
+    "V80": {
+     "dev": {
+      "periods": 67,
+      "total": 117.96,
+      "bench_total": 188.49,
+      "avg_excess": -0.43,
+      "t_excess": -0.58,
+      "beat_0050": 46.3,
+      "mdd": -32.98,
+      "big_loss": 3.0
+     },
+     "holdout": {
+      "periods": 22,
+      "total": 7.87,
+      "bench_total": 91.06,
+      "avg_excess": -2.76,
+      "t_excess": -1.69,
+      "beat_0050": 36.4,
+      "mdd": -27.01,
+      "big_loss": 4.5
+     },
+     "halves": [
+      -0.47,
+      -0.38
+     ],
+     "dev_up": -1.89,
+     "dev_down": 1.88,
+     "holdout_up": -5.17,
+     "holdout_down": 1.46,
+     "vs_base": {
+      "dev": -0.17,
+      "t": -0.32,
+      "halves": [
+       -0.09,
+       -0.24
+      ],
+      "holdout": 1.08
+     },
+     "improves": false,
+     "checks": {
+      "開發段平均贏 0050 且 t ≥ 2.7": false,
+      "開發段前後兩半都贏 0050": false,
+      "保留段平均贏 0050": false
+     },
+     "passed": false,
+     "avg_removed": 2.34
+    },
+    "M80": {
+     "dev": {
+      "periods": 67,
+      "total": 26.36,
+      "bench_total": 188.49,
+      "avg_excess": -1.17,
+      "t_excess": -1.31,
+      "beat_0050": 37.3,
+      "mdd": -42.31,
+      "big_loss": 4.5
+     },
+     "holdout": {
+      "periods": 22,
+      "total": 3.75,
+      "bench_total": 91.06,
+      "avg_excess": -2.86,
+      "t_excess": -2.1,
+      "beat_0050": 36.4,
+      "mdd": -24.57,
+      "big_loss": 9.1
+     },
+     "halves": [
+      -1.8,
+      -0.56
+     ],
+     "dev_up": -2.64,
+     "dev_down": 1.14,
+     "holdout_up": -5.13,
+     "holdout_down": 1.11,
+     "vs_base": {
+      "dev": -0.92,
+      "t": -1.7,
+      "halves": [
+       -1.42,
+       -0.43
+      ],
+      "holdout": 0.98
+     },
+     "improves": false,
+     "checks": {
+      "開發段平均贏 0050 且 t ≥ 2.7": false,
+      "開發段前後兩半都贏 0050": false,
+      "保留段平均贏 0050": false
+     },
+     "passed": false,
+     "avg_removed": 3.13
+    }
+   },
+   "aggressive": {
+    "name": "積極型",
+    "base": {
+     "dev": {
+      "periods": 67,
+      "total": 355.66,
+      "bench_total": 188.49,
+      "avg_excess": 0.95,
+      "t_excess": 0.9,
+      "beat_0050": 49.3,
+      "mdd": -38.25,
+      "big_loss": 6.0
+     },
+     "holdout": {
+      "periods": 22,
+      "total": -4.3,
+      "bench_total": 91.06,
+      "avg_excess": -2.17,
+      "t_excess": -0.79,
+      "beat_0050": 45.5,
+      "mdd": -58.16,
+      "big_loss": 27.3
+     },
+     "halves": [
+      0.74,
+      1.16
+     ],
+     "dev_up": 0.59,
+     "dev_down": 1.52,
+     "holdout_up": -0.55,
+     "holdout_down": -4.99
+    },
+    "OH": {
+     "dev": {
+      "periods": 67,
+      "total": 129.82,
+      "bench_total": 188.49,
+      "avg_excess": -0.23,
+      "t_excess": -0.27,
+      "beat_0050": 44.8,
+      "mdd": -36.07,
+      "big_loss": 9.0
+     },
+     "holdout": {
+      "periods": 22,
+      "total": 27.94,
+      "bench_total": 91.06,
+      "avg_excess": -1.29,
+      "t_excess": -0.61,
+      "beat_0050": 36.4,
+      "mdd": -46.12,
+      "big_loss": 18.2
+     },
+     "halves": [
+      0.0,
+      -0.46
+     ],
+     "dev_up": -1.07,
+     "dev_down": 1.09,
+     "holdout_up": -0.9,
+     "holdout_down": -1.98,
+     "vs_base": {
+      "dev": -1.18,
+      "t": -2.02,
+      "halves": [
+       -0.74,
+       -1.61
+      ],
+      "holdout": 0.87
+     },
+     "improves": false,
+     "checks": {
+      "開發段平均贏 0050 且 t ≥ 2.7": false,
+      "開發段前後兩半都贏 0050": false,
+      "保留段平均贏 0050": false
+     },
+     "passed": false,
+     "avg_removed": 4.4
+    },
+    "V80": {
+     "dev": {
+      "periods": 67,
+      "total": 144.07,
+      "bench_total": 188.49,
+      "avg_excess": -0.17,
+      "t_excess": -0.21,
+      "beat_0050": 46.3,
+      "mdd": -30.61,
+      "big_loss": 6.0
+     },
+     "holdout": {
+      "periods": 22,
+      "total": 49.53,
+      "bench_total": 91.06,
+      "avg_excess": -0.62,
+      "t_excess": -0.29,
+      "beat_0050": 36.4,
+      "mdd": -39.09,
+      "big_loss": 18.2
+     },
+     "halves": [
+      0.68,
+      -1.0
+     ],
+     "dev_up": -1.6,
+     "dev_down": 2.08,
+     "holdout_up": -0.61,
+     "holdout_down": -0.64,
+     "vs_base": {
+      "dev": -1.13,
+      "t": -1.5,
+      "halves": [
+       -0.06,
+       -2.16
+      ],
+      "holdout": 1.54
+     },
+     "improves": false,
+     "checks": {
+      "開發段平均贏 0050 且 t ≥ 2.7": false,
+      "開發段前後兩半都贏 0050": false,
+      "保留段平均贏 0050": false
+     },
+     "passed": false,
+     "avg_removed": 5.52
+    },
+    "M80": {
+     "dev": {
+      "periods": 67,
+      "total": 38.67,
+      "bench_total": 188.49,
+      "avg_excess": -1.03,
+      "t_excess": -1.27,
+      "beat_0050": 37.3,
+      "mdd": -33.73,
+      "big_loss": 9.0
+     },
+     "holdout": {
+      "periods": 22,
+      "total": 8.12,
+      "bench_total": 91.06,
+      "avg_excess": -2.18,
+      "t_excess": -1.06,
+      "beat_0050": 45.5,
+      "mdd": -49.08,
+      "big_loss": 18.2
+     },
+     "halves": [
+      -1.01,
+      -1.05
+     ],
+     "dev_up": -1.81,
+     "dev_down": 0.21,
+     "holdout_up": -2.62,
+     "holdout_down": -1.41,
+     "vs_base": {
+      "dev": -1.98,
+      "t": -2.66,
+      "halves": [
+       -1.75,
+       -2.2
+      ],
+      "holdout": -0.02
+     },
+     "improves": false,
+     "checks": {
+      "開發段平均贏 0050 且 t ≥ 2.7": false,
+      "開發段前後兩半都贏 0050": false,
+      "保留段平均贏 0050": false
+     },
+     "passed": false,
+     "avg_removed": 6.65
+    }
+   }
+  },
+  "base_overheated_per_period": {
+   "stable": 0.19,
+   "balanced": 1.18,
+   "aggressive": 4.4
+  }
+ },
+ "live": {
+  "h20": {
+   "batches": 16,
+   "avg_excess_vs_0050": {
+    "stable": {
+     "base": 1.15,
+     "OH": 1.17,
+     "V80": 1.17,
+     "M80": 1.49
+    },
+    "balanced": {
+     "base": -8.29,
+     "OH": -6.75,
+     "V80": -4.83,
+     "M80": -7.78
+    },
+    "aggressive": {
+     "base": -19.09,
+     "OH": -13.97,
+     "V80": -11.36,
+     "M80": -15.41
+    }
+   },
+   "rows": [
+    {
+     "signal": "2026-10-08",
+     "bench": -11.56,
+     "stable": {
+      "base": 1.25,
+      "OH": 1.51,
+      "V80": 1.51,
+      "M80": 1.18
+     },
+     "balanced": {
+      "base": -5.49,
+      "OH": -1.18,
+      "V80": -2.88,
+      "M80": -1.68
+     },
+     "aggressive": {
+      "base": -14.2,
+      "OH": -12.75,
+      "V80": -11.22,
+      "M80": -9.59
+     }
+    },
+    {
+     "signal": "2026-10-12",
+     "bench": -8.04,
+     "stable": {
+      "base": 6.55,
+      "OH": 6.55,
+      "V80": 6.55,
+      "M80": 3.4
+     },
+     "balanced": {
+      "base": -5.18,
+      "OH": -5.32,
+      "V80": -3.85,
+      "M80": -5.44
+     },
+     "aggressive": {
+      "base": -16.92,
+      "OH": -12.2,
+      "V80": -11.7,
+      "M80": -11.67
+     }
+    },
+    {
+     "signal": "2026-10-13",
+     "bench": -8.98,
+     "stable": {
+      "base": 1.93,
+      "OH": 1.93,
+      "V80": 1.93,
+      "M80": -0.1
+     },
+     "balanced": {
+      "base": -4.51,
+      "OH": -4.37,
+      "V80": -2.29,
+      "M80": -5.3
+     },
+     "aggressive": {
+      "base": -17.43,
+      "OH": -11.38,
+      "V80": -11.83,
+      "M80": -12.34
+     }
+    },
+    {
+     "signal": "2026-10-14",
+     "bench": -8.13,
+     "stable": {
+      "base": 1.16,
+      "OH": 1.16,
+      "V80": 1.16,
+      "M80": -0.84
+     },
+     "balanced": {
+      "base": -6.67,
+      "OH": -4.5,
+      "V80": -1.41,
+      "M80": -4.94
+     },
+     "aggressive": {
+      "base": -17.06,
+      "OH": -12.72,
+      "V80": -12.38,
+      "M80": -12.55
+     }
+    },
+    {
+     "signal": "2026-10-15",
+     "bench": -13.61,
+     "stable": {
+      "base": 4.76,
+      "OH": 4.76,
+      "V80": 4.76,
+      "M80": 2.27
+     },
+     "balanced": {
+      "base": -5.49,
+      "OH": -4.6,
+      "V80": -0.72,
+      "M80": -6.19
+     },
+     "aggressive": {
+      "base": -20.26,
+      "OH": -14.44,
+      "V80": -12.06,
+      "M80": -17.96
+     }
+    },
+    {
+     "signal": "2026-10-16",
+     "bench": -10.94,
+     "stable": {
+      "base": 1.12,
+      "OH": 1.12,
+      "V80": 1.12,
+      "M80": 0.55
+     },
+     "balanced": {
+      "base": -5.37,
+      "OH": -5.37,
+      "V80": 0.01,
+      "M80": -5.46
+     },
+     "aggressive": {
+      "base": -16.51,
+      "OH": -10.95,
+      "V80": -8.61,
+      "M80": -18.1
+     }
+    },
+    {
+     "signal": "2026-10-19",
+     "bench": -12.63,
+     "stable": {
+      "base": 3.46,
+      "OH": 3.46,
+      "V80": 3.46,
+      "M80": 6.03
+     },
+     "balanced": {
+      "base": -7.13,
+      "OH": -4.17,
+      "V80": -2.38,
+      "M80": -6.09
+     },
+     "aggressive": {
+      "base": -22.36,
+      "OH": -15.83,
+      "V80": -6.77,
+      "M80": -23.79
+     }
+    },
+    {
+     "signal": "2026-10-20",
+     "bench": -19.81,
+     "stable": {
+      "base": 5.46,
+      "OH": 5.46,
+      "V80": 5.46,
+      "M80": 5.27
+     },
+     "balanced": {
+      "base": -8.59,
+      "OH": -5.73,
+      "V80": -2.13,
+      "M80": -9.41
+     },
+     "aggressive": {
+      "base": -26.76,
+      "OH": -17.89,
+      "V80": -12.54,
+      "M80": -21.0
+     }
+    },
+    {
+     "signal": "2026-10-21",
+     "bench": -22.53,
+     "stable": {
+      "base": 2.64,
+      "OH": 2.64,
+      "V80": 2.64,
+      "M80": 5.09
+     },
+     "balanced": {
+      "base": -9.18,
+      "OH": -6.66,
+      "V80": -3.56,
+      "M80": -9.43
+     },
+     "aggressive": {
+      "base": -26.25,
+      "OH": -18.41,
+      "V80": -14.39,
+      "M80": -19.2
+     }
+    },
+    {
+     "signal": "2026-10-22",
+     "bench": -10.64,
+     "stable": {
+      "base": -0.8,
+      "OH": -0.8,
+      "V80": -0.8,
+      "M80": 2.43
+     },
+     "balanced": {
+      "base": -10.59,
+      "OH": -7.33,
+      "V80": -3.59,
+      "M80": -8.48
+     },
+     "aggressive": {
+      "base": -25.31,
+      "OH": -18.84,
+      "V80": -12.22,
+      "M80": -19.64
+     }
+    },
+    {
+     "signal": "2026-10-27",
+     "bench": -15.37,
+     "stable": {
+      "base": 1.69,
+      "OH": 1.69,
+      "V80": 1.69,
+      "M80": 4.76
+     },
+     "balanced": {
+      "base": -11.07,
+      "OH": -7.86,
+      "V80": -7.11,
+      "M80": -9.15
+     },
+     "aggressive": {
+      "base": -22.53,
+      "OH": -18.43,
+      "V80": -16.62,
+      "M80": -21.62
+     }
+    },
+    {
+     "signal": "2026-10-28",
+     "bench": -15.69,
+     "stable": {
+      "base": 2.0,
+      "OH": 2.0,
+      "V80": 2.0,
+      "M80": 2.89
+     },
+     "balanced": {
+      "base": -7.95,
+      "OH": -7.95,
+      "V80": -5.58,
+      "M80": -8.62
+     },
+     "aggressive": {
+      "base": -18.25,
+      "OH": -14.53,
+      "V80": -12.47,
+      "M80": -12.46
+     }
+    },
+    {
+     "signal": "2026-10-29",
+     "bench": -11.45,
+     "stable": {
+      "base": 1.49,
+      "OH": 1.49,
+      "V80": 1.49,
+      "M80": 1.73
+     },
+     "balanced": {
+      "base": -9.51,
+      "OH": -7.65,
+      "V80": -6.23,
+      "M80": -7.65
+     },
+     "aggressive": {
+      "base": -16.14,
+      "OH": -12.83,
+      "V80": -10.78,
+      "M80": -12.83
+     }
+    },
+    {
+     "signal": "2026-10-30",
+     "bench": -7.79,
+     "stable": {
+      "base": -5.68,
+      "OH": -5.68,
+      "V80": -5.68,
+      "M80": -2.15
+     },
+     "balanced": {
+      "base": -13.54,
+      "OH": -12.84,
+      "V80": -12.72,
+      "M80": -12.46
+     },
+     "aggressive": {
+      "base": -18.34,
+      "OH": -12.8,
+      "V80": -12.8,
+      "M80": -11.65
+     }
+    },
+    {
+     "signal": "2026-11-02",
+     "bench": -5.37,
+     "stable": {
+      "base": -6.96,
+      "OH": -6.96,
+      "V80": -6.96,
+      "M80": -4.99
+     },
+     "balanced": {
+      "base": -11.69,
+      "OH": -11.69,
+      "V80": -12.46,
+      "M80": -13.06
+     },
+     "aggressive": {
+      "base": -15.86,
+      "OH": -10.4,
+      "V80": -7.63,
+      "M80": -9.97
+     }
+    },
+    {
+     "signal": "2026-11-03",
+     "bench": -1.53,
+     "stable": {
+      "base": -1.65,
+      "OH": -1.65,
+      "V80": -1.65,
+      "M80": -3.7
+     },
+     "balanced": {
+      "base": -10.76,
+      "OH": -10.76,
+      "V80": -10.31,
+      "M80": -11.05
+     },
+     "aggressive": {
+      "base": -11.33,
+      "OH": -9.07,
+      "V80": -7.72,
+      "M80": -12.26
+     }
+    }
+   ]
+  },
+  "h5": {
+   "batches": 26,
+   "avg_excess_vs_0050": {
+    "stable": {
+     "base": -0.99,
+     "OH": -1.01,
+     "V80": -1.01,
+     "M80": -1.18
+    },
+    "balanced": {
+     "base": -1.55,
+     "OH": -1.37,
+     "V80": -1.28,
+     "M80": -1.3
+    },
+    "aggressive": {
+     "base": -5.1,
+     "OH": -3.9,
+     "V80": -3.58,
+     "M80": -4.08
+    }
+   },
+   "rows": [
+    {
+     "signal": "2026-10-08",
+     "bench": -5.91,
+     "stable": {
+      "base": 3.75,
+      "OH": 3.19,
+      "V80": 3.19,
+      "M80": 2.53
+     },
+     "balanced": {
+      "base": -1.84,
+      "OH": 0.33,
+      "V80": 1.03,
+      "M80": -0.64
+     },
+     "aggressive": {
+      "base": -5.32,
+      "OH": -3.75,
+      "V80": -2.6,
+      "M80": -2.1
+     }
+    },
+    {
+     "signal": "2026-10-12",
+     "bench": -4.35,
+     "stable": {
+      "base": 3.8,
+      "OH": 3.8,
+      "V80": 3.8,
+      "M80": 2.58
+     },
+     "balanced": {
+      "base": -1.36,
+      "OH": -0.83,
+      "V80": -0.84,
+      "M80": -1.54
+     },
+     "aggressive": {
+      "base": -6.45,
+      "OH": -4.02,
+      "V80": -4.57,
+      "M80": -3.33
+     }
+    },
+    {
+     "signal": "2026-10-13",
+     "bench": -3.72,
+     "stable": {
+      "base": 1.02,
+      "OH": 1.02,
+      "V80": 1.02,
+      "M80": 1.12
+     },
+     "balanced": {
+      "base": 0.65,
+      "OH": 0.21,
+      "V80": 0.33,
+      "M80": 0.79
+     },
+     "aggressive": {
+      "base": -4.2,
+      "OH": -1.8,
+      "V80": -3.35,
+      "M80": -1.71
+     }
+    },
+    {
+     "signal": "2026-10-14",
+     "bench": -1.09,
+     "stable": {
+      "base": -1.73,
+      "OH": -1.73,
+      "V80": -1.73,
+      "M80": -0.71
+     },
+     "balanced": {
+      "base": -0.88,
+      "OH": -1.12,
+      "V80": -1.74,
+      "M80": -1.1
+     },
+     "aggressive": {
+      "base": -0.69,
+      "OH": -0.24,
+      "V80": -1.37,
+      "M80": -0.06
+     }
+    },
+    {
+     "signal": "2026-10-15",
+     "bench": -2.15,
+     "stable": {
+      "base": -0.1,
+      "OH": -0.1,
+      "V80": -0.1,
+      "M80": -0.04
+     },
+     "balanced": {
+      "base": -1.32,
+      "OH": -0.66,
+      "V80": -0.81,
+      "M80": -0.86
+     },
+     "aggressive": {
+      "base": -3.58,
+      "OH": -0.42,
+      "V80": -0.32,
+      "M80": -0.25
+     }
+    },
+    {
+     "signal": "2026-10-16",
+     "bench": 0.84,
+     "stable": {
+      "base": -3.64,
+      "OH": -3.64,
+      "V80": -3.64,
+      "M80": -2.6
+     },
+     "balanced": {
+      "base": 0.33,
+      "OH": -0.57,
+      "V80": -1.7,
+      "M80": -0.12
+     },
+     "aggressive": {
+      "base": -2.05,
+      "OH": -2.44,
+      "V80": -2.94,
+      "M80": -1.4
+     }
+    },
+    {
+     "signal": "2026-10-19",
+     "bench": 0.93,
+     "stable": {
+      "base": -2.02,
+      "OH": -2.02,
+      "V80": -2.02,
+      "M80": -1.29
+     },
+     "balanced": {
+      "base": 2.3,
+      "OH": 1.48,
+      "V80": 1.72,
+      "M80": 2.31
+     },
+     "aggressive": {
+      "base": -2.4,
+      "OH": -4.29,
+      "V80": -2.49,
+      "M80": -6.28
+     }
+    },
+    {
+     "signal": "2026-10-20",
+     "bench": -3.68,
+     "stable": {
+      "base": 1.22,
+      "OH": 1.22,
+      "V80": 1.22,
+      "M80": 0.49
+     },
+     "balanced": {
+      "base": 1.38,
+      "OH": 1.79,
+      "V80": 1.67,
+      "M80": 1.27
+     },
+     "aggressive": {
+      "base": -7.17,
+      "OH": -8.22,
+      "V80": -5.82,
+      "M80": -7.23
+     }
+    },
+    {
+     "signal": "2026-10-21",
+     "bench": -5.09,
+     "stable": {
+      "base": 2.82,
+      "OH": 2.82,
+      "V80": 2.82,
+      "M80": 1.23
+     },
+     "balanced": {
+      "base": 1.69,
+      "OH": 1.59,
+      "V80": 2.29,
+      "M80": 0.54
+     },
+     "aggressive": {
+      "base": -10.7,
+      "OH": -7.38,
+      "V80": -5.98,
+      "M80": -6.69
+     }
+    },
+    {
+     "signal": "2026-10-22",
+     "bench": -4.3,
+     "stable": {
+      "base": 2.51,
+      "OH": 2.51,
+      "V80": 2.51,
+      "M80": 1.88
+     },
+     "balanced": {
+      "base": 1.35,
+      "OH": 1.52,
+      "V80": 2.2,
+      "M80": 0.87
+     },
+     "aggressive": {
+      "base": -8.08,
+      "OH": -5.34,
+      "V80": -3.69,
+      "M80": -5.05
+     }
+    },
+    {
+     "signal": "2026-10-27",
+     "bench": -6.28,
+     "stable": {
+      "base": 2.65,
+      "OH": 2.65,
+      "V80": 2.65,
+      "M80": 2.3
+     },
+     "balanced": {
+      "base": -0.53,
+      "OH": 1.09,
+      "V80": 0.97,
+      "M80": -0.89
+     },
+     "aggressive": {
+      "base": -7.9,
+      "OH": -5.08,
+      "V80": -4.06,
+      "M80": -8.48
+     }
+    },
+    {
+     "signal": "2026-10-28",
+     "bench": -8.51,
+     "stable": {
+      "base": 4.74,
+      "OH": 4.74,
+      "V80": 4.74,
+      "M80": 5.14
+     },
+     "balanced": {
+      "base": -1.27,
+      "OH": -1.27,
+      "V80": 0.06,
+      "M80": -2.03
+     },
+     "aggressive": {
+      "base": -6.98,
+      "OH": -7.7,
+      "V80": -7.1,
+      "M80": -6.59
+     }
+    },
+    {
+     "signal": "2026-10-29",
+     "bench": -14.17,
+     "stable": {
+      "base": 2.09,
+      "OH": 2.09,
+      "V80": 2.09,
+      "M80": 2.29
+     },
+     "balanced": {
+      "base": -4.62,
+      "OH": -3.54,
+      "V80": -2.78,
+      "M80": -3.54
+     },
+     "aggressive": {
+      "base": -9.0,
+      "OH": -9.03,
+      "V80": -8.63,
+      "M80": -9.03
+     }
+    },
+    {
+     "signal": "2026-10-30",
+     "bench": -7.5,
+     "stable": {
+      "base": -2.77,
+      "OH": -2.77,
+      "V80": -2.77,
+      "M80": -0.52
+     },
+     "balanced": {
+      "base": -5.21,
+      "OH": -4.71,
+      "V80": -4.18,
+      "M80": -5.06
+     },
+     "aggressive": {
+      "base": -6.16,
+      "OH": -2.59,
+      "V80": -2.59,
+      "M80": -1.03
+     }
+    },
+    {
+     "signal": "2026-11-02",
+     "bench": -2.88,
+     "stable": {
+      "base": -3.77,
+      "OH": -3.77,
+      "V80": -3.77,
+      "M80": -2.24
+     },
+     "balanced": {
+      "base": -4.86,
+      "OH": -4.86,
+      "V80": -4.84,
+      "M80": -5.38
+     },
+     "aggressive": {
+      "base": -4.0,
+      "OH": -3.21,
+      "V80": -1.16,
+      "M80": -4.28
+     }
+    },
+    {
+     "signal": "2026-11-03",
+     "bench": -0.54,
+     "stable": {
+      "base": 0.21,
+      "OH": 0.21,
+      "V80": 0.21,
+      "M80": -0.92
+     },
+     "balanced": {
+      "base": -6.34,
+      "OH": -6.34,
+      "V80": -5.42,
+      "M80": -5.71
+     },
+     "aggressive": {
+      "base": -1.27,
+      "OH": 0.51,
+      "V80": 0.02,
+      "M80": 0.19
+     }
+    },
+    {
+     "signal": "2026-11-04",
+     "bench": 4.12,
+     "stable": {
+      "base": -3.42,
+      "OH": -3.42,
+      "V80": -3.42,
+      "M80": -4.24
+     },
+     "balanced": {
+      "base": -5.37,
+      "OH": -5.37,
+      "V80": -5.93,
+      "M80": -4.18
+     },
+     "aggressive": {
+      "base": 1.44,
+      "OH": -3.29,
+      "V80": -3.29,
+      "M80": -5.3
+     }
+    },
+    {
+     "signal": "2026-11-05",
+     "bench": 14.34,
+     "stable": {
+      "base": -4.1,
+      "OH": -4.1,
+      "V80": -4.1,
+      "M80": -5.94
+     },
+     "balanced": {
+      "base": -2.64,
+      "OH": -2.64,
+      "V80": -4.13,
+      "M80": -1.23
+     },
+     "aggressive": {
+      "base": 5.47,
+      "OH": -3.26,
+      "V80": -3.26,
+      "M80": -5.35
+     }
+    },
+    {
+     "signal": "2026-11-06",
+     "bench": 5.8,
+     "stable": {
+      "base": 0.09,
+      "OH": 0.09,
+      "V80": 0.09,
+      "M80": -1.26
+     },
+     "balanced": {
+      "base": -3.83,
+      "OH": -3.83,
+      "V80": -3.83,
+      "M80": -3.6
+     },
+     "aggressive": {
+      "base": -8.52,
+      "OH": -1.37,
+      "V80": -1.37,
+      "M80": 15.31
+     }
+    },
+    {
+     "signal": "2026-11-16",
+     "bench": 1.22,
+     "stable": {
+      "base": -5.34,
+      "OH": -5.34,
+      "V80": -5.34,
+      "M80": -5.61
+     },
+     "balanced": {
+      "base": -1.72,
+      "OH": -1.72,
+      "V80": -1.72,
+      "M80": -2.3
+     },
+     "aggressive": {
+      "base": -11.23,
+      "OH": -7.36,
+      "V80": -7.36,
+      "M80": -10.81
+     }
+    },
+    {
+     "signal": "2026-11-17",
+     "bench": -4.18,
+     "stable": {
+      "base": -2.67,
+      "OH": -2.67,
+      "V80": -2.67,
+      "M80": -1.77
+     },
+     "balanced": {
+      "base": -5.71,
+      "OH": -5.71,
+      "V80": -5.71,
+      "M80": -4.96
+     },
+     "aggressive": {
+      "base": -9.57,
+      "OH": -8.51,
+      "V80": -8.51,
+      "M80": -8.32
+     }
+    },
+    {
+     "signal": "2026-11-18",
+     "bench": -2.6,
+     "stable": {
+      "base": -4.65,
+      "OH": -4.65,
+      "V80": -4.65,
+      "M80": -3.36
+     },
+     "balanced": {
+      "base": -6.48,
+      "OH": -6.48,
+      "V80": -4.91,
+      "M80": -5.74
+     },
+     "aggressive": {
+      "base": -8.84,
+      "OH": -5.02,
+      "V80": -5.02,
+      "M80": -2.4
+     }
+    },
+    {
+     "signal": "2026-11-19",
+     "bench": 6.36,
+     "stable": {
+      "base": -5.23,
+      "OH": -5.39,
+      "V80": -5.39,
+      "M80": -4.97
+     },
+     "balanced": {
+      "base": 0.4,
+      "OH": 0.4,
+      "V80": 0.22,
+      "M80": 0.67
+     },
+     "aggressive": {
+      "base": -5.6,
+      "OH": -4.36,
+      "V80": -4.36,
+      "M80": -7.56
+     }
+    },
+    {
+     "signal": "2026-11-20",
+     "bench": 12.97,
+     "stable": {
+      "base": -5.63,
+      "OH": -6.4,
+      "V80": -6.4,
+      "M80": -6.62
+     },
+     "balanced": {
+      "base": 0.09,
+      "OH": 0.05,
+      "V80": 0.05,
+      "M80": 1.6
+     },
+     "aggressive": {
+      "base": -8.06,
+      "OH": -6.47,
+      "V80": -6.47,
+      "M80": null
+     }
+    },
+    {
+     "signal": "2026-11-23",
+     "bench": 1.36,
+     "stable": {
+      "base": -2.37,
+      "OH": -1.83,
+      "V80": -1.83,
+      "M80": -3.56
+     },
+     "balanced": {
+      "base": 0.69,
+      "OH": 0.69,
+      "V80": -0.17,
+      "M80": 0.49
+     },
+     "aggressive": {
+      "base": -0.4,
+      "OH": 3.26,
+      "V80": 3.26,
+      "M80": null
+     }
+    },
+    {
+     "signal": "2026-11-24",
+     "bench": 9.05,
+     "stable": {
+      "base": -3.26,
+      "OH": -2.88,
+      "V80": -2.88,
+      "M80": -4.48
+     },
+     "balanced": {
+      "base": 4.68,
+      "OH": 4.77,
+      "V80": 4.77,
+      "M80": 6.62
+     },
+     "aggressive": {
+      "base": -1.26,
+      "OH": 0.03,
+      "V80": 0.03,
+      "M80": -10.05
+     }
+    }
+   ]
+  }
+ },
+ "improves": [],
+ "passed": [],
+ "seconds": 23
+}
