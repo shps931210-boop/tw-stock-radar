@@ -1,0 +1,217 @@
+{
+ "schema_version": 1,
+ "prereg": "docs/prereg_indmom_1206.md",
+ "generated_at": "2026-12-06T07:21:26",
+ "periods": 89,
+ "t_need": 2.3,
+ "bench_holdout_total": 91.1,
+ "bench_full_total": 451.2,
+ "bench_mdd": -29.5,
+ "industries_up_share": 36.3,
+ "results": {
+  "stable": {
+   "name": "穩健型",
+   "SB": {
+    "dev": {
+     "periods": 67,
+     "total": 155.1,
+     "bench_total": 188.49,
+     "avg_excess": -0.15,
+     "t_excess": -0.3,
+     "beat_0050": 46.3,
+     "mdd": -38.67,
+     "big_loss": 7.5
+    },
+    "holdout": {
+     "periods": 22,
+     "total": 72.55,
+     "bench_total": 91.06,
+     "avg_excess": -0.28,
+     "t_excess": -0.23,
+     "beat_0050": 45.5,
+     "mdd": -18.65,
+     "big_loss": 9.1
+    },
+    "halves": [
+     -0.11,
+     -0.19
+    ],
+    "dev_up": -0.37,
+    "dev_down": 0.2,
+    "holdout_up": -0.73,
+    "holdout_down": 0.49,
+    "mdd": -38.7,
+    "elec_weight": 82.2,
+    "holdout_total": 72.6,
+    "full_total": 340.2
+   },
+   "IM": {
+    "dev": {
+     "periods": 67,
+     "total": 164.3,
+     "bench_total": 188.49,
+     "avg_excess": -0.09,
+     "t_excess": -0.18,
+     "beat_0050": 55.2,
+     "mdd": -35.51,
+     "big_loss": 7.5
+    },
+    "holdout": {
+     "periods": 22,
+     "total": 78.19,
+     "bench_total": 91.06,
+     "avg_excess": -0.08,
+     "t_excess": -0.06,
+     "beat_0050": 45.5,
+     "mdd": -19.09,
+     "big_loss": 9.1
+    },
+    "halves": [
+     0.25,
+     -0.42
+    ],
+    "dev_up": -0.2,
+    "dev_down": 0.09,
+    "holdout_up": -0.35,
+    "holdout_down": 0.39,
+    "vs_base": {
+     "dev": 0.06,
+     "t": 0.43,
+     "halves": [
+      0.36,
+      -0.23
+     ],
+     "holdout": 0.2
+    },
+    "improves": false,
+    "checks": {
+     "開發段平均贏 0050 且 t ≥ 2.3": false,
+     "開發段前後兩半都贏 0050": false,
+     "保留段平均贏 0050": false
+    },
+    "passed": false,
+    "mdd": -35.5,
+    "elec_weight": 81.1,
+    "holdout_total": 78.2,
+    "full_total": 371.0
+   }
+  },
+  "balanced": {
+   "name": "均衡型",
+   "SB": {
+    "dev": {
+     "periods": 67,
+     "total": 169.09,
+     "bench_total": 188.49,
+     "avg_excess": -0.01,
+     "t_excess": -0.01,
+     "beat_0050": 53.7,
+     "mdd": -44.4,
+     "big_loss": 9.0
+    },
+    "holdout": {
+     "periods": 22,
+     "total": 76.05,
+     "bench_total": 91.06,
+     "avg_excess": -0.1,
+     "t_excess": -0.06,
+     "beat_0050": 54.5,
+     "mdd": -33.86,
+     "big_loss": 13.6
+    },
+    "halves": [
+     0.2,
+     -0.21
+    ],
+    "dev_up": 0.08,
+    "dev_down": -0.15,
+    "holdout_up": -0.01,
+    "holdout_down": -0.26,
+    "mdd": -44.4,
+    "elec_weight": 82.1,
+    "holdout_total": 76.1,
+    "full_total": 373.8
+   },
+   "IM": {
+    "dev": {
+     "periods": 67,
+     "total": 233.98,
+     "bench_total": 188.49,
+     "avg_excess": 0.32,
+     "t_excess": 0.52,
+     "beat_0050": 52.2,
+     "mdd": -37.86,
+     "big_loss": 7.5
+    },
+    "holdout": {
+     "periods": 22,
+     "total": 50.18,
+     "bench_total": 91.06,
+     "avg_excess": -0.86,
+     "t_excess": -0.54,
+     "beat_0050": 50.0,
+     "mdd": -34.53,
+     "big_loss": 18.2
+    },
+    "halves": [
+     0.7,
+     -0.05
+    ],
+    "dev_up": 0.5,
+    "dev_down": 0.03,
+    "holdout_up": -1.02,
+    "holdout_down": -0.59,
+    "vs_base": {
+     "dev": 0.33,
+     "t": 1.79,
+     "halves": [
+      0.5,
+      0.16
+     ],
+     "holdout": -0.76
+    },
+    "improves": false,
+    "checks": {
+     "開發段平均贏 0050 且 t ≥ 2.3": false,
+     "開發段前後兩半都贏 0050": false,
+     "保留段平均贏 0050": false
+    },
+    "passed": false,
+    "mdd": -37.9,
+    "elec_weight": 81.1,
+    "holdout_total": 50.2,
+    "full_total": 401.6
+   }
+  }
+ },
+ "passed": [],
+ "improves": [],
+ "last": {
+  "signal": "2026-10-29",
+  "tilt": {
+   "汽車工業": 0.5,
+   "電機機械": 0.5,
+   "航運業": 1.5,
+   "電子工業": 0.5,
+   "生技醫療業": 1.5,
+   "居家生活": 0.5,
+   "紡織纖維": 0.5,
+   "電子通路業": 1.5,
+   "金融保險": 1.5,
+   "半導體業": 0.5,
+   "電腦及週邊設備業": 1.5,
+   "橡膠工業": 0.5,
+   "其他電子業": 0.5,
+   "水泥工業": 0.5,
+   "油電燃氣業": 1.5,
+   "貿易百貨": 0.5,
+   "其他電子類": 1.5,
+   "食品工業": 0.5,
+   "光電業": 0.5,
+   "其他": 0.5,
+   "電子零組件業": 0.5,
+   "文化創意業": 0.5,
+   "鋼鐵工業": 1.5
+  }
+ }
+}
