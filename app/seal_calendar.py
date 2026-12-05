@@ -125,8 +125,11 @@ def build(today: date | None = None, data_days: list[str] | None = None, pred: P
                       "matured": {h: (v or {}).get("matured", 0) for h, v in (sc.get("horizons") or {}).items()}},
         "next_due": {"date": nxt[0][0], "horizon": nxt[0][1]} if nxt else None,
     }
-    # 成績單有沒有跟上：日曆算出已到期、成績單卻還是 0，代表對帳步驟沒跑或失敗
-    lag = {h: summary["matured"][h] - int(summary["scorecard"]["matured"].get(h) or 0) for h in summary["matured"]}
+    # 成績單有沒有跟上：日曆算出已到期、成績單卻還是 0，代表對帳步驟沒跑或失敗。
+    # 開盤後才封存的批次成績單本來就排除（track.perf_eligible），所以只拿準時封存的批次比，否則會永遠多 1 批而誤報。
+    summary["matured_on_time"] = {str(h): sum(1 for r in tr if r.get("on_time") and r.get("maturity", {}).get(str(h), {}).get("matured"))
+                                  for h in HORIZONS}
+    lag = {h: summary["matured_on_time"][h] - int(summary["scorecard"]["matured"].get(h) or 0) for h in summary["matured_on_time"]}
     summary["scorecard_lag"] = {h: v for h, v in lag.items() if v > 0}
     summary["scorecard_stale"] = bool(sc.get("last")) and sc.get("last") < max((r["date"] for r in tr if r.get("sealed")), default="")
     return {"schema_version": 1, "generated_at": config.now().isoformat(timespec="seconds"), "summary": summary, "days": rows,
