@@ -332,6 +332,8 @@ def build(demo: bool = False) -> dict:
     ai_model.annotate(rows)
     ai_model.timing(rows, cfg.get("buy_point", {}))
     liquidity.annotate(rows, ai_model.MODES)  # 推薦資格另外存；原始分數與名次不動
+    from . import sector_pick   # 2026-12-05 穩健、均衡型照 0050 產業比重挑股（使用者同意）
+    sector_info = sector_pick.apply(rows)
     with db.connect(dbname) as con:
         fm_done = {k for (k,) in con.execute("SELECT key FROM fetch_log WHERE source='fm_financials' AND ok=1")} if not demo else None
         try:
@@ -406,6 +408,7 @@ def build(demo: bool = False) -> dict:
         "industries": industries,
         "index_series": [{"time": d, "value": _clean(v)} for d, v in zip(idx["date"][::-1], idx["close"][::-1])],
         "ai_modes": ai_model.MODES,
+        "sector_rule": sector_info,
         "liquidity_rule": {"grades": [[g, v] for g, v in liquidity.GRADES], "variant": liquidity.LIVE, "desc": liquidity.VARIANTS[liquidity.LIVE],
                            "top": liquidity.TOP, "level": liquidity.LEVEL},
         "triggers": ai_model.TRIGGERS, "buy_point": ai_model.buy_rule(cfg.get("buy_point", {})),

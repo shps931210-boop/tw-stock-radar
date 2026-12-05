@@ -1082,7 +1082,7 @@ function pickRow(s, k, raw) {
     <span class="pk-m"><b>${esc(s.name)}</b> <span class="faint num">${esc(s.stock_id)}</span> ${starBtn(s.stock_id)}
       <span class="pk-px num">${s.close != null ? fmtNum(s.close, s.close < 50 ? 2 : 1) : "—"} <span class="${signCls(s.chg_pct)}">${pctTxt(s.chg_pct)}</span></span>
       <span class="small pk-why">${esc(s.ai.strengths[0] || s.ai.tag || "")}</span>
-      <span class="pk-tags"><span class="pill ${g.c}">${g.t}</span><span class="pill ${rl.c}">風險 ${rl.t}</span><span class="pk-go">查看分析 ›</span></span></span>
+      <span class="pk-tags"><span class="pill ${g.c}">${g.t}</span><span class="pill ${rl.c}">風險 ${rl.t}</span>${R?.weight ? `<span class="pill" title="照 0050 產業比重挑選，產業內平均分配">建議比重 ${fmtNum(R.weight, 0)}%</span>` : ""}<span class="pk-go">查看分析 ›</span></span></span>
     <span class="pk-sc"><b class="num">${sc == null ? "—" : fmtNum(sc, 0)}</b><small>/100</small><span>AI 評分</span></span></a>`;
 }
 function homePicks() {
