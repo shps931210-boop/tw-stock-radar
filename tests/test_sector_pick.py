@@ -1,0 +1,43 @@
+"""2026-12-05 穩健、均衡型照 0050 產業比重挑股（app/sector_pick.py）。"""
+import unittest
+
+from app import sector_pick as SP
+
+
+def row(i, ind, cap, rank, liq="A"):
+    return {"stock_id": f"{i:04d}", "is_common": True, "industry": ind, "market_cap": cap, "close": 50, "avg_value_20": 1e9,
+            "liquidity_grade": liq, "ai": {"modes": {m: {"rank": rank} for m in ("stable", "balanced", "aggressive")},
+                                           "rec": {m: {"rank": rank, "recommendation_eligibility": "normal"} for m in ("stable", "balanced", "aggressive")}}}
+
+
+class Sector(unittest.TestCase):
+    def rows(self):
+        # 前 50 大：40 檔電子（市值大）、10 檔金融 → 電子約 8 成
+        R = [row(i, "電子", 1000 - i, i + 1) for i in range(40)] + [row(100 + i, "金融", 200 - i, 200 + i) for i in range(10)]
+        R += [row(300 + i, "航運", 1, 500 + i) for i in range(5)]   # 小市值，不在前 50
+        return R
+
+    def test_weights_follow_top50_industry(self):
+        w = SP.weights(self.rows(), "balanced")
+        ele = sum(x for s, x in w.items() if int(s) < 100)
+        self.assertGreater(ele, 0.8)
+        self.assertAlmostEqual(sum(w.values()), 1.0)
+        self.assertFalse(any(int(s) >= 300 for s in w))     # 前 50 大沒有航運，就不挑航運
+
+    def test_apply_ranks_sector_names_first_and_skips_aggressive(self):
+        R = self.rows()
+        info = SP.apply(R)
+        by = {r["stock_id"]: r for r in R}
+        top = sorted((r for r in R if r["ai"]["rec"]["balanced"].get("weight")), key=lambda r: r["ai"]["rec"]["balanced"]["rank"])
+        self.assertEqual([r["ai"]["rec"]["balanced"]["rank"] for r in top], list(range(1, len(top) + 1)))
+        self.assertIn("balanced", info["modes"])
+        self.assertNotIn("weight", by["0000"]["ai"]["rec"]["aggressive"])
+
+    def test_low_liquidity_not_picked(self):
+        R = self.rows()
+        R[0]["liquidity_grade"] = "D"
+        self.assertNotIn("0000", SP.weights(R, "balanced"))
+
+
+if __name__ == "__main__":
+    unittest.main()
