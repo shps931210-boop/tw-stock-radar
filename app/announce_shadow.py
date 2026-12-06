@@ -1,6 +1,7 @@
 """公告後股價反應：通過事前登記門檻的規則（R2 月營收、Q1 季報、G2 營業利益率）只做「影子紀錄」（2026-11-20）。
 
-- 規則：R2 月營收、Q1 季報獲利驚喜、G2 季報營業利益率提升（11/28 加入）、E1 季報虧轉盈（11/29 加入）。
+- 規則：R2 月營收、Q1 季報獲利驚喜、G2 季報營業利益率提升（11/28 加入）、E1 季報虧轉盈（11/29 加入）、
+  S3／S13 三個月營收驚喜（12/6 加入，app/revenue3.py；和 R2 同一天封存、同樣持有到下個月訊號日的隔天開盤）。
 - 訊號日收盤後封存名單到 history/predictions/announce/{訊號日}.json，已經存在就不覆寫（不得事後修改預測）。
 - 到期後用同一套成交規則（隔天開盤買、到期日開盤賣、扣成本）對帳 0050，寫 history/predictions/announce/results.json。
 - 不影響正式選股或買賣計畫；要升級必須有足夠的前瞻結果，並經使用者同意。
@@ -19,10 +20,11 @@ from . import announce2_study as A2
 from . import announce4_study as A4
 from . import announce_study as A
 from . import config, db
+from . import revenue3 as R3
 from . import pit_backtest as pb
 
 DIR = config.ROOT / "history" / "predictions" / "announce"
-RULES = {"R2": A.NAMES["R2"], "Q1": A.NAMES["Q1"], "G2": A2.NAMES["G2"], "E1": A4.NAMES["E1"]}  # G2：11/28 通過（docs/result_announce2_1128.md）；E1：11/29 通過（docs/result_announce4_1129.md）
+RULES = {"R2": A.NAMES["R2"], "Q1": A.NAMES["Q1"], "G2": A2.NAMES["G2"], "E1": A4.NAMES["E1"], **R3.NAMES}  # G2：11/28 通過（docs/result_announce2_1128.md）；E1：11/29 通過（docs/result_announce4_1129.md）
 MIN_SEALED_TO_JUDGE = 5
 
 
@@ -79,6 +81,9 @@ def seal(D: dict, due: dict, out: Path = DIR) -> list[str]:
     if "R2" in due:
         P = A.monthly_picks(D, A.surge_table(D["rev"]), pd.Period(due["R2"], "M"), i)
         rec["rules"]["R2"] = {"name": RULES["R2"], "ym": due["R2"], "picks": P["R2"], "universe": P["universe"]}
+        P3 = R3.picks(D, pd.Period(due["R2"], "M"), i)
+        for k in R3.NAMES:
+            rec["rules"][k] = {"name": RULES[k], "ym": due["R2"], "picks": P3[k], "universe": P3["universe"]}
     if "Q1" in due:
         P = A.quarterly_picks(D, A.sue_table(D["fin"]), due["Q1"], i)
         rec["rules"]["Q1"] = {"name": RULES["Q1"], "period": due["Q1"], "picks": P["Q1"], "universe": P["universe"]}
