@@ -74,6 +74,25 @@ class Shadow(unittest.TestCase):
             self.assertFalse(r["summary"]["Q1"]["enough"])
 
 
+class Revenue3(unittest.TestCase):
+    """2026-12-06 三個月營收驚喜 S3／S13：只做影子紀錄，和 R2 同時封存、同樣到期。"""
+    def test_surge3_uses_three_month_sum_and_past_only(self):
+        from app import revenue3 as R3
+        ym = pd.period_range("2023-01", "2025-12", freq="M")
+        rev = pd.DataFrame({"stock_id": "1101", "ym": [str(p) for p in ym], "revenue": [100 + (i * 7) % 5 for i in range(len(ym))]})
+        rev.loc[rev["ym"] == "2025-12", "revenue"] = 300
+        S = R3.surge3(rev)
+        self.assertGreater(S.loc[pd.Period("2025-12", "M"), "1101"], 3)
+        self.assertTrue(np.isnan(S.loc[pd.Period("2024-01", "M"), "1101"]))
+
+    def test_shadow_rules_and_exit_like_r2(self):
+        self.assertIn("S3", sh.RULES)
+        self.assertIn("S13", sh.RULES)
+        D = _D(n=60)
+        i = D["dates"].index("2026-11-11")
+        self.assertEqual(sh._exit_index(D["dates"], "S3", i), sh._exit_index(D["dates"], "R2", i))
+
+
 if __name__ == "__main__":
     unittest.main()
 
