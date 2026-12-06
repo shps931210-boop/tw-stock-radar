@@ -1,5 +1,8 @@
 """2026-12-05 穩健、均衡型照 0050 產業比重挑股（app/sector_pick.py）。"""
+import json
+import tempfile
 import unittest
+from pathlib import Path
 
 from app import sector_pick as SP
 
@@ -26,7 +29,8 @@ class Sector(unittest.TestCase):
 
     def test_apply_ranks_sector_names_first_and_skips_aggressive(self):
         R = self.rows()
-        info = SP.apply(R)
+        with tempfile.TemporaryDirectory() as t:
+            info = SP.apply(R, picks=Path(t))
         by = {r["stock_id"]: r for r in R}
         top = sorted((r for r in R if r["ai"]["rec"]["balanced"].get("weight")), key=lambda r: r["ai"]["rec"]["balanced"]["rank"])
         self.assertEqual([r["ai"]["rec"]["balanced"]["rank"] for r in top], list(range(1, len(top) + 1)))
@@ -37,6 +41,34 @@ class Sector(unittest.TestCase):
         R = self.rows()
         R[0]["liquidity_grade"] = "D"
         self.assertNotIn("0000", SP.weights(R, "balanced"))
+
+    def test_buffer_keeps_previous_within_2k(self):
+        R = self.rows()
+        base = SP.weights(R, "stable")
+        n_ele = sum(1 for s in base if int(s) < 100)
+        held = f"{n_ele + 2:04d}"   # 電子產業排名在名額外、但在 2 倍名額內
+        far = f"{2 * n_ele + 5:04d}"  # 超出 2 倍名額
+        w = SP.weights(R, "stable", {held, far})
+        self.assertIn(held, w)
+        self.assertNotIn(far, w)
+        self.assertEqual(sum(1 for s in w if int(s) < 100), n_ele)   # 檔數不變：擠掉的是排最後的那檔
+        self.assertNotIn(f"{n_ele - 1:04d}", w)
+
+    def test_previous_reads_latest_before_date_and_balanced_unbuffered(self):
+        R = self.rows()
+        for r in R:
+            r["date"] = "2026-12-05"
+        n_ele = sum(1 for s in SP.weights(R, "stable") if int(s) < 100)
+        held = f"{n_ele + 1:04d}"
+        with tempfile.TemporaryDirectory() as t:
+            pk = Path(t)
+            (pk / "2026-12-04.v1.json").write_text(json.dumps({"rec_picks": {"stable": [{"stock_id": held}], "balanced": [{"stock_id": held}]}}))
+            (pk / "2026-12-05.v1.json").write_text(json.dumps({"rec_picks": {"stable": [{"stock_id": "0045"}]}}))   # 同一天的不算
+            self.assertEqual(SP.previous("stable", "2026-12-05", pk), {held})
+            info = SP.apply(R, picks=pk)
+        self.assertIn(held, info["modes"]["stable"]["weights"])
+        self.assertEqual(info["modes"]["stable"]["buffer"]["kept"], [held])
+        self.assertNotIn(held, info["modes"]["balanced"]["weights"])
 
 
 if __name__ == "__main__":
