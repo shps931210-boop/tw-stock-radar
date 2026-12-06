@@ -1,0 +1,72 @@
+{
+ "schema_version": 1,
+ "prereg": "docs/prereg_r2n_1206.md",
+ "generated_at": "2026-12-06T23:32:23",
+ "data_end": "2026-12-04",
+ "t_need": 2.3,
+ "months_n": 92,
+ "results": {
+  "R2": {
+   "dev": 2.99,
+   "t": 2.63,
+   "halves": [
+    4.35,
+    1.63
+   ],
+   "beat_share": 58.3,
+   "holdout": 4.72,
+   "worst_month": -15.78,
+   "big_loss_pct": 22.7,
+   "holdout_total": 140.0,
+   "passed": true
+  },
+  "N5": {
+   "dev": 2.83,
+   "t": 2.12,
+   "halves": [
+    5.3,
+    0.37
+   ],
+   "beat_share": 51.4,
+   "holdout": 2.62,
+   "worst_month": -16.26,
+   "big_loss_pct": 25.2,
+   "holdout_total": 51.5,
+   "passed": false,
+   "vs_r2": {
+    "dev": -0.15,
+    "t": -0.22,
+    "halves": [
+     0.95,
+     -1.26
+    ],
+    "holdout": -2.1
+   },
+   "better": false
+  },
+  "N20": {
+   "dev": 1.5,
+   "t": 1.82,
+   "halves": [
+    2.27,
+    0.73
+   ],
+   "beat_share": 56.9,
+   "holdout": 4.6,
+   "worst_month": -11.28,
+   "big_loss_pct": 22.3,
+   "holdout_total": 134.1,
+   "passed": false,
+   "vs_r2": {
+    "dev": -1.48,
+    "t": -2.99,
+    "halves": [
+     -2.08,
+     -0.89
+    ],
+    "holdout": -0.11
+   },
+   "better": false
+  }
+ }
+}
