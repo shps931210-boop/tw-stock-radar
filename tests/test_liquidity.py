@@ -178,3 +178,28 @@ class HotCap(unittest.TestCase):
     def test_stable_mode_not_affected(self):
         from app import liquidity as L
         self.assertNotIn("stable", L.HOT_MODES)
+
+
+class IndustryCap(unittest.TestCase):
+    """2026-12-06 積極型：前 10 名同一產業最多 2 檔，超過的往下排，前 10 名照分數補滿。"""
+    def test_third_same_industry_moves_below_top10(self):
+        from app import liquidity as L
+        items = [(f"{i:04d}", 100 - i, "A", 10) for i in range(15)]
+        ind = {f"{i:04d}": ("電子" if i < 4 else f"產業{i}") for i in range(15)}
+        rec, _ = L.order(items, hot={"0001"}, industry=ind, ind_cap=2)
+        top = [x["id"] for x in rec[:L.TOP]]
+        self.assertEqual([s for s in top if ind[s] == "電子"], ["0000", "0002"])   # 0001 高波動先排除，第三檔電子 0003 排出前 10
+        self.assertEqual(len(top), L.TOP)
+        self.assertEqual(next(x for x in rec if x["id"] == "0003")["reason"], L.IND_CAP_REASON)
+
+    def test_only_aggressive(self):
+        from app import liquidity as L
+        self.assertEqual(L.IND_CAP_MODES, ("aggressive",))
+        rows = [{"stock_id": f"{i:04d}", "industry": "電子", "close": 50, "avg_value_20": 1e9,
+                 "ai": {"modes": {m: {"rank": i + 1, "score": 90 - i} for m in ("stable", "aggressive")}}} for i in range(12)]
+        from unittest import mock
+        with mock.patch.object(L, "grade", return_value={"grade": "A", "risk": "低"}):
+            L.annotate(rows, ("stable", "aggressive"))
+        top = lambda m: sum(1 for r in rows if (r["ai"]["rec"][m].get("rank") or 99) <= L.TOP)
+        self.assertEqual(sum(1 for r in rows if r["ai"]["rec"]["aggressive"]["recommendation_cap_reason"] == L.IND_CAP_REASON), 10)
+        self.assertGreater(top("stable"), 2)
