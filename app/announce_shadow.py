@@ -1,7 +1,8 @@
 """公告後股價反應：通過事前登記門檻的規則（R2 月營收、Q1 季報、G2 營業利益率）只做「影子紀錄」（2026-11-20）。
 
 - 規則：R2 月營收、Q1 季報獲利驚喜、G2 季報營業利益率提升（11/28 加入）、E1 季報虧轉盈（11/29 加入）、
-  S3／S13 三個月營收驚喜（12/6 加入，app/revenue3.py；和 R2 同一天封存、同樣持有到下個月訊號日的隔天開盤）。
+  S3／S13 三個月營收驚喜（12/6 加入，app/revenue3.py；和 R2 同一天封存、同樣持有到下個月訊號日的隔天開盤）、
+  Q14 單季＋近四季獲利驚喜（12/7 加入；和 Q1 同一天封存、同樣持有 20 個交易日）。
 - 訊號日收盤後封存名單到 history/predictions/announce/{訊號日}.json，已經存在就不覆寫（不得事後修改預測）。
 - 到期後用同一套成交規則（隔天開盤買、到期日開盤賣、扣成本）對帳 0050，寫 history/predictions/announce/results.json。
 - 不影響正式選股或買賣計畫；要升級必須有足夠的前瞻結果，並經使用者同意。
@@ -24,7 +25,7 @@ from . import revenue3 as R3
 from . import pit_backtest as pb
 
 DIR = config.ROOT / "history" / "predictions" / "announce"
-RULES = {"R2": A.NAMES["R2"], "Q1": A.NAMES["Q1"], "G2": A2.NAMES["G2"], "E1": A4.NAMES["E1"], **R3.NAMES}  # G2：11/28 通過（docs/result_announce2_1128.md）；E1：11/29 通過（docs/result_announce4_1129.md）
+RULES = {"R2": A.NAMES["R2"], "Q1": A.NAMES["Q1"], "G2": A2.NAMES["G2"], "E1": A4.NAMES["E1"], **R3.NAMES, **R3.Q_NAMES}  # G2：11/28 通過（docs/result_announce2_1128.md）；E1：11/29 通過（docs/result_announce4_1129.md）
 MIN_SEALED_TO_JUDGE = 5
 
 
@@ -59,7 +60,7 @@ def due_today(days: list[str]) -> dict:
 
 
 def _exit_index(dates: list[str], rule: str, i_sig: int) -> int | None:
-    if rule in ("Q1", "G2", "E1"):
+    if rule in ("Q1", "G2", "E1", "Q14"):
         j = i_sig + 1 + A.HOLD
     else:
         nm = pd.Period(dates[i_sig][:7], "M") + 1
@@ -92,6 +93,8 @@ def seal(D: dict, due: dict, out: Path = DIR) -> list[str]:
             rec["rules"]["G2"] = {"name": RULES["G2"], "period": due["Q1"], "picks": G["Q1"], "universe": G["universe"]}
         T = A.quarterly_picks(D, A4.turn_table(D["fin"]), due["Q1"], i)
         rec["rules"]["E1"] = {"name": RULES["E1"], "period": due["Q1"], "picks": T["Q1"], "universe": T["universe"]}
+        P14 = R3.q14(D, due["Q1"], i)
+        rec["rules"]["Q14"] = {"name": RULES["Q14"], "period": due["Q1"], "picks": P14["Q14"], "universe": P14["universe"]}
     out.mkdir(parents=True, exist_ok=True)
     f.write_text(json.dumps(rec, ensure_ascii=False, indent=1), "utf-8")
     return list(rec["rules"])

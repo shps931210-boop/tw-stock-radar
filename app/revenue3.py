@@ -11,6 +11,7 @@ import pandas as pd
 from . import announce_study as A
 
 NAMES = {"S3": "三個月營收超乎預期，公告期間股價強過 0050", "S13": "單月和三個月營收都超乎預期，公告期間股價強過 0050"}
+Q_NAMES = {"Q14": "單季和近四季獲利都超乎預期，公告期間股價強過 0050"}   # 2026-12-07 研究：docs/result_qttm_1207.md
 
 
 def surge3(rev: pd.DataFrame) -> pd.DataFrame:
@@ -40,3 +41,30 @@ def picks(D: dict, ym, i: int, S1: pd.DataFrame | None = None, S3: pd.DataFrame 
     both = both[(both["a"] > 0) & (both["b"] > 0)]
     g13 = pd.DataFrame({"s": (both["a"].rank(pct=True) + both["b"].rank(pct=True)) / 2, "r": react.reindex(both.index)}).dropna()
     return {"S3": list(A._combo(g3).index[:A.N]), "S13": list(A._combo(g13).index[:A.N]), "universe": len(U)}
+
+
+def ttm_table(fin: pd.DataFrame) -> pd.DataFrame:
+    """近四季 EPS 合計的年增驚喜（算法同 Q1：除以過去 8 季年增額標準差、至少 6 季）。"""
+    F = fin.pivot_table(index="period", columns="stock_id", values="eps", aggfunc="last").astype(float).sort_index()
+    T = F.rolling(4, min_periods=4).sum()
+    d = T - T.shift(4)
+    hist = pd.concat([d.shift(k) for k in range(1, 9)], keys=range(8))
+    cnt = hist.groupby(level=1).count()
+    sd = hist.groupby(level=1).std(ddof=1)
+    return (d / sd).where((cnt >= 6) & (sd > 0))
+
+
+def q14(D: dict, per: str, i: int) -> dict:
+    """Q14：單季與近四季 EPS 驚喜都 > 0，分數用兩者百分位平均，再和公告期強勢綜合排序取 10 檔。"""
+    from . import pit_backtest as pb
+    Q, T = A.sue_table(D["fin"]), ttm_table(D["fin"])
+    dates = D["dates"]
+    pre = A._first_on_or_after(dates, str((pd.Timestamp(pb.fin_available(per)) - pd.Timedelta(days=45)).date())) - 1
+    U = A.universe(D, i)
+    react = (D["C"].iloc[i] / D["C"].iloc[pre] - 1) - (D["bc"].iloc[i] / D["bc"].iloc[pre] - 1)
+    s1 = Q.loc[per].reindex(U).dropna() if per in Q.index else pd.Series(dtype=float)
+    st = T.loc[per].reindex(U).dropna() if per in T.index else pd.Series(dtype=float)
+    both = pd.DataFrame({"a": s1, "b": st}).dropna()
+    both = both[(both["a"] > 0) & (both["b"] > 0)]
+    g = pd.DataFrame({"s": (both["a"].rank(pct=True) + both["b"].rank(pct=True)) / 2, "r": react.reindex(both.index)}).dropna()
+    return {"Q14": list(A._combo(g).index[:A.N]), "universe": len(U)}
