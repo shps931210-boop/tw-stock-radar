@@ -81,16 +81,29 @@ def status(g: str, vol_pct, variant: str = LIVE) -> tuple[str, str | None]:
 HOT_MODES = ("balanced", "aggressive")
 HOT_PCT = 80
 HOT_REASON = f"近 60 天波動在全市場前 {100 - HOT_PCT}%，不列入前 {TOP} 名（最近實盤這類股票輸 0050 最多）"
+# 2026-12-06 使用者選「改」（研究：docs/result_aggind_1206.md）：積極型前 10 名同一產業最多 2 檔
+IND_CAP_MODES = ("aggressive",)
+IND_CAP = 2
+IND_CAP_REASON = f"前 {TOP} 名同產業已有 {IND_CAP} 檔，分散產業風險，不列入前 {TOP} 名"
 
 
-def order(items: list[tuple], variant: str = LIVE, top: int = TOP, hot: set | None = None) -> tuple[list[dict], list[dict]]:
+def order(items: list[tuple], variant: str = LIVE, top: int = TOP, hot: set | None = None,
+          industry: dict | None = None, ind_cap: int | None = None) -> tuple[list[dict], list[dict]]:
     """items：依原始排名排好的 (股票代號, 原始分數, 流動性等級, 波動率百分位)。hot：這個模式要排到前 10 名以外的高波動股。
+    industry＋ind_cap：前 10 名同一產業最多 ind_cap 檔，超過的排到前 10 名以外。
     回傳 (推薦順序, 被排除的)；每筆是 {id, raw, score, eligibility, reason}。原始分數不改，推薦分數只對受限股票封頂。"""
     normal, capped, excluded = [], [], []
+    cnt: dict = {}
     for sid, raw, g, vol in items:
         e, why = status(g, vol, variant)
         if e == "normal" and hot and sid in hot:
             e, why = "capped", HOT_REASON
+        if e == "normal" and ind_cap and industry is not None and len(normal) < top:
+            k = industry.get(sid) or ""
+            if k and cnt.get(k, 0) >= ind_cap:
+                e, why = "capped", IND_CAP_REASON
+            elif k:
+                cnt[k] = cnt.get(k, 0) + 1
         x = {"id": sid, "raw": raw, "score": raw, "eligibility": e, "reason": why}
         (normal if e == "normal" else capped if e == "capped" else excluded).append(x)
     head, rest = normal[:top], normal[top:]
@@ -140,7 +153,9 @@ def annotate(rows: list[dict], modes) -> None:
         ranked = sorted((r for r in rows if r.get("ai", {}).get("modes", {}).get(mode, {}).get("rank")),
                         key=lambda r: r["ai"]["modes"][mode]["rank"])
         hot = {r["stock_id"] for r in ranked if mode in HOT_MODES and (_num(r.get("vol_60_pct")) or 0) >= HOT_PCT}
-        rec, exc = order([(r["stock_id"], r["ai"]["modes"][mode]["score"], r["liq"]["grade"], r.get("vol_1y_pct")) for r in ranked if not r.get("disposition")], hot=hot)
+        cap = IND_CAP if mode in IND_CAP_MODES else None
+        rec, exc = order([(r["stock_id"], r["ai"]["modes"][mode]["score"], r["liq"]["grade"], r.get("vol_1y_pct")) for r in ranked if not r.get("disposition")],
+                         hot=hot, industry={r["stock_id"]: r.get("industry") for r in ranked} if cap else None, ind_cap=cap)
         exc += [{"id": r["stock_id"], "reason": "處置股票，交易受限，不列入預設 AI 精選"} for r in ranked if r.get("disposition")]
         by = {r["stock_id"]: r for r in ranked}
         n_ok = sum(x["eligibility"] == "normal" for x in rec)
