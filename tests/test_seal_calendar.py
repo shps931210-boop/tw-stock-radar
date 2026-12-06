@@ -44,7 +44,15 @@ class Calendar(unittest.TestCase):
         days = [f"2026-10-{d:02d}" for d in (16, 19, 20, 21, 22, 27, 28, 29)]
         c = seal_calendar.build(today=date(2026, 10, 29), data_days=days, **self.kw)
         self.assertEqual(c["summary"]["matured"]["5"], 2)  # 10/16（到期 10/28）、10/19（到期 10/29）
-        self.assertEqual(c["summary"]["scorecard_lag"], {"5": 2})  # 對帳統計還是 0：要警示
+        self.assertEqual(c["summary"]["matured_on_time"]["5"], 1)  # 10/19 開盤後才封存，成績單本來就排除
+        self.assertEqual(c["summary"]["scorecard_lag"], {"5": 1})  # 對帳統計還是 0：要警示（只算準時封存的那批）
+
+    def test_late_seal_not_counted_as_lag(self):
+        days = [f"2026-10-{d:02d}" for d in (16, 19, 20, 21, 22, 27, 28, 29)]
+        (self.pred / "scorecard.json").write_text(json.dumps({"last": "2026-10-22", "horizons": {"5": {"matured": 1}}}))
+        c = seal_calendar.build(today=date(2026, 10, 29), data_days=days, **self.kw)
+        self.assertEqual(c["summary"]["matured"]["5"], 2)
+        self.assertEqual(c["summary"]["scorecard_lag"], {})  # 晚封存的 10/19 成績單排除，不算落後
         self.assertIn("2026-10-27", c["summary"]["missing"])  # 有行情但沒封存
 
 
