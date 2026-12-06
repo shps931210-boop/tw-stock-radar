@@ -1,0 +1,209 @@
+{
+ "schema_version": 1,
+ "prereg": "docs/prereg_buffer_1206.md",
+ "generated_at": "2026-12-06T09:40:08",
+ "periods": 89,
+ "t_need": 2.3,
+ "bench_holdout_total": 91.1,
+ "bench_full_total": 451.2,
+ "results": {
+  "stable": {
+   "name": "穩健型",
+   "SB": {
+    "dev": {
+     "periods": 67,
+     "total": 155.1,
+     "bench_total": 188.49,
+     "avg_excess": -0.15,
+     "t_excess": -0.3,
+     "beat_0050": 46.3,
+     "mdd": -38.67,
+     "big_loss": 7.5
+    },
+    "holdout": {
+     "periods": 22,
+     "total": 72.55,
+     "bench_total": 91.06,
+     "avg_excess": -0.28,
+     "t_excess": -0.23,
+     "beat_0050": 45.5,
+     "mdd": -18.65,
+     "big_loss": 9.1
+    },
+    "halves": [
+     -0.11,
+     -0.19
+    ],
+    "dev_up": -0.37,
+    "dev_down": 0.2,
+    "holdout_up": -0.73,
+    "holdout_down": 0.49,
+    "mdd": -38.7,
+    "turnover": 29.3,
+    "holdout_total": 72.6,
+    "full_total": 340.2
+   },
+   "BUF": {
+    "dev": {
+     "periods": 67,
+     "total": 173.04,
+     "bench_total": 188.49,
+     "avg_excess": -0.07,
+     "t_excess": -0.16,
+     "beat_0050": 52.2,
+     "mdd": -37.06,
+     "big_loss": 4.5
+    },
+    "holdout": {
+     "periods": 22,
+     "total": 81.59,
+     "bench_total": 91.06,
+     "avg_excess": -0.15,
+     "t_excess": -0.13,
+     "beat_0050": 40.9,
+     "mdd": -14.61,
+     "big_loss": 9.1
+    },
+    "halves": [
+     0.03,
+     -0.17
+    ],
+    "dev_up": -0.35,
+    "dev_down": 0.37,
+    "holdout_up": -1.09,
+    "holdout_down": 1.5,
+    "vs_base": {
+     "dev": 0.08,
+     "t": 0.36,
+     "halves": [
+      0.14,
+      0.03
+     ],
+     "holdout": 0.13
+    },
+    "improves": false,
+    "checks": {
+     "開發段平均贏 0050 且 t ≥ 2.3": false,
+     "開發段前後兩半都贏 0050": false,
+     "保留段平均贏 0050": false
+    },
+    "passed": false,
+    "mdd": -37.1,
+    "turnover": 12.5,
+    "holdout_total": 81.6,
+    "full_total": 395.8
+   },
+   "last": {
+    "2834": 11.1,
+    "2330": 11.2,
+    "3034": 11.2,
+    "3406": 11.2,
+    "2412": 11.2,
+    "4904": 11.2,
+    "6526": 11.2,
+    "6278": 11.2,
+    "3044": 10.2
+   }
+  },
+  "balanced": {
+   "name": "均衡型",
+   "SB": {
+    "dev": {
+     "periods": 67,
+     "total": 169.09,
+     "bench_total": 188.49,
+     "avg_excess": -0.01,
+     "t_excess": -0.01,
+     "beat_0050": 53.7,
+     "mdd": -44.4,
+     "big_loss": 9.0
+    },
+    "holdout": {
+     "periods": 22,
+     "total": 76.05,
+     "bench_total": 91.06,
+     "avg_excess": -0.1,
+     "t_excess": -0.06,
+     "beat_0050": 54.5,
+     "mdd": -33.86,
+     "big_loss": 13.6
+    },
+    "halves": [
+     0.2,
+     -0.21
+    ],
+    "dev_up": 0.08,
+    "dev_down": -0.15,
+    "holdout_up": -0.01,
+    "holdout_down": -0.26,
+    "mdd": -44.4,
+    "turnover": 31.2,
+    "holdout_total": 76.1,
+    "full_total": 373.8
+   },
+   "BUF": {
+    "dev": {
+     "periods": 67,
+     "total": 166.25,
+     "bench_total": 188.49,
+     "avg_excess": -0.04,
+     "t_excess": -0.07,
+     "beat_0050": 55.2,
+     "mdd": -40.39,
+     "big_loss": 7.5
+    },
+    "holdout": {
+     "periods": 22,
+     "total": 60.53,
+     "bench_total": 91.06,
+     "avg_excess": -0.54,
+     "t_excess": -0.41,
+     "beat_0050": 50.0,
+     "mdd": -33.04,
+     "big_loss": 18.2
+    },
+    "halves": [
+     0.34,
+     -0.41
+    ],
+    "dev_up": 0.18,
+    "dev_down": -0.38,
+    "holdout_up": -0.04,
+    "holdout_down": -1.41,
+    "vs_base": {
+     "dev": -0.03,
+     "t": -0.13,
+     "halves": [
+      0.14,
+      -0.2
+     ],
+     "holdout": -0.44
+    },
+    "improves": false,
+    "checks": {
+     "開發段平均贏 0050 且 t ≥ 2.3": false,
+     "開發段前後兩半都贏 0050": false,
+     "保留段平均贏 0050": false
+    },
+    "passed": false,
+    "mdd": -40.4,
+    "turnover": 16.3,
+    "holdout_total": 60.5,
+    "full_total": 327.4
+   },
+   "last": {
+    "2855": 11.1,
+    "2451": 11.2,
+    "2360": 11.2,
+    "2330": 11.2,
+    "2303": 11.2,
+    "6196": 11.2,
+    "2455": 11.2,
+    "6442": 11.2,
+    "2059": 10.2
+   }
+  }
+ },
+ "passed": [],
+ "improves": []
+}
