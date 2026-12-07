@@ -92,6 +92,11 @@ class Revenue3(unittest.TestCase):
         i = D["dates"].index("2026-11-11")
         self.assertEqual(sh._exit_index(D["dates"], "S3", i), sh._exit_index(D["dates"], "R2", i))
 
+    def test_q14_exits_like_q1(self):
+        self.assertIn("Q14", sh.RULES)
+        D = _D(n=60)
+        self.assertEqual(sh._exit_index(D["dates"], "Q14", 2), sh._exit_index(D["dates"], "Q1", 2))
+
 
 if __name__ == "__main__":
     unittest.main()
