@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-05T07:33:45",
+ "generated_at": "2026-12-08T03:12:27",
  "summary": {
   "first": "2026-10-16",
-  "last_data": "2026-12-04",
-  "today": "2026-12-05",
-  "expected": 34,
-  "sealed": 29,
-  "on_time": 28,
+  "last_data": "2026-12-07",
+  "today": "2026-12-08",
+  "expected": 35,
+  "sealed": 30,
+  "on_time": 29,
   "missing": [
    "2026-11-09",
    "2026-11-10",
@@ -23,7 +23,7 @@
    "2026-11-13"
   ],
   "unexplained": [],
-  "picks": 29,
+  "picks": 30,
   "pre_open": 9,
   "pre_open_on_time": 9,
   "pre_open_note": "盤前版＝盤前情報：開盤前依隔夜國際市場與收盤後公告更新風險標示，AI 分數沿用前一天收盤後封存的正式預測（還沒有驗證過的事件模型不改分數）。正式前瞻預測是收盤後封存、隔天開盤前就已存在的那一份。",
@@ -38,27 +38,30 @@
    }
   ],
   "matured": {
-   "5": 23,
-   "20": 13,
+   "5": 24,
+   "20": 14,
    "60": 0
   },
   "scorecard": {
-   "generated_at": "2026-12-04T18:06:37",
-   "days": 29,
-   "last": "2026-12-04",
+   "generated_at": "2026-12-08T03:10:17",
+   "days": 30,
+   "last": "2026-12-07",
    "matured": {
-    "5": 22,
-    "20": 13,
+    "5": 23,
+    "20": 14,
     "60": 0
    }
   },
   "next_due": {
-   "date": "2026-12-07",
-   "horizon": "20"
+   "date": "2026-12-08",
+   "horizon": "5"
   },
-  "scorecard_lag": {
-   "5": 1
+  "matured_on_time": {
+   "5": 23,
+   "20": 14,
+   "60": 0
   },
+  "scorecard_lag": {},
   "scorecard_stale": false
  },
  "days": [
@@ -480,7 +483,7 @@
     },
     "20": {
      "due": "2026-12-07",
-     "matured": false
+     "matured": true
     },
     "60": {
      "due": "2027-02-02",
@@ -876,7 +879,7 @@
    "maturity": {
     "5": {
      "due": "2026-12-07",
-     "matured": false
+     "matured": true
     },
     "20": {
      "due": "2026-12-28",
@@ -1027,6 +1030,57 @@
     },
     "60": {
      "due": "2027-03-10",
+     "matured": false
+    }
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "trading": true,
+   "entry": "2026-12-08",
+   "picks": true,
+   "pre_open": false,
+   "sealed": true,
+   "generated_at": "2026-12-08T03:09:43",
+   "on_time": true,
+   "model_version": "2026-12-05-77d439b734",
+   "n": 781,
+   "status": "experimental",
+   "data_ok": true,
+   "maturity": {
+    "5": {
+     "due": "2026-12-15",
+     "matured": false
+    },
+    "20": {
+     "due": "2027-01-06",
+     "matured": false
+    },
+    "60": {
+     "due": "2027-03-11",
+     "matured": false
+    }
+   }
+  },
+  {
+   "date": "2026-12-08",
+   "trading": true,
+   "entry": "2026-12-09",
+   "picks": false,
+   "pre_open": false,
+   "sealed": false,
+   "reason": "今天的收盤資料還沒更新（完整更新後才會封存）",
+   "maturity": {
+    "5": {
+     "due": "2026-12-16",
+     "matured": false
+    },
+    "20": {
+     "due": "2027-01-07",
+     "matured": false
+    },
+    "60": {
+     "due": "2027-03-12",
      "matured": false
     }
    }

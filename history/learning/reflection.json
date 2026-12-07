@@ -1,216 +1,206 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-05T07:31:21",
+ "generated_at": "2026-12-08T03:11:45",
  "source": "history/audit/fair_compare.json（開盤到開盤、扣成本、只算合格批次）",
- "fair_generated_at": "2026-12-05T07:31:20",
+ "fair_generated_at": "2026-12-08T03:11:44",
  "batches": {
-  "h5": 27,
-  "h20": 17
+  "h5": 28,
+  "h20": 18
  },
  "headline": "穩健型、均衡型、積極型目前輸 0050，還沒有達到「可以虧但不能輸 0050」。",
  "modes": {
   "stable": {
    "name": "穩健型",
    "h5": {
-    "n": 27,
+    "n": 28,
     "first": "2026-10-08",
-    "last": "2026-11-26",
-    "mean_excess": -0.95,
-    "beat_share": 40.7,
-    "lose_streak": 8,
+    "last": "2026-11-27",
+    "mean_excess": -0.75,
+    "beat_share": 42.9,
+    "lose_streak": 0,
     "beta": 0.69,
-    "alpha": -1.03,
+    "alpha": -0.85,
     "up": {
      "n": 11,
      "excess": -3.15
     },
     "down": {
-     "n": 16,
-     "excess": 0.57
+     "n": 17,
+     "excess": 0.8
     },
-    "recent": -3.29,
-    "before": 0.43
+    "recent": -2.43,
+    "before": 0.18
    },
    "h20": {
-    "n": 17,
+    "n": 18,
     "first": "2026-10-12",
-    "last": "2026-11-05",
-    "mean_excess": 0.59,
-    "beat_share": 64.7,
-    "lose_streak": 5,
-    "beta": 0.67,
-    "alpha": -2.56,
+    "last": "2026-11-06",
+    "mean_excess": 0.49,
+    "beat_share": 61.1,
+    "lose_streak": 6,
+    "beta": 0.68,
+    "alpha": -2.46,
     "up": {
      "n": 1,
      "excess": -5.34
     },
     "down": {
-     "n": 16,
-     "excess": 0.96
+     "n": 17,
+     "excess": 0.83
     },
-    "recent": -1.44,
-    "before": 3.49
+    "recent": -1.82,
+    "before": 3.38
    },
    "findings": [
     {
      "level": "bad",
      "code": "lose_0050",
-     "text": "穩健型最近 10 批平均輸 0050 3.29 個百分點（違反「不能輸 0050」）。"
+     "text": "穩健型最近 10 批平均輸 0050 2.43 個百分點（違反「不能輸 0050」）。"
     },
     {
      "level": "warn",
      "code": "low_beta",
-     "text": "穩健型跟大盤同漲同跌的程度只有 0050 的 0.69 倍：大盤跌時贏 0.57、大盤漲時輸 3.15。贏 0050 主要是跌得少，不是選得準。"
+     "text": "穩健型跟大盤同漲同跌的程度只有 0050 的 0.69 倍：大盤跌時贏 0.80、大盤漲時輸 3.15。贏 0050 主要是跌得少，不是選得準。"
     },
     {
      "level": "warn",
      "code": "bad_alpha",
-     "text": "穩健型扣掉大盤影響後，每批平均還差 1.03 個百分點：這是真的選錯股票。"
+     "text": "穩健型扣掉大盤影響後，每批平均還差 0.85 個百分點：這是真的選錯股票。"
     },
     {
      "level": "warn",
      "code": "worse",
-     "text": "穩健型最近 10 批（-3.29）比之前（+0.43）差，沒有進步。"
-    },
-    {
-     "level": "warn",
-     "code": "streak",
-     "text": "穩健型已經連續 8 批輸 0050。"
+     "text": "穩健型最近 10 批（-2.43）比之前（+0.18）差，沒有進步。"
     }
    ]
   },
   "balanced": {
    "name": "均衡型",
    "h5": {
-    "n": 27,
+    "n": 28,
     "first": "2026-10-08",
-    "last": "2026-11-26",
-    "mean_excess": -1.13,
-    "beat_share": 44.4,
+    "last": "2026-11-27",
+    "mean_excess": -0.98,
+    "beat_share": 46.4,
     "lose_streak": 0,
     "beta": 1.16,
-    "alpha": -1.09,
+    "alpha": -0.93,
     "up": {
      "n": 11,
      "excess": 0.43
     },
     "down": {
-     "n": 16,
-     "excess": -2.21
+     "n": 17,
+     "excess": -1.88
     },
-    "recent": -0.48,
-    "before": -1.52
+    "recent": 0.12,
+    "before": -1.58
    },
    "h20": {
-    "n": 17,
+    "n": 18,
     "first": "2026-10-12",
-    "last": "2026-11-05",
-    "mean_excess": -8.36,
+    "last": "2026-11-06",
+    "mean_excess": -8.13,
     "beat_share": 0.0,
-    "lose_streak": 17,
-    "beta": 1.04,
-    "alpha": -8.02,
+    "lose_streak": 18,
+    "beta": 1.07,
+    "alpha": -7.52,
     "up": {
      "n": 1,
      "excess": -5.13
     },
     "down": {
-     "n": 16,
-     "excess": -8.57
+     "n": 17,
+     "excess": -8.31
     },
-    "recent": -9.92,
-    "before": -6.13
+    "recent": -9.42,
+    "before": -6.52
    },
    "findings": [
     {
-     "level": "bad",
-     "code": "lose_0050",
-     "text": "均衡型最近 10 批平均輸 0050 0.48 個百分點（違反「不能輸 0050」）。"
-    },
-    {
      "level": "warn",
      "code": "bad_alpha",
-     "text": "均衡型扣掉大盤影響後，每批平均還差 1.09 個百分點：這是真的選錯股票。"
+     "text": "均衡型扣掉大盤影響後，每批平均還差 0.93 個百分點：這是真的選錯股票。"
     },
     {
      "level": "bad",
      "code": "lose_0050_20d",
-     "text": "均衡型 20 日到期 17 批平均輸 0050 8.36 個百分點。"
+     "text": "均衡型 20 日到期 18 批平均輸 0050 8.13 個百分點。"
     }
    ]
   },
   "aggressive": {
    "name": "積極型",
    "h5": {
-    "n": 27,
+    "n": 28,
     "first": "2026-10-08",
-    "last": "2026-11-26",
-    "mean_excess": -4.15,
-    "beat_share": 14.8,
+    "last": "2026-11-27",
+    "mean_excess": -3.74,
+    "beat_share": 17.9,
     "lose_streak": 0,
-    "beta": 1.4,
-    "alpha": -4.03,
+    "beta": 1.39,
+    "alpha": -3.62,
     "up": {
      "n": 11,
      "excess": -1.09
     },
     "down": {
-     "n": 16,
-     "excess": -6.24
+     "n": 17,
+     "excess": -5.45
     },
-    "recent": -2.74,
-    "before": -4.97
+    "recent": -2.57,
+    "before": -4.39
    },
    "h20": {
-    "n": 17,
+    "n": 18,
     "first": "2026-10-12",
-    "last": "2026-11-05",
-    "mean_excess": -18.11,
+    "last": "2026-11-06",
+    "mean_excess": -17.86,
     "beat_share": 0.0,
-    "lose_streak": 17,
-    "beta": 1.69,
-    "alpha": -11.48,
+    "lose_streak": 18,
+    "beta": 1.68,
+    "alpha": -11.59,
     "up": {
      "n": 1,
      "excess": -3.63
     },
     "down": {
-     "n": 16,
-     "excess": -19.02
+     "n": 17,
+     "excess": -18.69
     },
-    "recent": -17.06,
-    "before": -19.61
+    "recent": -15.79,
+    "before": -20.44
    },
    "findings": [
     {
      "level": "bad",
      "code": "lose_0050",
-     "text": "積極型最近 10 批平均輸 0050 2.74 個百分點（違反「不能輸 0050」）。"
+     "text": "積極型最近 10 批平均輸 0050 2.57 個百分點（違反「不能輸 0050」）。"
     },
     {
      "level": "warn",
      "code": "high_beta",
-     "text": "積極型漲跌幅度是 0050 的 1.40 倍，等於放大槓桿：大盤一跌就輸很多。"
+     "text": "積極型漲跌幅度是 0050 的 1.39 倍，等於放大槓桿：大盤一跌就輸很多。"
     },
     {
      "level": "warn",
      "code": "bad_alpha",
-     "text": "積極型扣掉大盤影響後，每批平均還差 4.03 個百分點：這是真的選錯股票。"
+     "text": "積極型扣掉大盤影響後，每批平均還差 3.62 個百分點：這是真的選錯股票。"
     },
     {
      "level": "bad",
      "code": "lose_0050_20d",
-     "text": "積極型 20 日到期 17 批平均輸 0050 18.11 個百分點。"
+     "text": "積極型 20 日到期 18 批平均輸 0050 17.86 個百分點。"
     }
    ]
   }
  },
  "process": {
-  "tests": 43,
+  "tests": 63,
   "rejected": 13,
   "shadow": 9,
   "adopted": 1,
-  "evidence_20d": 17,
+  "evidence_20d": 18,
   "since_last_adopted": 18,
   "findings": [
    {
@@ -226,7 +216,6 @@
   "限制高波動股票的比重（積極型波動上限影子紀錄已在累積）。",
   "這個模式的排序在真實預測裡沒有效，先不要再加新因子，等更多到期證據確認。",
   "檢查最近市場是不是換了風格（例如權值股帶動），選股是否沒有跟上。",
-  "連續輸的批次逐檔看歸因（history/learning/attribution/）。",
   "20 日是主要指標：再累積到期批次，若持續輸就建議降級為研究用。",
   "下一個研究要換問題（例如以 0050 為比較基準），不是在原本的分數上調參數。"
  ],
