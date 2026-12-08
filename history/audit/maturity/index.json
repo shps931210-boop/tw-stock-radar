@@ -1,7 +1,111 @@
 {
- "generated_at": "2026-12-08T13:24:22",
- "new": [],
+ "generated_at": "2026-12-09T02:14:03",
+ "new": [
+  "2026-11-30_h5.json"
+ ],
  "batches": [
+  {
+   "file": "2026-11-30_h5.json",
+   "signal_date": "2026-11-30",
+   "horizon": 5,
+   "exit": "2026-12-08",
+   "bench_0050": -6.8,
+   "taiex": -5.43,
+   "taiex_window": [
+    "2026-11-30",
+    "2026-12-07"
+   ],
+   "bench_0050_close": -5.42,
+   "corrected": false,
+   "shadow": {
+    "v21": {
+     "ic": -0.106,
+     "mean_net": -5.64,
+     "mean_excess": 1.17,
+     "up_hit": 20.0,
+     "beat_0050": 60.0,
+     "filled": 10
+    },
+    "ridge": {
+     "ic": -0.226,
+     "mean_net": -3.29,
+     "mean_excess": 3.51,
+     "up_hit": 33.3,
+     "beat_0050": 66.7,
+     "filled": 9
+    },
+    "lgbm": {
+     "ic": -0.209,
+     "mean_net": -8.02,
+     "mean_excess": -1.22,
+     "up_hit": 0.0,
+     "beat_0050": 33.3,
+     "filled": 9
+    }
+   },
+   "shadow_on_time": true,
+   "shadow_model": "018f0e6bd6",
+   "official": {
+    "stable": {
+     "mean_net": 0.39,
+     "mean_excess": 7.2,
+     "up_hit": 60.0,
+     "beat_0050": 90.0,
+     "filled": 10
+    },
+    "balanced": {
+     "mean_net": -6.08,
+     "mean_excess": 0.72,
+     "up_hit": 20.0,
+     "beat_0050": 60.0,
+     "filled": 10
+    },
+    "aggressive": {
+     "mean_net": -5.03,
+     "mean_excess": 1.78,
+     "up_hit": 40.0,
+     "beat_0050": 60.0,
+     "filled": 10
+    }
+   },
+   "academic": {
+    "balanced": {
+     "mean_net": -5.64,
+     "mean_excess": 1.17,
+     "beat_0050": 60.0,
+     "big_loss": 20.0,
+     "filled": 10
+    },
+    "balanced_msurge": {
+     "mean_net": -3.56,
+     "mean_excess": 3.25,
+     "beat_0050": 60.0,
+     "big_loss": 20.0,
+     "filled": 10
+    },
+    "aggressive": {
+     "mean_net": -5.15,
+     "mean_excess": 1.66,
+     "beat_0050": 60.0,
+     "big_loss": 30.0,
+     "filled": 10
+    },
+    "aggressive_volcap": {
+     "mean_net": -2.95,
+     "mean_excess": 3.85,
+     "beat_0050": 80.0,
+     "big_loss": 20.0,
+     "filled": 10
+    }
+   },
+   "official_kind": "正式精選",
+   "official_on_time": true,
+   "eligible": {
+    "shadow": true,
+    "official": true,
+    "academic": true
+   }
+  },
   {
    "file": "2026-11-27_h5.json",
    "signal_date": "2026-11-27",
