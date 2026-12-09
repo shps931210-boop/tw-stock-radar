@@ -331,7 +331,16 @@ def build(demo: bool = False) -> dict:
         rows.append(rec)
     ai_model.annotate(rows)
     ai_model.timing(rows, cfg.get("buy_point", {}))
-    liquidity.annotate(rows, ai_model.MODES)  # 推薦資格另外存；原始分數與名次不動
+    from . import agg_surprise
+    try:
+        surp_month, surp = agg_surprise.latest(dbname, str(config.today()))
+    except Exception as e:  # 營收資料讀不到時照舊排序
+        print(f"agg_surprise 略過：{e}")
+        surp_month, surp = None, {}
+    for r in rows:
+        if r.get("stock_id") in surp:
+            r["rev_surprise"] = round(surp[r["stock_id"]], 2)
+    liquidity.annotate(rows, ai_model.MODES, surp)  # 推薦資格另外存；原始分數與名次不動
     from . import sector_pick   # 2026-12-05 穩健、均衡型照 0050 產業比重挑股（使用者同意）
     sector_info = sector_pick.apply(rows)
     with db.connect(dbname) as con:
