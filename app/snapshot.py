@@ -342,7 +342,12 @@ def build(demo: bool = False) -> dict:
             r["rev_surprise"] = round(surp[r["stock_id"]], 2)
     liquidity.annotate(rows, ai_model.MODES, surp)  # 推薦資格另外存；原始分數與名次不動
     from . import sector_pick   # 2026-12-05 穩健、均衡型照 0050 產業比重挑股（使用者同意）
-    sector_info = sector_pick.apply(rows)
+    try:   # 2026-12-09 穩健型剔除近一年大幅增資（使用者同意）
+        issued = sector_pick.issuers(dbname)
+    except Exception as e:
+        print(f"issuers 略過：{e}")
+        issued = set()
+    sector_info = sector_pick.apply(rows, issued=issued)
     with db.connect(dbname) as con:
         fm_done = {k for (k,) in con.execute("SELECT key FROM fetch_log WHERE source='fm_financials' AND ok=1")} if not demo else None
         try:

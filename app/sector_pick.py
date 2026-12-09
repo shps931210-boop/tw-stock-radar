@@ -10,6 +10,9 @@
 
 2026-12-06 使用者選「改」（研究：docs/result_buffer_1206.md）：穩健型加換股緩衝——上一份正式精選（history/picks）
 已有、這次在同產業候選排名還在前 2k 名的股票先續抱，剩下名額才照分數補，減少無謂換股。均衡型不套用。
+
+2026-12-09 使用者選「改」（研究：docs/result_issue_1209.md，候選 NI）：穩健型不選近一年股本增加超過 10% 的股票
+（現金增資、可轉債轉換、配股），用當天已可使用的最新一季股本和四季前比。均衡型不套用。
 """
 from __future__ import annotations
 
@@ -24,6 +27,8 @@ MODES = ("stable", "balanced")
 BUFFER_MODES, BUF = ("stable",), 2
 PICKS = config.ROOT / "history" / "picks"
 N, BIG, LARGE = 10, 50, 150
+ISSUE_MODES, ISSUE_MAX = ("stable",), 0.10
+ISSUE_REASON = "近一年股本增加超過 10%（增資或轉換），穩健型不選"
 NOTE = "照 0050 產業比重挑選（電子類比重和 0050 相同，每個產業挑分數最高的）"
 
 
@@ -48,7 +53,28 @@ def previous(mode: str, before: str, picks: Path = PICKS) -> set[str]:
     return set()
 
 
-def weights(rows: list[dict], mode: str, prev: set[str] | frozenset = frozenset()) -> dict[str, float]:
+def issuers(dbname: str = "stocks.db", today: str | None = None) -> set[str]:
+    """最新可用一季股本比四季前多 ISSUE_MAX 以上的股票（季報可用日照 pit_backtest.fin_available）。"""
+    from . import db
+    from . import pit_backtest as pb
+    today = today or config.today().isoformat()
+    with db.connect(dbname) as con:
+        fin = db.read(con, "SELECT stock_id, period, share_capital FROM financials WHERE share_capital > 0")
+    if fin.empty:
+        return set()
+    fin = fin[fin["period"].map(pb.fin_available) <= today]
+    sc = {(str(a), b): float(c) for a, b, c in zip(fin["stock_id"], fin["period"], fin["share_capital"])}
+    out = set()
+    for sid, per in fin.groupby("stock_id")["period"].max().items():
+        y, q = per.split("-Q")
+        old = sc.get((str(sid), f"{int(y) - 1}-Q{q}"))
+        if old and sc[(str(sid), per)] / old - 1 > ISSUE_MAX:
+            out.add(str(sid))
+    return out
+
+
+def weights(rows: list[dict], mode: str, prev: set[str] | frozenset = frozenset(),
+            drop: set[str] | frozenset = frozenset()) -> dict[str, float]:
     com = [r for r in rows if r.get("is_common") and _num(r.get("market_cap"))]
     cap = pd.Series({r["stock_id"]: _num(r["market_cap"]) for r in com}).sort_values(ascending=False)
     if len(cap) < BIG:
@@ -66,7 +92,7 @@ def weights(rows: list[dict], mode: str, prev: set[str] | frozenset = frozenset(
         rec = ((r.get("ai") or {}).get("rec") or {}).get(mode) or {}
         return (r["stock_id"] in large and (r["ai"]["modes"][mode].get("rank")) and (_num(r.get("close")) or 0) >= 10
                 and (_num(r.get("avg_value_20")) or 0) >= 5e7 and rec.get("recommendation_eligibility") != "excluded"
-                and r.get("liquidity_grade") not in ("D", "E", "F", "?") and not r.get("disposition"))
+                and r.get("liquidity_grade") not in ("D", "E", "F", "?") and not r.get("disposition") and r["stock_id"] not in drop)
 
     out = {}
     for ind, n in k.items():
@@ -79,14 +105,15 @@ def weights(rows: list[dict], mode: str, prev: set[str] | frozenset = frozenset(
     return {s: x / t for s, x in out.items()} if t else {}
 
 
-def apply(rows: list[dict], picks: Path = PICKS) -> dict:
+def apply(rows: list[dict], picks: Path = PICKS, issued: set[str] | None = None) -> dict:
     """改寫穩健、均衡型的推薦名次（ai.rec[mode].rank），並記錄每檔建議比重。回傳摘要給 snapshot。"""
     by = {r["stock_id"]: r for r in rows}
     asof = max((str(r.get("date") or "")[:10] for r in rows), default="") or config.today().isoformat()
     info = {}
     for mode in MODES:
         prev = previous(mode, asof, picks) if mode in BUFFER_MODES else set()
-        w = weights(rows, mode, prev)
+        drop = (issued or set()) if mode in ISSUE_MODES else set()
+        w = weights(rows, mode, prev, drop)
         if not w:
             continue
         head = sorted(w, key=lambda s: (-w[s], by[s]["ai"]["modes"][mode]["rank"]))
@@ -98,6 +125,12 @@ def apply(rows: list[dict], picks: Path = PICKS) -> dict:
         for i, s in enumerate(rest, len(head) + 1):
             by[s]["ai"]["rec"][mode]["rank"] = i
         info[mode] = {"n": len(head), "weights": {s: round(w[s] * 100, 1) for s in head},
-                      **({"buffer": {"kept": sorted(set(head) & prev), "previous": sorted(prev)}} if mode in BUFFER_MODES else {})}
+                      **({"buffer": {"kept": sorted(set(head) & prev), "previous": sorted(prev)}} if mode in BUFFER_MODES else {}),
+                      **({"issue_excluded": sorted(drop & set(by))} if mode in ISSUE_MODES else {})}
+        for s in drop & set(by):
+            rec = (by[s].get("ai") or {}).get("rec", {}).get(mode)
+            if rec is not None:
+                rec["issue_excluded"] = ISSUE_REASON
     return {"rule": NOTE, "doc": "docs/result_sector_1205.md", "buffer_rule": "穩健型：上一份精選已有、同產業排名還在前 2 倍名額內就續抱（docs/result_buffer_1206.md）",
+            "issue_rule": "穩健型：近一年股本增加超過 10% 不選（docs/result_issue_1209.md）",
             "modes": info}

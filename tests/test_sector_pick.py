@@ -73,3 +73,32 @@ class Sector(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Issue(unittest.TestCase):
+    def test_stable_drops_issuers_balanced_keeps(self):
+        R = Sector().rows()
+        with tempfile.TemporaryDirectory() as t:
+            info = SP.apply(R, picks=Path(t), issued={"0000"})
+        by = {r["stock_id"]: r for r in R}
+        self.assertNotIn("0000", info["modes"]["stable"]["weights"])
+        self.assertIn("0000", info["modes"]["balanced"]["weights"])
+        self.assertEqual(info["modes"]["stable"]["issue_excluded"], ["0000"])
+        self.assertIn("issue_excluded", by["0000"]["ai"]["rec"]["stable"])
+
+    def test_issuers_from_share_capital(self):
+        import sqlite3
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as t:
+            p = Path(t) / "x.db"
+            con = sqlite3.connect(p)
+            con.execute("CREATE TABLE financials (stock_id TEXT, period TEXT, share_capital REAL)")
+            con.executemany("INSERT INTO financials VALUES (?,?,?)", [
+                ("A", "2025-Q2", 100), ("A", "2026-Q2", 120),   # +20% → 剔除
+                ("B", "2025-Q2", 100), ("B", "2026-Q2", 105),   # +5%
+                ("C", "2025-Q3", 100), ("C", "2026-Q3", 200)])  # Q3 還不能用（11/15 之後）
+            con.commit(); con.close()
+            from app import db
+            with mock.patch.object(db, "connect", lambda name: sqlite3.connect(p)):
+                got = SP.issuers("x.db", "2026-09-01")
+        self.assertEqual(got, {"A"})
