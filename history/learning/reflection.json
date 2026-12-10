@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T14:28:30",
+ "generated_at": "2026-12-11T06:35:16",
  "source": "history/audit/fair_compare.json（開盤到開盤、扣成本、只算合格批次）",
- "fair_generated_at": "2026-12-10T14:28:29",
+ "fair_generated_at": "2026-12-11T06:35:15",
  "batches": {
   "h5": 31,
   "h20": 18
@@ -15,20 +15,20 @@
     "n": 31,
     "first": "2026-10-08",
     "last": "2026-12-02",
-    "mean_excess": -0.11,
+    "mean_excess": -0.07,
     "beat_share": 48.4,
     "lose_streak": 0,
-    "beta": 0.62,
-    "alpha": -0.48,
+    "beta": 0.61,
+    "alpha": -0.45,
     "up": {
      "n": 11,
      "excess": -3.15
     },
     "down": {
      "n": 20,
-     "excess": 1.57
+     "excess": 1.62
     },
-    "recent": 0.07,
+    "recent": 0.16,
     "before": -0.19
    },
    "h20": {
@@ -55,7 +55,7 @@
     {
      "level": "warn",
      "code": "low_beta",
-     "text": "穩健型跟大盤同漲同跌的程度只有 0050 的 0.62 倍：大盤跌時贏 1.57、大盤漲時輸 3.15。贏 0050 主要是跌得少，不是選得準。"
+     "text": "穩健型跟大盤同漲同跌的程度只有 0050 的 0.61 倍：大盤跌時贏 1.62、大盤漲時輸 3.15。贏 0050 主要是跌得少，不是選得準。"
     }
    ]
   },
@@ -65,20 +65,20 @@
     "n": 31,
     "first": "2026-10-08",
     "last": "2026-12-02",
-    "mean_excess": -0.8,
+    "mean_excess": -0.82,
     "beat_share": 48.4,
     "lose_streak": 0,
     "beta": 1.12,
-    "alpha": -0.68,
+    "alpha": -0.7,
     "up": {
      "n": 11,
      "excess": 0.43
     },
     "down": {
      "n": 20,
-     "excess": -1.47
+     "excess": -1.5
     },
-    "recent": 1.98,
+    "recent": 1.92,
     "before": -2.12
    },
    "h20": {
@@ -105,7 +105,7 @@
     {
      "level": "warn",
      "code": "bad_alpha",
-     "text": "均衡型扣掉大盤影響後，每批平均還差 0.68 個百分點：這是真的選錯股票。"
+     "text": "均衡型扣掉大盤影響後，每批平均還差 0.70 個百分點：這是真的選錯股票。"
     },
     {
      "level": "bad",
@@ -120,20 +120,20 @@
     "n": 31,
     "first": "2026-10-08",
     "last": "2026-12-02",
-    "mean_excess": -3.03,
+    "mean_excess": -3.02,
     "beat_share": 25.8,
     "lose_streak": 0,
     "beta": 1.25,
-    "alpha": -2.79,
+    "alpha": -2.78,
     "up": {
      "n": 11,
      "excess": -1.09
     },
     "down": {
      "n": 20,
-     "excess": -4.1
+     "excess": -4.08
     },
-    "recent": 1.19,
+    "recent": 1.23,
     "before": -5.05
    },
    "h20": {
@@ -165,7 +165,7 @@
     {
      "level": "warn",
      "code": "bad_alpha",
-     "text": "積極型扣掉大盤影響後，每批平均還差 2.79 個百分點：這是真的選錯股票。"
+     "text": "積極型扣掉大盤影響後，每批平均還差 2.78 個百分點：這是真的選錯股票。"
     },
     {
      "level": "bad",
