@@ -1,11 +1,11 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-10T13:26:48",
+ "generated_at": "2026-12-10T14:30:51",
  "summary": {
   "first": "2026-10-16",
-  "last_data": "2026-12-09",
+  "last_data": "2026-12-10",
   "today": "2026-12-10",
-  "expected": 37,
+  "expected": 38,
   "sealed": 32,
   "on_time": 31,
   "missing": [
@@ -13,7 +13,8 @@
    "2026-11-10",
    "2026-11-11",
    "2026-11-12",
-   "2026-11-13"
+   "2026-11-13",
+   "2026-12-10"
   ],
   "outage": [
    "2026-11-09",
@@ -22,8 +23,10 @@
    "2026-11-12",
    "2026-11-13"
   ],
-  "unexplained": [],
-  "picks": 32,
+  "unexplained": [
+   "2026-12-10"
+  ],
+  "picks": 33,
   "pre_open": 9,
   "pre_open_on_time": 9,
   "pre_open_note": "盤前版＝盤前情報：開盤前依隔夜國際市場與收盤後公告更新風險標示，AI 分數沿用前一天收盤後封存的正式預測（還沒有驗證過的事件模型不改分數）。正式前瞻預測是收盤後封存、隔天開盤前就已存在的那一份。",
@@ -38,7 +41,7 @@
    }
   ],
   "matured": {
-   "5": 26,
+   "5": 27,
    "20": 14,
    "60": 0
   },
@@ -53,15 +56,17 @@
    }
   },
   "next_due": {
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "horizon": "5"
   },
   "matured_on_time": {
-   "5": 25,
+   "5": 26,
    "20": 14,
    "60": 0
   },
-  "scorecard_lag": {},
+  "scorecard_lag": {
+   "5": 1
+  },
   "scorecard_stale": false
  },
  "days": [
@@ -963,7 +968,7 @@
    "maturity": {
     "5": {
      "due": "2026-12-10",
-     "matured": false
+     "matured": true
     },
     "20": {
      "due": "2026-12-31",
@@ -1122,10 +1127,11 @@
    "date": "2026-12-10",
    "trading": true,
    "entry": "2026-12-11",
-   "picks": false,
+   "picks": true,
    "pre_open": false,
    "sealed": false,
-   "reason": "今天的收盤資料還沒更新（完整更新後才會封存）",
+   "reason": "缺漏：這個交易日沒有封存的預測，不會事後補做",
+   "outage": false,
    "maturity": {
     "5": {
      "due": "2026-12-18",
