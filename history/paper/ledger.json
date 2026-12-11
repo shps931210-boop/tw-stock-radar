@@ -4,7 +4,7 @@
  "rules": "訊號日收盤後的正式 AI 精選，隔一個交易日開盤買（＋0.1% 滑價）；收盤跌 10% 停損、漲 20% 停利、滿 20 個交易日到期，都在隔一個交易日開盤賣（－0.1% 滑價）。手續費 0.1425%、證交稅 0.3%（ETF 0.1%），成交量最多吃前一個交易日的 5%，開盤就漲停買不到、開盤就跌停賣不掉照實記；開盤成交只用開盤時已知的資訊。只模擬，不會送出任何真實委託。",
  "live_trading": false,
  "start_signal": "2026-10-27",
- "last_data": "2026-12-10",
+ "last_data": "2026-12-11",
  "first_entry": "2026-10-28",
  "books": {
   "stable": {
@@ -50,11 +50,11 @@
      "min_close": 95.0,
      "fill_note": null,
      "exit_signal_date": null,
-     "last_close": 102.0,
-     "last_date": "2026-12-10",
-     "held_days": 15,
-     "market_value": 171768.0,
-     "unreal_ret": 0.746,
+     "last_close": 98.7,
+     "last_date": "2026-12-11",
+     "held_days": 16,
+     "market_value": 166211.0,
+     "unreal_ret": -2.513,
      "pending_exit": null,
      "status": "open"
     },
@@ -97,11 +97,11 @@
      "min_close": 39.8,
      "fill_note": null,
      "exit_signal_date": null,
-     "last_close": 44.4,
-     "last_date": "2026-12-10",
-     "held_days": 14,
-     "market_value": 174670.0,
-     "unreal_ret": 10.318,
+     "last_close": 42.9,
+     "last_date": "2026-12-11",
+     "held_days": 15,
+     "market_value": 168769.0,
+     "unreal_ret": 6.591,
      "pending_exit": null,
      "status": "open"
     },
@@ -144,11 +144,11 @@
      "min_close": 234.5,
      "fill_note": null,
      "exit_signal_date": null,
-     "last_close": 259.5,
-     "last_date": "2026-12-10",
-     "held_days": 14,
-     "market_value": 174644.0,
-     "unreal_ret": 11.104,
+     "last_close": 251.5,
+     "last_date": "2026-12-11",
+     "held_days": 15,
+     "market_value": 169260.0,
+     "unreal_ret": 7.679,
      "pending_exit": null,
      "status": "open"
     },
@@ -188,14 +188,14 @@
      "stop_price": 209.91,
      "target_price": 279.88,
      "max_close": 231.5,
-     "min_close": 222.0,
+     "min_close": 218.5,
      "fill_note": null,
      "exit_signal_date": null,
-     "last_close": 231.5,
-     "last_date": "2026-12-10",
-     "held_days": 4,
-     "market_value": 169690.0,
-     "unreal_ret": -0.884,
+     "last_close": 218.5,
+     "last_date": "2026-12-11",
+     "held_days": 5,
+     "market_value": 160160.0,
+     "unreal_ret": -6.45,
      "pending_exit": null,
      "status": "open"
     },
@@ -235,14 +235,14 @@
      "stop_price": 83.06,
      "target_price": 110.75,
      "max_close": 91.3,
-     "min_close": 90.0,
+     "min_close": 89.4,
      "fill_note": null,
      "exit_signal_date": null,
-     "last_close": 91.3,
-     "last_date": "2026-12-10",
-     "held_days": 4,
-     "market_value": 163336.0,
-     "unreal_ret": -1.216,
+     "last_close": 89.4,
+     "last_date": "2026-12-11",
+     "held_days": 5,
+     "market_value": 159937.0,
+     "unreal_ret": -3.271,
      "pending_exit": null,
      "status": "open"
     }
@@ -1167,14 +1167,21 @@
      "mv": 854106.0,
      "equity": 854189.0,
      "n": 5
+    },
+    {
+     "date": "2026-12-11",
+     "cash": 83.0,
+     "mv": 824336.0,
+     "equity": 824419.0,
+     "n": 5
     }
    ],
    "first_entry": "2026-10-28",
    "pending_sells": [],
    "kpi": {
-    "equity": 854189.0,
+    "equity": 824419.0,
     "cash": 83.0,
-    "ret": -14.581,
+    "ret": -17.558,
     "mdd": -21.3,
     "n_open": 5,
     "n_closed": 8,
@@ -1374,11 +1381,11 @@
      "min_close": 211.0,
      "fill_note": null,
      "exit_signal_date": null,
-     "last_close": 231.5,
-     "last_date": "2026-12-10",
-     "held_days": 17,
-     "market_value": 170847.0,
-     "unreal_ret": 6.67,
+     "last_close": 218.5,
+     "last_date": "2026-12-11",
+     "held_days": 18,
+     "market_value": 161253.0,
+     "unreal_ret": 0.68,
      "pending_exit": null,
      "status": "open"
     },
@@ -1421,11 +1428,11 @@
      "min_close": 29.25,
      "fill_note": null,
      "exit_signal_date": null,
-     "last_close": 31.3,
-     "last_date": "2026-12-10",
-     "held_days": 14,
-     "market_value": 159943.0,
-     "unreal_ret": 9.752,
+     "last_close": 30.6,
+     "last_date": "2026-12-11",
+     "held_days": 15,
+     "market_value": 156366.0,
+     "unreal_ret": 7.297,
      "pending_exit": null,
      "status": "open"
     },
@@ -1465,15 +1472,15 @@
      "stop_price": 104.95,
      "target_price": 139.94,
      "max_close": 122.0,
-     "min_close": 109.0,
+     "min_close": 101.0,
      "fill_note": null,
-     "exit_signal_date": null,
-     "last_close": 109.0,
-     "last_date": "2026-12-10",
-     "held_days": 8,
-     "market_value": 164154.0,
-     "unreal_ret": -6.664,
-     "pending_exit": null,
+     "exit_signal_date": "2026-12-11",
+     "last_close": 101.0,
+     "last_date": "2026-12-11",
+     "held_days": 9,
+     "market_value": 152106.0,
+     "unreal_ret": -13.514,
+     "pending_exit": "停損（收盤跌破買進價 10%）",
      "status": "open"
     },
     {
@@ -1512,14 +1519,14 @@
      "stop_price": 5743.24,
      "target_price": 7657.65,
      "max_close": 6695.0,
-     "min_close": 6390.0,
+     "min_close": 5915.0,
      "fill_note": null,
      "exit_signal_date": null,
-     "last_close": 6570.0,
-     "last_date": "2026-12-10",
-     "held_days": 3,
-     "market_value": 170820.0,
-     "unreal_ret": 2.81,
+     "last_close": 5915.0,
+     "last_date": "2026-12-11",
+     "held_days": 4,
+     "market_value": 153790.0,
+     "unreal_ret": -7.44,
      "pending_exit": null,
      "status": "open"
     },
@@ -1559,14 +1566,14 @@
      "stop_price": 290.99,
      "target_price": 387.99,
      "max_close": 325.0,
-     "min_close": 314.5,
+     "min_close": 303.0,
      "fill_note": null,
      "exit_signal_date": null,
-     "last_close": 325.0,
-     "last_date": "2026-12-10",
-     "held_days": 2,
-     "market_value": 169975.0,
-     "unreal_ret": 0.376,
+     "last_close": 303.0,
+     "last_date": "2026-12-11",
+     "held_days": 3,
+     "market_value": 158469.0,
+     "unreal_ret": -6.418,
      "pending_exit": null,
      "status": "open"
     }
@@ -3041,14 +3048,26 @@
      "mv": 835739.0,
      "equity": 853802.0,
      "n": 5
+    },
+    {
+     "date": "2026-12-11",
+     "cash": 18063.0,
+     "mv": 781984.0,
+     "equity": 800047.0,
+     "n": 5
     }
    ],
    "first_entry": "2026-10-28",
-   "pending_sells": [],
+   "pending_sells": [
+    {
+     "sid": "2344",
+     "reason": "停損（收盤跌破買進價 10%）"
+    }
+   ],
    "kpi": {
-    "equity": 853802.0,
+    "equity": 800047.0,
     "cash": 18063.0,
-    "ret": -14.62,
+    "ret": -19.995,
     "mdd": -26.99,
     "n_open": 5,
     "n_closed": 15,
@@ -3352,15 +3371,15 @@
      "stop_price": 101.35,
      "target_price": 135.13,
      "max_close": 134.0,
-     "min_close": 106.0,
+     "min_close": 95.4,
      "fill_note": null,
-     "exit_signal_date": null,
-     "last_close": 106.0,
-     "last_date": "2026-12-10",
-     "held_days": 15,
-     "market_value": 92644.0,
-     "unreal_ret": -6.006,
-     "pending_exit": null,
+     "exit_signal_date": "2026-12-11",
+     "last_close": 95.4,
+     "last_date": "2026-12-11",
+     "held_days": 16,
+     "market_value": 83380.0,
+     "unreal_ret": -15.405,
+     "pending_exit": "停損（收盤跌破買進價 10%）",
      "status": "open"
     },
     {
@@ -3402,11 +3421,11 @@
      "min_close": 249.0,
      "fill_note": null,
      "exit_signal_date": null,
-     "last_close": 259.5,
-     "last_date": "2026-12-10",
-     "held_days": 12,
-     "market_value": 126636.0,
-     "unreal_ret": 3.549,
+     "last_close": 251.5,
+     "last_date": "2026-12-11",
+     "held_days": 13,
+     "market_value": 122732.0,
+     "unreal_ret": 0.357,
      "pending_exit": null,
      "status": "open"
     },
@@ -3450,8 +3469,8 @@
      "fill_note": null,
      "exit_signal_date": null,
      "last_close": 1555.0,
-     "last_date": "2026-12-10",
-     "held_days": 9,
+     "last_date": "2026-12-11",
+     "held_days": 10,
      "market_value": 105740.0,
      "unreal_ret": 0.08,
      "pending_exit": null,
@@ -3496,11 +3515,11 @@
      "min_close": 1240.0,
      "fill_note": null,
      "exit_signal_date": null,
-     "last_close": 1325.0,
-     "last_date": "2026-12-10",
-     "held_days": 5,
-     "market_value": 144425.0,
-     "unreal_ret": 3.265,
+     "last_close": 1285.0,
+     "last_date": "2026-12-11",
+     "held_days": 6,
+     "market_value": 140065.0,
+     "unreal_ret": 0.148,
      "pending_exit": null,
      "status": "open"
     },
@@ -3544,8 +3563,8 @@
      "fill_note": null,
      "exit_signal_date": null,
      "last_close": 183.0,
-     "last_date": "2026-12-10",
-     "held_days": 4,
+     "last_date": "2026-12-11",
+     "held_days": 5,
      "market_value": 141276.0,
      "unreal_ret": 4.021,
      "pending_exit": null,
@@ -5442,14 +5461,26 @@
      "mv": 610721.0,
      "equity": 667373.0,
      "n": 5
+    },
+    {
+     "date": "2026-12-11",
+     "cash": 56652.0,
+     "mv": 593193.0,
+     "equity": 649845.0,
+     "n": 5
     }
    ],
    "first_entry": "2026-10-28",
-   "pending_sells": [],
+   "pending_sells": [
+    {
+     "sid": "2465",
+     "reason": "停損（收盤跌破買進價 10%）"
+    }
+   ],
    "kpi": {
-    "equity": 667373.0,
+    "equity": 649845.0,
     "cash": 56652.0,
-    "ret": -33.263,
+    "ret": -35.016,
     "mdd": -37.42,
     "n_open": 5,
     "n_closed": 20,
@@ -5970,36 +6001,65 @@
     "date": "2026-12-10",
     "e0050": 838760.0,
     "taiex": 837883.0
+   },
+   {
+    "date": "2026-12-11",
+    "e0050": 793185.0,
+    "taiex": 793366.0
    }
   ],
   "shares": 9207,
   "price": 108.4583,
   "e0050": {
-   "ret": -16.124,
+   "ret": -20.681,
    "mdd": -22.27
   },
   "taiex": {
-   "ret": -16.212,
+   "ret": -20.663,
    "mdd": -23.39
   },
   "taiex_start": "open",
   "note": "0050：第一個進場日開盤用同樣 100 萬元買進（含手續費、滑價）放著；加權指數：從第一個進場日的證交所開盤指數換算，不含成本；開盤指數在 9:00 很多股票還沒成交，接近前一天收盤，和 0050 的可成交開盤價不完全同步，只能參考。"
  },
  "plan": {
-  "signal_date": "2026-12-10",
-  "entry_date": "2026-12-11",
-  "pick_file": "2026-12-10.v2.json",
-  "generated_at": "2026-12-11T06:29:26",
+  "signal_date": "2026-12-11",
+  "entry_date": "2026-12-14",
+  "pick_file": "2026-12-11.json",
+  "generated_at": "2026-12-11T14:40:16",
   "model_version": "v1.1",
   "buys": {
    "stable": [],
-   "balanced": [],
-   "aggressive": []
+   "balanced": [
+    {
+     "sid": "6531",
+     "name": "愛普*",
+     "rank": 4,
+     "score": 64.9
+    }
+   ],
+   "aggressive": [
+    {
+     "sid": "2355",
+     "name": "敬鵬",
+     "rank": 1,
+     "score": 73.4
+    }
+   ]
   },
   "sells": {
    "stable": [],
-   "balanced": [],
-   "aggressive": []
+   "balanced": [
+    {
+     "sid": "2344",
+     "reason": "停損（收盤跌破買進價 10%）"
+    }
+   ],
+   "aggressive": [
+    {
+     "sid": "2465",
+     "reason": "停損（收盤跌破買進價 10%）"
+    }
+   ]
   }
  },
  "signals": {
@@ -6299,6 +6359,17 @@
     "revenue": "2026-10",
     "financials": "2026-Q3"
    }
+  },
+  "2026-12-11": {
+   "file": "2026-12-11.json",
+   "generated_at": "2026-12-11T14:40:16",
+   "model_version": "v1.1",
+   "model_hash": "ce1e61207b30",
+   "data_dates": {
+    "prices": "2026-12-11",
+    "revenue": "2026-11",
+    "financials": "2026-Q3"
+   }
   }
  },
  "note": "這是依固定規則的模擬交易（前瞻紀錄，從 2026-10-28 開盤開始），不是回測，也沒有送出任何真實委託。",
@@ -6307,9 +6378,9 @@
   "books": {
    "stable": {
     "kpi": {
-     "equity": 837665.0,
+     "equity": 808546.0,
      "cash": 864.0,
-     "ret": -16.233,
+     "ret": -19.145,
      "mdd": -22.74,
      "n_open": 5,
      "n_closed": 8,
@@ -6331,9 +6402,9 @@
    },
    "balanced": {
     "kpi": {
-     "equity": 857102.0,
+     "equity": 803342.0,
      "cash": 24492.0,
-     "ret": -14.29,
+     "ret": -19.666,
      "mdd": -26.64,
      "n_open": 5,
      "n_closed": 14,
@@ -6359,9 +6430,9 @@
    },
    "aggressive": {
     "kpi": {
-     "equity": 667642.0,
+     "equity": 650092.0,
      "cash": 56709.0,
-     "ret": -33.236,
+     "ret": -34.991,
      "mdd": -37.39,
      "n_open": 5,
      "n_closed": 20,
@@ -6415,7 +6486,8 @@
    "2026-12-07": "2026-12-07.v3.json",
    "2026-12-08": "2026-12-08.v2.json",
    "2026-12-09": "2026-12-09.json",
-   "2026-12-10": "2026-12-10.v2.json"
+   "2026-12-10": "2026-12-10.v2.json",
+   "2026-12-11": "2026-12-11.json"
   }
  }
 }
