@@ -1,20 +1,19 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T14:44:24",
+ "generated_at": "2026-12-11T15:24:01",
  "summary": {
   "first": "2026-10-16",
   "last_data": "2026-12-11",
   "today": "2026-12-11",
   "expected": 39,
-  "sealed": 33,
-  "on_time": 32,
+  "sealed": 34,
+  "on_time": 33,
   "missing": [
    "2026-11-09",
    "2026-11-10",
    "2026-11-11",
    "2026-11-12",
-   "2026-11-13",
-   "2026-12-11"
+   "2026-11-13"
   ],
   "outage": [
    "2026-11-09",
@@ -23,9 +22,7 @@
    "2026-11-12",
    "2026-11-13"
   ],
-  "unexplained": [
-   "2026-12-11"
-  ],
+  "unexplained": [],
   "picks": 34,
   "pre_open": 9,
   "pre_open_on_time": 9,
@@ -46,11 +43,11 @@
    "60": 0
   },
   "scorecard": {
-   "generated_at": "2026-12-11T06:33:49",
-   "days": 33,
-   "last": "2026-12-10",
+   "generated_at": "2026-12-11T15:21:17",
+   "days": 34,
+   "last": "2026-12-11",
    "matured": {
-    "5": 26,
+    "5": 27,
     "20": 14,
     "60": 0
    }
@@ -64,9 +61,7 @@
    "20": 14,
    "60": 0
   },
-  "scorecard_lag": {
-   "5": 1
-  },
+  "scorecard_lag": {},
   "scorecard_stale": false
  },
  "days": [
@@ -1157,9 +1152,13 @@
    "entry": "2026-12-14",
    "picks": true,
    "pre_open": false,
-   "sealed": false,
-   "reason": "缺漏：這個交易日沒有封存的預測，不會事後補做",
-   "outage": false,
+   "sealed": true,
+   "generated_at": "2026-12-11T15:20:50",
+   "on_time": true,
+   "model_version": "2026-12-08-39b82c43ca",
+   "n": 764,
+   "status": "experimental",
+   "data_ok": true,
    "maturity": {
     "5": {
      "due": "2026-12-21",

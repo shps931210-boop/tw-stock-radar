@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-11T14:42:54",
+ "generated_at": "2026-12-11T15:22:40",
  "source": "history/audit/fair_compare.json（開盤到開盤、扣成本、只算合格批次）",
- "fair_generated_at": "2026-12-11T14:42:32",
+ "fair_generated_at": "2026-12-11T15:22:21",
  "batches": {
   "h5": 32,
   "h20": 18
@@ -15,20 +15,20 @@
     "n": 32,
     "first": "2026-10-08",
     "last": "2026-12-03",
-    "mean_excess": 0.08,
+    "mean_excess": 0.13,
     "beat_share": 50.0,
     "lose_streak": 0,
-    "beta": 0.61,
-    "alpha": -0.44,
+    "beta": 0.6,
+    "alpha": -0.4,
     "up": {
      "n": 11,
      "excess": -3.15
     },
     "down": {
      "n": 21,
-     "excess": 1.78
+     "excess": 1.85
     },
-    "recent": 1.19,
+    "recent": 1.34,
     "before": -0.42
    },
    "h20": {
@@ -55,7 +55,7 @@
     {
      "level": "warn",
      "code": "low_beta",
-     "text": "穩健型跟大盤同漲同跌的程度只有 0050 的 0.61 倍：大盤跌時贏 1.78、大盤漲時輸 3.15。贏 0050 主要是跌得少，不是選得準。"
+     "text": "穩健型跟大盤同漲同跌的程度只有 0050 的 0.60 倍：大盤跌時贏 1.85、大盤漲時輸 3.15。贏 0050 主要是跌得少，不是選得準。"
     }
    ]
   },
@@ -65,20 +65,20 @@
     "n": 32,
     "first": "2026-10-08",
     "last": "2026-12-03",
-    "mean_excess": -0.81,
+    "mean_excess": -0.82,
     "beat_share": 46.9,
     "lose_streak": 1,
     "beta": 1.11,
-    "alpha": -0.66,
+    "alpha": -0.68,
     "up": {
      "n": 11,
      "excess": 0.43
     },
     "down": {
      "n": 21,
-     "excess": -1.46
+     "excess": -1.48
     },
-    "recent": 1.82,
+    "recent": 1.77,
     "before": -2.01
    },
    "h20": {
@@ -105,7 +105,7 @@
     {
      "level": "warn",
      "code": "bad_alpha",
-     "text": "均衡型扣掉大盤影響後，每批平均還差 0.66 個百分點：這是真的選錯股票。"
+     "text": "均衡型扣掉大盤影響後，每批平均還差 0.68 個百分點：這是真的選錯股票。"
     },
     {
      "level": "bad",
@@ -120,7 +120,7 @@
     "n": 32,
     "first": "2026-10-08",
     "last": "2026-12-03",
-    "mean_excess": -2.58,
+    "mean_excess": -2.59,
     "beat_share": 28.1,
     "lose_streak": 0,
     "beta": 1.12,
@@ -131,9 +131,9 @@
     },
     "down": {
      "n": 21,
-     "excess": -3.36
+     "excess": -3.37
     },
-    "recent": 2.89,
+    "recent": 2.88,
     "before": -5.07
    },
    "h20": {
