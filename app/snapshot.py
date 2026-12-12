@@ -347,7 +347,12 @@ def build(demo: bool = False) -> dict:
     except Exception as e:
         print(f"issuers 略過：{e}")
         issued = set()
-    sector_info = sector_pick.apply(rows, issued=issued)
+    try:   # 2026-12-12 穩健型產業內加入現金獲利能力排序（使用者同意）
+        cash = sector_pick.cash_profit(dbname)
+    except Exception as e:
+        print(f"cash_profit 略過：{e}")
+        cash = {}
+    sector_info = sector_pick.apply(rows, issued=issued, cp=cash)
     with db.connect(dbname) as con:
         fm_done = {k for (k,) in con.execute("SELECT key FROM fetch_log WHERE source='fm_financials' AND ok=1")} if not demo else None
         try:
