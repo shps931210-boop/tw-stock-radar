@@ -102,3 +102,20 @@ class Issue(unittest.TestCase):
             with mock.patch.object(db, "connect", lambda name: sqlite3.connect(p)):
                 got = SP.issuers("x.db", "2026-09-01")
         self.assertEqual(got, {"A"})
+
+
+class CashProfit(unittest.TestCase):
+    def test_order_blends_rank_and_cp(self):
+        self.assertEqual(SP._order(["a", "b", "c"], {}), ["a", "b", "c"])
+        got = SP._order(["a", "b", "c"], {"a": -1.0, "b": 1.0})   # c 沒資料當中間
+        self.assertEqual(got, ["b", "a", "c"])
+
+    def test_cp_only_stable(self):
+        R = Sector().rows()
+        cp = {r["stock_id"]: (1.0 if r["stock_id"] == "0012" else 0.0) for r in R}
+        with tempfile.TemporaryDirectory() as t:
+            base = SP.apply([dict(r, ai=json.loads(json.dumps(r["ai"]))) for r in R], picks=Path(t))
+            info = SP.apply(R, picks=Path(t), cp=cp)
+        self.assertNotIn("0012", base["modes"]["stable"]["weights"])
+        self.assertIn("0012", info["modes"]["stable"]["weights"])
+        self.assertNotIn("0012", info["modes"]["balanced"]["weights"])
