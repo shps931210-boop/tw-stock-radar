@@ -10,7 +10,7 @@
   "name": "LightGBM（每週重新訓練）",
   "role": "影子模式，不影響排行榜"
  },
- "active": "2026-12-08-39b82c43ca",
+ "active": "2026-12-13-998b51e9ea",
  "versions": [
   {
    "version": "2026-10-17-7e79ede630",
@@ -1078,7 +1078,8 @@
      "avg_value_20": 2.05
     }
    },
-   "status": "previous"
+   "status": "previous",
+   "files_pruned": true
   },
   {
    "version": "2026-12-01-8e34e07348",
@@ -1615,6 +1616,185 @@
      "avg_value_20": 2.24
     }
    },
+   "status": "previous"
+  },
+  {
+   "version": "2026-12-13-998b51e9ea",
+   "model_hash": "998b51e9ea",
+   "trained_at": "2026-12-13T03:03:09",
+   "method": 2,
+   "feature_version": "45fa4f39",
+   "seconds": 11,
+   "train_period": {
+    "5": {
+     "from": "2019-08-01",
+     "through": "2026-11-27",
+     "rows": 127630,
+     "dates": 178
+    },
+    "20": {
+     "from": "2019-08-01",
+     "through": "2026-10-30",
+     "rows": 126789,
+     "dates": 177
+    },
+    "60": {
+     "from": "2019-08-01",
+     "through": "2026-08-28",
+     "rows": 123848,
+     "dates": 173
+    }
+   },
+   "validation": {
+    "method": "walk-forward（每個測試日只用標籤已到期的資料訓練）",
+    "from": "2019-12-26",
+    "to": "2026-10-30",
+    "holdout_from": "2024-10-07",
+    "metrics": {
+     "v21": {
+      "ic": 0.0269,
+      "ic_t": 2.46,
+      "top_excess": -0.42,
+      "top_vs_all": 0.31
+     },
+     "ridge": {
+      "ic": 0.0983,
+      "ic_t": 8.64,
+      "top_excess": 0.45,
+      "top_vs_all": 1.19
+     },
+     "lgbm": {
+      "ic": 0.0998,
+      "ic_t": 9.87,
+      "top_excess": 0.1,
+      "top_vs_all": 0.83
+     },
+     "ens": {
+      "ic": 0.081,
+      "ic_t": 8.28,
+      "top_excess": -0.13,
+      "top_vs_all": 0.6
+     }
+    },
+    "holdout": {
+     "v21": 0.032,
+     "ridge": 0.1072,
+     "lgbm": 0.1113,
+     "ens": 0.0912
+    },
+    "vs_v21": {
+     "diff": 0.0729,
+     "t": 5.05
+    },
+    "vs_v21_ens": {
+     "diff": 0.0541,
+     "t": 7.16
+    }
+   },
+   "importance": {
+    "5": {
+     "score_quality": 0.97,
+     "score_growth": 2.13,
+     "score_value": 1.85,
+     "score_momentum": 2.42,
+     "score_trend": 11.35,
+     "mom_12_1": 0.85,
+     "ret_1m": 7.08,
+     "ret_3m": 2.45,
+     "rs_rank": 0.03,
+     "vol_1y": 3.47,
+     "downside_vol": 2.07,
+     "beta": 7.21,
+     "mdd_1y": 2.38,
+     "dist_ma60": 3.59,
+     "ma60_slope_20": 2.42,
+     "rsi": 2.52,
+     "vol_ratio": 5.59,
+     "rev_yoy": 5.81,
+     "rev_yoy_3m": 2.31,
+     "eps_q_yoy": 2.24,
+     "op_q_yoy": 2.84,
+     "roe": 1.84,
+     "gross_margin": 1.94,
+     "op_margin": 1.92,
+     "debt_ratio": 1.73,
+     "earnings_yield": 1.76,
+     "book_to_price": 3.2,
+     "dy": 5.23,
+     "fcf_yield": 3.06,
+     "fscore": 2.28,
+     "market_cap": 3.11,
+     "avg_value_20": 2.33
+    },
+    "20": {
+     "score_quality": 1.31,
+     "score_growth": 1.96,
+     "score_value": 1.53,
+     "score_momentum": 2.38,
+     "score_trend": 8.08,
+     "mom_12_1": 1.01,
+     "ret_1m": 4.57,
+     "ret_3m": 1.18,
+     "rs_rank": 0.07,
+     "vol_1y": 6.85,
+     "downside_vol": 2.57,
+     "beta": 6.83,
+     "mdd_1y": 3.28,
+     "dist_ma60": 3.02,
+     "ma60_slope_20": 1.84,
+     "rsi": 2.26,
+     "vol_ratio": 2.67,
+     "rev_yoy": 2.68,
+     "rev_yoy_3m": 2.81,
+     "eps_q_yoy": 2.74,
+     "op_q_yoy": 2.52,
+     "roe": 3.06,
+     "gross_margin": 1.89,
+     "op_margin": 1.81,
+     "debt_ratio": 1.67,
+     "earnings_yield": 1.95,
+     "book_to_price": 2.77,
+     "dy": 12.59,
+     "fcf_yield": 3.02,
+     "fscore": 2.68,
+     "market_cap": 3.89,
+     "avg_value_20": 2.52
+    },
+    "60": {
+     "score_quality": 1.91,
+     "score_growth": 1.42,
+     "score_value": 1.32,
+     "score_momentum": 1.76,
+     "score_trend": 5.02,
+     "mom_12_1": 0.61,
+     "ret_1m": 1.07,
+     "ret_3m": 0.67,
+     "rs_rank": 0.01,
+     "vol_1y": 7.18,
+     "downside_vol": 2.78,
+     "beta": 7.91,
+     "mdd_1y": 4.2,
+     "dist_ma60": 0.55,
+     "ma60_slope_20": 1.53,
+     "rsi": 0.38,
+     "vol_ratio": 0.37,
+     "rev_yoy": 3.99,
+     "rev_yoy_3m": 1.6,
+     "eps_q_yoy": 3.85,
+     "op_q_yoy": 3.72,
+     "roe": 4.31,
+     "gross_margin": 3.71,
+     "op_margin": 3.08,
+     "debt_ratio": 3.16,
+     "earnings_yield": 2.4,
+     "book_to_price": 3.52,
+     "dy": 13.21,
+     "fcf_yield": 3.32,
+     "fscore": 3.78,
+     "market_cap": 5.46,
+     "avg_value_20": 2.19
+    }
+   },
    "status": "active"
   }
  ],
@@ -1678,6 +1858,11 @@
    "at": "2026-12-08T07:39:00",
    "kind": "activated",
    "msg": "2026-12-08-39b82c43ca 通過檢查並上線為候選模型（取代 2026-12-05-77d439b734）"
+  },
+  {
+   "at": "2026-12-13T03:03:20",
+   "kind": "activated",
+   "msg": "2026-12-13-998b51e9ea 通過檢查並上線為候選模型（取代 2026-12-08-39b82c43ca）"
   }
  ]
 }

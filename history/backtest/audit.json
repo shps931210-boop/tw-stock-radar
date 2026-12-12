@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-05T18:31:52",
- "data_end": "2026-12-04",
+ "generated_at": "2026-12-13T01:27:03",
+ "data_end": "2026-12-11",
  "checks": [
   {
    "id": "future_invariance",
@@ -141,7 +141,7 @@
    "name": "每日封存預測都在進場日開盤前產生、訓練資料早於訊號日",
    "ok": false,
    "detail": {
-    "files": 29,
+    "files": 34,
     "late_or_leaky": [
      {
       "signal": "2026-11-16",
@@ -153,41 +153,6 @@
     ],
     "ok": false,
     "rows": [
-     {
-      "signal": "2026-11-23",
-      "generated_at": "2026-11-24T02:04:39",
-      "entry": "2026-11-24",
-      "on_time": true,
-      "trained_before_signal": true
-     },
-     {
-      "signal": "2026-11-24",
-      "generated_at": "2026-11-25T01:36:02",
-      "entry": "2026-11-25",
-      "on_time": true,
-      "trained_before_signal": true
-     },
-     {
-      "signal": "2026-11-25",
-      "generated_at": "2026-11-26T01:13:44",
-      "entry": "2026-11-26",
-      "on_time": true,
-      "trained_before_signal": true
-     },
-     {
-      "signal": "2026-11-26",
-      "generated_at": "2026-11-27T00:53:16",
-      "entry": "2026-11-27",
-      "on_time": true,
-      "trained_before_signal": true
-     },
-     {
-      "signal": "2026-11-27",
-      "generated_at": "2026-11-28T00:37:23",
-      "entry": "2026-11-30",
-      "on_time": true,
-      "trained_before_signal": true
-     },
      {
       "signal": "2026-11-30",
       "generated_at": "2026-12-01T03:07:10",
@@ -220,6 +185,41 @@
       "signal": "2026-12-04",
       "generated_at": "2026-12-04T18:05:56",
       "entry": "2026-12-07",
+      "on_time": true,
+      "trained_before_signal": true
+     },
+     {
+      "signal": "2026-12-07",
+      "generated_at": "2026-12-08T03:09:43",
+      "entry": "2026-12-08",
+      "on_time": true,
+      "trained_before_signal": true
+     },
+     {
+      "signal": "2026-12-08",
+      "generated_at": "2026-12-09T02:12:56",
+      "entry": "2026-12-09",
+      "on_time": true,
+      "trained_before_signal": true
+     },
+     {
+      "signal": "2026-12-09",
+      "generated_at": "2026-12-10T04:45:03",
+      "entry": "2026-12-10",
+      "on_time": true,
+      "trained_before_signal": true
+     },
+     {
+      "signal": "2026-12-10",
+      "generated_at": "2026-12-11T06:33:14",
+      "entry": "2026-12-11",
+      "on_time": true,
+      "trained_before_signal": true
+     },
+     {
+      "signal": "2026-12-11",
+      "generated_at": "2026-12-11T15:20:50",
+      "entry": "2026-12-14",
       "on_time": true,
       "trained_before_signal": true
      }
@@ -256,5 +256,5 @@
    "status": "未解決"
   }
  ],
- "seconds": 252
+ "seconds": 297
 }

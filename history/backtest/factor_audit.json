@@ -3,28 +3,28 @@
   "quality": {
    "ic": {
     "5": {
-     "mean": 0.0224,
-     "t": 1.91,
+     "mean": 0.0223,
+     "t": 1.9,
      "n": 88,
      "dev": {
-      "mean": 0.0219,
+      "mean": 0.0218,
       "t": 1.58,
       "n": 67
      },
      "holdout": {
-      "mean": 0.0239,
+      "mean": 0.024,
       "t": 1.08,
       "n": 21
      },
      "passed": false
     },
     "20": {
-     "mean": 0.0001,
-     "t": 0.01,
+     "mean": 0.0,
+     "t": 0.0,
      "n": 89,
      "dev": {
-      "mean": -0.0039,
-      "t": -0.28,
+      "mean": -0.004,
+      "t": -0.29,
       "n": 67
      },
      "holdout": {
@@ -35,17 +35,17 @@
      "passed": false
     },
     "60": {
-     "mean": -0.0003,
+     "mean": -0.0004,
      "t": -0.03,
      "n": 87,
      "dev": {
       "mean": -0.0113,
-      "t": -0.73,
+      "t": -0.74,
       "n": 67
      },
      "holdout": {
       "mean": 0.0364,
-      "t": 2.76,
+      "t": 2.75,
       "n": 20
      },
      "passed": false
@@ -102,7 +102,7 @@
      "n": 89
     },
     "小型": {
-     "mean": 0.0054,
+     "mean": 0.0053,
      "t": 0.46,
      "n": 89
     }
@@ -111,26 +111,20 @@
     {
      "industry": "電子零組件業",
      "periods": 89,
-     "pos_pct": 57.3,
-     "ic": 0.029
+     "pos_pct": 60.7,
+     "ic": 0.033
     },
     {
      "industry": "電腦及週邊設備業",
      "periods": 89,
-     "pos_pct": 34.8,
-     "ic": 0.018
+     "pos_pct": 28.1,
+     "ic": 0.015
     },
     {
      "industry": "電子工業",
      "periods": 89,
-     "pos_pct": 55.1,
-     "ic": 0.017
-    },
-    {
-     "industry": "光電業",
-     "periods": 72,
-     "pos_pct": 0.0,
-     "ic": null
+     "pos_pct": 53.9,
+     "ic": 0.009
     },
     {
      "industry": "其他",
@@ -164,13 +158,13 @@
     },
     {
      "industry": "通信網路業",
-     "periods": 63,
+     "periods": 78,
      "pos_pct": 0.0,
      "ic": null
     },
     {
      "industry": "化學生技醫療",
-     "periods": 78,
+     "periods": 72,
      "pos_pct": 0.0,
      "ic": null
     },
@@ -182,7 +176,13 @@
     },
     {
      "industry": "電子通路業",
-     "periods": 39,
+     "periods": 34,
+     "pos_pct": 0.0,
+     "ic": null
+    },
+    {
+     "industry": "光電業",
+     "periods": 57,
      "pos_pct": 0.0,
      "ic": null
     },
@@ -201,18 +201,18 @@
     {
      "industry": "半導體業",
      "periods": 89,
-     "pos_pct": 36.0,
-     "ic": -0.005
+     "pos_pct": 43.8,
+     "ic": -0.001
     },
     {
      "industry": "生技醫療業",
      "periods": 89,
      "pos_pct": 0.0,
-     "ic": -0.108
+     "ic": -0.109
     }
    ],
    "tail": {
-    "top_decile_big_loss_pct": 19.26,
+    "top_decile_big_loss_pct": 19.24,
     "bottom_decile_big_loss_pct": 18.13
    },
    "incremental": {
@@ -222,7 +222,7 @@
    },
    "top_minus_bottom": {
     "mean_pct": -0.32,
-    "t": -0.79,
+    "t": -0.78,
     "n": 89
    }
   },
@@ -254,8 +254,8 @@
       "n": 67
      },
      "holdout": {
-      "mean": 0.0211,
-      "t": 0.92,
+      "mean": 0.0209,
+      "t": 0.91,
       "n": 22
      },
      "passed": false
@@ -265,13 +265,13 @@
      "t": 1.85,
      "n": 87,
      "dev": {
-      "mean": 0.006,
+      "mean": 0.0061,
       "t": 0.52,
       "n": 67
      },
      "holdout": {
-      "mean": 0.0634,
-      "t": 3.14,
+      "mean": 0.0632,
+      "t": 3.13,
       "n": 20
      },
      "passed": false
@@ -281,21 +281,21 @@
     -1.86,
     -1.33,
     -1.29,
-    -0.76,
+    -0.77,
     -0.95,
     -0.89,
-    -0.55,
-    -0.4,
-    -0.45,
+    -0.54,
+    -0.41,
+    -0.44,
     -0.14
    ],
    "top10_net": {
-    "mean_pct": -0.73,
-    "t": -0.79,
+    "mean_pct": -0.64,
+    "t": -0.67,
     "n": 89,
     "dev": {
-     "mean_pct": 0.09,
-     "t": 0.09,
+     "mean_pct": 0.22,
+     "t": 0.21,
      "n": 67
     },
     "holdout": {
@@ -307,11 +307,11 @@
    "regime": {
     "bull": {
      "mean": 0.0096,
-     "t": 0.74,
+     "t": 0.73,
      "n": 66
     },
     "bear": {
-     "mean": 0.0258,
+     "mean": 0.0259,
      "t": 1.28,
      "n": 23
     }
@@ -323,8 +323,8 @@
      "n": 89
     },
     "中型": {
-     "mean": 0.0022,
-     "t": 0.16,
+     "mean": 0.002,
+     "t": 0.15,
      "n": 89
     },
     "小型": {
@@ -338,37 +338,31 @@
      "industry": "生技醫療業",
      "periods": 89,
      "pos_pct": 1.1,
-     "ic": 0.109
+     "ic": 0.176
     },
     {
      "industry": "半導體業",
      "periods": 89,
-     "pos_pct": 47.2,
-     "ic": 0.049
+     "pos_pct": 48.3,
+     "ic": 0.045
     },
     {
      "industry": "電腦及週邊設備業",
      "periods": 89,
-     "pos_pct": 36.0,
-     "ic": 0.034
+     "pos_pct": 30.3,
+     "ic": 0.032
+    },
+    {
+     "industry": "電子工業",
+     "periods": 89,
+     "pos_pct": 52.8,
+     "ic": 0.025
     },
     {
      "industry": "電子零組件業",
      "periods": 89,
      "pos_pct": 53.9,
-     "ic": 0.026
-    },
-    {
-     "industry": "電子工業",
-     "periods": 89,
-     "pos_pct": 57.3,
-     "ic": 0.02
-    },
-    {
-     "industry": "光電業",
-     "periods": 72,
-     "pos_pct": 0.0,
-     "ic": null
+     "ic": 0.023
     },
     {
      "industry": "其他",
@@ -402,13 +396,13 @@
     },
     {
      "industry": "通信網路業",
-     "periods": 63,
+     "periods": 78,
      "pos_pct": 0.0,
      "ic": null
     },
     {
      "industry": "化學生技醫療",
-     "periods": 78,
+     "periods": 72,
      "pos_pct": 0.0,
      "ic": null
     },
@@ -420,7 +414,13 @@
     },
     {
      "industry": "電子通路業",
-     "periods": 39,
+     "periods": 34,
+     "pos_pct": 0.0,
+     "ic": null
+    },
+    {
+     "industry": "光電業",
+     "periods": 57,
      "pos_pct": 0.0,
      "ic": null
     },
@@ -448,7 +448,7 @@
    },
    "top_minus_bottom": {
     "mean_pct": 1.72,
-    "t": 3.95,
+    "t": 3.94,
     "n": 89
    }
   },
@@ -459,7 +459,7 @@
      "t": 1.07,
      "n": 88,
      "dev": {
-      "mean": 0.0238,
+      "mean": 0.0237,
       "t": 1.69,
       "n": 67
      },
@@ -569,32 +569,26 @@
     {
      "industry": "電腦及週邊設備業",
      "periods": 89,
-     "pos_pct": 40.4,
-     "ic": 0.09
+     "pos_pct": 31.5,
+     "ic": 0.073
     },
     {
      "industry": "半導體業",
      "periods": 89,
-     "pos_pct": 40.4,
-     "ic": 0.057
+     "pos_pct": 48.3,
+     "ic": 0.06
     },
     {
      "industry": "電子工業",
      "periods": 89,
-     "pos_pct": 57.3,
-     "ic": 0.043
+     "pos_pct": 48.3,
+     "ic": 0.037
     },
     {
      "industry": "電子零組件業",
      "periods": 89,
-     "pos_pct": 57.3,
-     "ic": 0.028
-    },
-    {
-     "industry": "光電業",
-     "periods": 72,
-     "pos_pct": 0.0,
-     "ic": null
+     "pos_pct": 60.7,
+     "ic": 0.032
     },
     {
      "industry": "其他",
@@ -628,13 +622,13 @@
     },
     {
      "industry": "通信網路業",
-     "periods": 63,
+     "periods": 78,
      "pos_pct": 0.0,
      "ic": null
     },
     {
      "industry": "化學生技醫療",
-     "periods": 78,
+     "periods": 72,
      "pos_pct": 0.0,
      "ic": null
     },
@@ -646,7 +640,13 @@
     },
     {
      "industry": "電子通路業",
-     "periods": 39,
+     "periods": 34,
+     "pos_pct": 0.0,
+     "ic": null
+    },
+    {
+     "industry": "光電業",
+     "periods": 57,
      "pos_pct": 0.0,
      "ic": null
     },
@@ -789,14 +789,14 @@
     {
      "industry": "半導體業",
      "periods": 89,
-     "pos_pct": 43.8,
-     "ic": 0.019
+     "pos_pct": 50.6,
+     "ic": 0.018
     },
     {
-     "industry": "光電業",
-     "periods": 72,
-     "pos_pct": 0.0,
-     "ic": null
+     "industry": "電子工業",
+     "periods": 89,
+     "pos_pct": 50.6,
+     "ic": 0.002
     },
     {
      "industry": "其他",
@@ -823,12 +823,6 @@
      "ic": null
     },
     {
-     "industry": "電子工業",
-     "periods": 89,
-     "pos_pct": 58.4,
-     "ic": -0.0
-    },
-    {
      "industry": "電機機械",
      "periods": 89,
      "pos_pct": 0.0,
@@ -836,13 +830,13 @@
     },
     {
      "industry": "通信網路業",
-     "periods": 63,
+     "periods": 78,
      "pos_pct": 0.0,
      "ic": null
     },
     {
      "industry": "化學生技醫療",
-     "periods": 78,
+     "periods": 72,
      "pos_pct": 0.0,
      "ic": null
     },
@@ -854,7 +848,13 @@
     },
     {
      "industry": "電子通路業",
-     "periods": 39,
+     "periods": 34,
+     "pos_pct": 0.0,
+     "ic": null
+    },
+    {
+     "industry": "光電業",
+     "periods": 57,
      "pos_pct": 0.0,
      "ic": null
     },
@@ -871,22 +871,22 @@
      "ic": null
     },
     {
+     "industry": "電腦及週邊設備業",
+     "periods": 89,
+     "pos_pct": 27.0,
+     "ic": -0.014
+    },
+    {
      "industry": "電子零組件業",
      "periods": 89,
      "pos_pct": 47.2,
-     "ic": -0.019
-    },
-    {
-     "industry": "電腦及週邊設備業",
-     "periods": 89,
-     "pos_pct": 25.8,
-     "ic": -0.019
+     "ic": -0.023
     },
     {
      "industry": "生技醫療業",
      "periods": 89,
      "pos_pct": 0.0,
-     "ic": -0.165
+     "ic": -0.11
     }
    ],
    "tail": {
@@ -895,7 +895,7 @@
    },
    "incremental": {
     "mean": -0.0291,
-    "t": -1.89,
+    "t": -1.88,
     "n": 89
    },
    "top_minus_bottom": {
@@ -1013,28 +1013,28 @@
    },
    "industry": [
     {
-     "industry": "半導體業",
-     "periods": 89,
-     "pos_pct": 40.4,
-     "ic": 0.02
-    },
-    {
      "industry": "電子工業",
      "periods": 89,
-     "pos_pct": 56.2,
-     "ic": 0.018
+     "pos_pct": 55.1,
+     "ic": 0.023
+    },
+    {
+     "industry": "電腦及週邊設備業",
+     "periods": 89,
+     "pos_pct": 28.1,
+     "ic": 0.01
+    },
+    {
+     "industry": "半導體業",
+     "periods": 89,
+     "pos_pct": 43.8,
+     "ic": 0.009
     },
     {
      "industry": "電子零組件業",
      "periods": 89,
-     "pos_pct": 52.8,
-     "ic": 0.015
-    },
-    {
-     "industry": "光電業",
-     "periods": 72,
-     "pos_pct": 0.0,
-     "ic": null
+     "pos_pct": 51.7,
+     "ic": 0.009
     },
     {
      "industry": "其他",
@@ -1068,13 +1068,13 @@
     },
     {
      "industry": "通信網路業",
-     "periods": 63,
+     "periods": 78,
      "pos_pct": 0.0,
      "ic": null
     },
     {
      "industry": "化學生技醫療",
-     "periods": 78,
+     "periods": 72,
      "pos_pct": 0.0,
      "ic": null
     },
@@ -1086,7 +1086,13 @@
     },
     {
      "industry": "電子通路業",
-     "periods": 39,
+     "periods": 34,
+     "pos_pct": 0.0,
+     "ic": null
+    },
+    {
+     "industry": "光電業",
+     "periods": 57,
      "pos_pct": 0.0,
      "ic": null
     },
@@ -1103,16 +1109,10 @@
      "ic": null
     },
     {
-     "industry": "電腦及週邊設備業",
-     "periods": 89,
-     "pos_pct": 30.3,
-     "ic": -0.003
-    },
-    {
      "industry": "生技醫療業",
      "periods": 89,
      "pos_pct": 0.0,
-     "ic": -0.217
+     "ic": -0.139
     }
    ],
    "tail": {
@@ -1170,7 +1170,7 @@
  },
  "schema_version": 1,
  "study_version": "2026-10-29",
- "generated_at": "2026-12-05T20:36:48",
+ "generated_at": "2026-12-13T03:53:23",
  "periods": 89,
  "first": "2019-07-31",
  "last": "2026-10-29",
