@@ -16,6 +16,9 @@
 
 2026-12-12 使用者選「改」（研究：docs/result_cop_1212.md，候選 CP）：穩健型在同產業候選裡，改用
 「分數排名百分位」與「現金獲利能力百分位（近四季營業現金流 ÷ 總資產）」的平均排序；資料不足當 0.5。均衡型不套用。
+
+2026-12-13 使用者選「改」（研究：docs/result_balmix_1213.md，候選 BM50）：均衡型的建議比重改成
+0.5 × 穩健名單比重 + 0.5 × 均衡自己的產業名單比重（同一檔兩邊都有就相加），推薦名次依合併後比重排序。
 """
 from __future__ import annotations
 
@@ -32,6 +35,7 @@ PICKS = config.ROOT / "history" / "picks"
 N, BIG, LARGE = 10, 50, 150
 ISSUE_MODES, ISSUE_MAX = ("stable",), 0.10
 CP_MODES = ("stable",)
+MIX = {"balanced": ("stable", 0.5)}   # 均衡＝一半穩健名單＋一半均衡名單
 ISSUE_REASON = "近一年股本增加超過 10%（增資或轉換），穩健型不選"
 NOTE = "照 0050 產業比重挑選（電子類比重和 0050 相同，每個產業挑分數最高的）"
 
@@ -140,19 +144,29 @@ def apply(rows: list[dict], picks: Path = PICKS, issued: set[str] | None = None,
     """改寫穩健、均衡型的推薦名次（ai.rec[mode].rank），並記錄每檔建議比重。回傳摘要給 snapshot。"""
     by = {r["stock_id"]: r for r in rows}
     asof = max((str(r.get("date") or "")[:10] for r in rows), default="") or config.today().isoformat()
-    info = {}
+    info, got = {}, {}
     for mode in MODES:
         prev = previous(mode, asof, picks) if mode in BUFFER_MODES else set()
         drop = (issued or set()) if mode in ISSUE_MODES else set()
         w = weights(rows, mode, prev, drop, cp if mode in CP_MODES else None)
         if not w:
             continue
-        head = sorted(w, key=lambda s: (-w[s], by[s]["ai"]["modes"][mode]["rank"]))
+        got[mode] = w
+        src = {}
+        if mode in MIX and MIX[mode][0] in got:
+            other, k = MIX[mode]
+            ow = got[other]
+            src = {s: ("both" if s in w and s in ow else other if s in ow else mode) for s in set(w) | set(ow)}
+            w = {s: (1 - k) * w.get(s, 0) + k * ow.get(s, 0) for s in src}
+        rk = lambda s: (by[s]["ai"]["modes"].get(mode) or {}).get("rank") or 10 ** 9
+        head = sorted(w, key=lambda s: (-w[s], rk(s)))
         rest = sorted((r["stock_id"] for r in rows if (((r.get("ai") or {}).get("rec") or {}).get(mode) or {}).get("rank") and r["stock_id"] not in w),
                       key=lambda s: by[s]["ai"]["rec"][mode]["rank"])
         for i, s in enumerate(head, 1):
             rec = by[s]["ai"]["rec"].setdefault(mode, {})
             rec.update(rank=i, recommendation_eligibility="normal", recommendation_cap_reason=None, weight=round(w[s] * 100, 1), sector_match=True)
+            if src:
+                rec["mix_from"] = src[s]
         for i, s in enumerate(rest, len(head) + 1):
             by[s]["ai"]["rec"][mode]["rank"] = i
         info[mode] = {"n": len(head), "weights": {s: round(w[s] * 100, 1) for s in head},
@@ -163,6 +177,7 @@ def apply(rows: list[dict], picks: Path = PICKS, issued: set[str] | None = None,
             if rec is not None:
                 rec["issue_excluded"] = ISSUE_REASON
     return {"rule": NOTE, "doc": "docs/result_sector_1205.md", "buffer_rule": "穩健型：上一份精選已有、同產業排名還在前 2 倍名額內就續抱（docs/result_buffer_1206.md）",
+            "mix_rule": "均衡型：一半穩健名單、一半均衡名單（docs/result_balmix_1213.md）",
             "cash_rule": "穩健型：同產業內用分數與現金獲利能力（近四季營業現金流 ÷ 總資產）一起排序（docs/result_cop_1212.md）",
             "issue_rule": "穩健型：近一年股本增加超過 10% 不選（docs/result_issue_1209.md）",
             "modes": info}
