@@ -68,7 +68,8 @@ class Sector(unittest.TestCase):
             info = SP.apply(R, picks=pk)
         self.assertIn(held, info["modes"]["stable"]["weights"])
         self.assertEqual(info["modes"]["stable"]["buffer"]["kept"], [held])
-        self.assertNotIn(held, info["modes"]["balanced"]["weights"])
+        self.assertNotIn("buffer", info["modes"]["balanced"])        # 均衡自己的名單不加緩衝
+        self.assertAlmostEqual(info["modes"]["balanced"]["weights"][held], info["modes"]["stable"]["weights"][held] / 2, delta=0.1)
 
 
 if __name__ == "__main__":
@@ -118,4 +119,19 @@ class CashProfit(unittest.TestCase):
             info = SP.apply(R, picks=Path(t), cp=cp)
         self.assertNotIn("0012", base["modes"]["stable"]["weights"])
         self.assertIn("0012", info["modes"]["stable"]["weights"])
-        self.assertNotIn("0012", info["modes"]["balanced"]["weights"])
+        self.assertNotIn("0012", SP.weights(R, "balanced"))   # 均衡自己的名單不套用現金獲利排序
+
+
+class Mix(unittest.TestCase):
+    def test_balanced_is_half_stable_half_own(self):
+        R = Sector().rows()
+        ws, wb = SP.weights(R, "stable"), SP.weights(R, "balanced")
+        with tempfile.TemporaryDirectory() as t:
+            info = SP.apply(R, picks=Path(t), cp={"0012": 1.0})
+        got = info["modes"]["balanced"]["weights"]
+        self.assertAlmostEqual(sum(got.values()), 100, delta=0.5)
+        self.assertIn("0012", got)                     # 穩健名單的股票也進均衡
+        by = {r["stock_id"]: r for r in R}
+        self.assertEqual(by["0012"]["ai"]["rec"]["balanced"]["mix_from"], "stable")
+        top = sorted(got, key=lambda s: by[s]["ai"]["rec"]["balanced"]["rank"])
+        self.assertEqual([by[s]["ai"]["rec"]["balanced"]["rank"] for s in top], list(range(1, len(top) + 1)))
