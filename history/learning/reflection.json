@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-12T16:29:15",
+ "generated_at": "2026-12-15T07:44:03",
  "source": "history/audit/fair_compare.json（開盤到開盤、扣成本、只算合格批次）",
- "fair_generated_at": "2026-12-12T16:29:14",
+ "fair_generated_at": "2026-12-15T07:43:36",
  "batches": {
-  "h5": 32,
+  "h5": 33,
   "h20": 18
  },
  "headline": "均衡型、積極型目前輸 0050，還沒有達到「可以虧但不能輸 0050」。",
@@ -12,24 +12,24 @@
   "stable": {
    "name": "穩健型",
    "h5": {
-    "n": 32,
+    "n": 33,
     "first": "2026-10-08",
-    "last": "2026-12-03",
-    "mean_excess": 0.13,
-    "beat_share": 50.0,
+    "last": "2026-12-04",
+    "mean_excess": 0.19,
+    "beat_share": 51.5,
     "lose_streak": 0,
     "beta": 0.6,
-    "alpha": -0.4,
+    "alpha": -0.41,
     "up": {
      "n": 11,
      "excess": -3.15
     },
     "down": {
-     "n": 21,
-     "excess": 1.85
+     "n": 22,
+     "excess": 1.87
     },
-    "recent": 1.34,
-    "before": -0.42
+    "recent": 2.12,
+    "before": -0.64
    },
    "h20": {
     "n": 18,
@@ -55,31 +55,31 @@
     {
      "level": "warn",
      "code": "low_beta",
-     "text": "穩健型跟大盤同漲同跌的程度只有 0050 的 0.60 倍：大盤跌時贏 1.85、大盤漲時輸 3.15。贏 0050 主要是跌得少，不是選得準。"
+     "text": "穩健型跟大盤同漲同跌的程度只有 0050 的 0.60 倍：大盤跌時贏 1.87、大盤漲時輸 3.15。贏 0050 主要是跌得少，不是選得準。"
     }
    ]
   },
   "balanced": {
    "name": "均衡型",
    "h5": {
-    "n": 32,
+    "n": 33,
     "first": "2026-10-08",
-    "last": "2026-12-03",
-    "mean_excess": -0.82,
-    "beat_share": 46.9,
-    "lose_streak": 1,
-    "beta": 1.11,
-    "alpha": -0.68,
+    "last": "2026-12-04",
+    "mean_excess": -0.87,
+    "beat_share": 45.5,
+    "lose_streak": 2,
+    "beta": 1.12,
+    "alpha": -0.69,
     "up": {
      "n": 11,
      "excess": 0.43
     },
     "down": {
-     "n": 21,
-     "excess": -1.48
+     "n": 22,
+     "excess": -1.51
     },
-    "recent": 1.77,
-    "before": -2.01
+    "recent": 1.54,
+    "before": -1.91
    },
    "h20": {
     "n": 18,
@@ -105,7 +105,7 @@
     {
      "level": "warn",
      "code": "bad_alpha",
-     "text": "均衡型扣掉大盤影響後，每批平均還差 0.68 個百分點：這是真的選錯股票。"
+     "text": "均衡型扣掉大盤影響後，每批平均還差 0.69 個百分點：這是真的選錯股票。"
     },
     {
      "level": "bad",
@@ -117,24 +117,24 @@
   "aggressive": {
    "name": "積極型",
    "h5": {
-    "n": 32,
+    "n": 33,
     "first": "2026-10-08",
-    "last": "2026-12-03",
-    "mean_excess": -2.59,
-    "beat_share": 28.1,
+    "last": "2026-12-04",
+    "mean_excess": -2.35,
+    "beat_share": 30.3,
     "lose_streak": 0,
-    "beta": 1.12,
-    "alpha": -2.43,
+    "beta": 1.09,
+    "alpha": -2.22,
     "up": {
      "n": 11,
      "excess": -1.09
     },
     "down": {
-     "n": 21,
-     "excess": -3.37
+     "n": 22,
+     "excess": -2.98
     },
-    "recent": 2.88,
-    "before": -5.07
+    "recent": 4.21,
+    "before": -5.2
    },
    "h20": {
     "n": 18,
@@ -160,7 +160,7 @@
     {
      "level": "warn",
      "code": "bad_alpha",
-     "text": "積極型扣掉大盤影響後，每批平均還差 2.43 個百分點：這是真的選錯股票。"
+     "text": "積極型扣掉大盤影響後，每批平均還差 2.22 個百分點：這是真的選錯股票。"
     },
     {
      "level": "bad",

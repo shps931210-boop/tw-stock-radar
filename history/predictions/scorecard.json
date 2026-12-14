@@ -1,63 +1,63 @@
 {
- "generated_at": "2026-12-11T15:21:17",
- "days": 34,
- "on_time": 33,
+ "generated_at": "2026-12-15T07:42:01",
+ "days": 35,
+ "on_time": 34,
  "definitions": {
   "top_excess": "前 20 名平均相對 0050 超額，未扣成本（研究排序能力）",
   "top10_net_excess": "前 10 名平均相對 0050 超額，扣成本 0.585%（和到期對帳明細同一口徑）"
  },
  "first": "2026-10-16",
- "last": "2026-12-11",
+ "last": "2026-12-14",
  "horizons": {
   "5": {
-   "matured": 27,
+   "matured": 28,
    "v21": {
-    "ic": 0.021,
-    "ic_pos": 48.1,
-    "top_excess": -0.07,
+    "ic": 0.015,
+    "ic_pos": 46.4,
+    "top_excess": -0.03,
     "top_n": 20,
     "top_basis": "未扣成本",
-    "top10_net_excess": -0.83,
-    "n": 27
+    "top10_net_excess": -0.82,
+    "n": 28
    },
    "ridge": {
-    "ic": 0.088,
-    "ic_pos": 55.6,
-    "top_excess": 0.78,
+    "ic": 0.081,
+    "ic_pos": 53.6,
+    "top_excess": 0.81,
     "top_n": 20,
     "top_basis": "未扣成本",
-    "top10_net_excess": 0.31,
-    "n": 27
+    "top10_net_excess": 0.33,
+    "n": 28
    },
    "lgbm": {
-    "ic": 0.071,
-    "ic_pos": 48.1,
-    "top_excess": 0.54,
+    "ic": 0.068,
+    "ic_pos": 46.4,
+    "top_excess": 0.45,
     "top_n": 20,
     "top_basis": "未扣成本",
-    "top10_net_excess": -0.19,
-    "n": 27
+    "top10_net_excess": -0.27,
+    "n": 28
    },
    "ens": {
-    "ic": 0.058,
-    "ic_pos": 50.0,
-    "top_excess": 0.48,
+    "ic": 0.052,
+    "ic_pos": 48.1,
+    "top_excess": 0.38,
     "top_n": 20,
     "top_basis": "未扣成本",
-    "top10_net_excess": -0.76,
-    "n": 26
+    "top10_net_excess": -0.81,
+    "n": 27
    },
    "logit": {
-    "ic": 0.009,
-    "ic_pos": 48.1,
+    "ic": -0.001,
+    "ic_pos": 46.4,
     "top_excess": -0.38,
     "top_n": 20,
     "top_basis": "未扣成本",
-    "top10_net_excess": -0.72,
-    "n": 27,
-    "hit": 54.4,
-    "brier": 0.2469,
-    "brier_base": 0.219
+    "top10_net_excess": -0.7,
+    "n": 28,
+    "hit": 53.6,
+    "brier": 0.2479,
+    "brier_base": 0.2186
    }
   },
   "20": {
@@ -1174,6 +1174,32 @@
     "lgbm": 0.05697,
     "ens": -0.02385,
     "logit": -0.03338
+   }
+  },
+  {
+   "sig": "2026-12-04",
+   "h": "5",
+   "ver": "2026-12-01-8e34e07348",
+   "ic": {
+    "v21": -0.1572,
+    "ridge": -0.1158,
+    "lgbm": -0.0092,
+    "ens": -0.107,
+    "logit": -0.2874
+   },
+   "top": {
+    "v21": 0.01269,
+    "ridge": 0.01632,
+    "lgbm": -0.01999,
+    "ens": -0.02227,
+    "logit": -0.0026
+   },
+   "top10": {
+    "v21": -0.00412,
+    "ridge": 0.00631,
+    "lgbm": -0.0231,
+    "ens": -0.02159,
+    "logit": -0.00222
    }
   }
  ],

@@ -4,7 +4,7 @@
  "rules": "訊號日收盤後的正式 AI 精選，隔一個交易日開盤買（＋0.1% 滑價）；收盤跌 10% 停損、漲 20% 停利、滿 20 個交易日到期，都在隔一個交易日開盤賣（－0.1% 滑價）。手續費 0.1425%、證交稅 0.3%（ETF 0.1%），成交量最多吃前一個交易日的 5%，開盤就漲停買不到、開盤就跌停賣不掉照實記；開盤成交只用開盤時已知的資訊。只模擬，不會送出任何真實委託。",
  "live_trading": false,
  "start_signal": "2026-10-27",
- "last_data": "2026-12-11",
+ "last_data": "2026-12-14",
  "first_entry": "2026-10-28",
  "books": {
   "stable": {
@@ -50,11 +50,11 @@
      "min_close": 95.0,
      "fill_note": null,
      "exit_signal_date": null,
-     "last_close": 98.7,
-     "last_date": "2026-12-11",
-     "held_days": 16,
-     "market_value": 166211.0,
-     "unreal_ret": -2.513,
+     "last_close": 100.0,
+     "last_date": "2026-12-14",
+     "held_days": 17,
+     "market_value": 168400.0,
+     "unreal_ret": -1.229,
      "pending_exit": null,
      "status": "open"
     },
@@ -97,11 +97,11 @@
      "min_close": 39.8,
      "fill_note": null,
      "exit_signal_date": null,
-     "last_close": 42.9,
-     "last_date": "2026-12-11",
-     "held_days": 15,
-     "market_value": 168769.0,
-     "unreal_ret": 6.591,
+     "last_close": 43.2,
+     "last_date": "2026-12-14",
+     "held_days": 16,
+     "market_value": 169949.0,
+     "unreal_ret": 7.336,
      "pending_exit": null,
      "status": "open"
     },
@@ -145,8 +145,8 @@
      "fill_note": null,
      "exit_signal_date": null,
      "last_close": 251.5,
-     "last_date": "2026-12-11",
-     "held_days": 15,
+     "last_date": "2026-12-14",
+     "held_days": 16,
      "market_value": 169260.0,
      "unreal_ret": 7.679,
      "pending_exit": null,
@@ -192,8 +192,8 @@
      "fill_note": null,
      "exit_signal_date": null,
      "last_close": 218.5,
-     "last_date": "2026-12-11",
-     "held_days": 5,
+     "last_date": "2026-12-14",
+     "held_days": 6,
      "market_value": 160160.0,
      "unreal_ret": -6.45,
      "pending_exit": null,
@@ -235,14 +235,14 @@
      "stop_price": 83.06,
      "target_price": 110.75,
      "max_close": 91.3,
-     "min_close": 89.4,
+     "min_close": 88.8,
      "fill_note": null,
      "exit_signal_date": null,
-     "last_close": 89.4,
-     "last_date": "2026-12-11",
-     "held_days": 5,
-     "market_value": 159937.0,
-     "unreal_ret": -3.271,
+     "last_close": 88.8,
+     "last_date": "2026-12-14",
+     "held_days": 6,
+     "market_value": 158863.0,
+     "unreal_ret": -3.921,
      "pending_exit": null,
      "status": "open"
     }
@@ -1174,14 +1174,21 @@
      "mv": 824336.0,
      "equity": 824419.0,
      "n": 5
+    },
+    {
+     "date": "2026-12-14",
+     "cash": 83.0,
+     "mv": 826632.0,
+     "equity": 826715.0,
+     "n": 5
     }
    ],
    "first_entry": "2026-10-28",
    "pending_sells": [],
    "kpi": {
-    "equity": 824419.0,
+    "equity": 826715.0,
     "cash": 83.0,
-    "ret": -17.558,
+    "ret": -17.329,
     "mdd": -21.3,
     "n_open": 5,
     "n_closed": 8,
@@ -1340,7 +1347,7 @@
   },
   "balanced": {
    "mode": "balanced",
-   "cash": 18063.0,
+   "cash": 13107.0,
    "positions": [
     {
      "id": "B0011",
@@ -1382,8 +1389,8 @@
      "fill_note": null,
      "exit_signal_date": null,
      "last_close": 218.5,
-     "last_date": "2026-12-11",
-     "held_days": 18,
+     "last_date": "2026-12-14",
+     "held_days": 19,
      "market_value": 161253.0,
      "unreal_ret": 0.68,
      "pending_exit": null,
@@ -1428,59 +1435,12 @@
      "min_close": 29.25,
      "fill_note": null,
      "exit_signal_date": null,
-     "last_close": 30.6,
-     "last_date": "2026-12-11",
-     "held_days": 15,
-     "market_value": 156366.0,
-     "unreal_ret": 7.297,
+     "last_close": 30.65,
+     "last_date": "2026-12-14",
+     "held_days": 16,
+     "market_value": 156622.0,
+     "unreal_ret": 7.473,
      "pending_exit": null,
-     "status": "open"
-    },
-    {
-     "id": "B0017",
-     "mode": "balanced",
-     "sid": "2344",
-     "name": "華邦電",
-     "industry": "電子工業",
-     "signal_date": "2026-11-30",
-     "pick_file": "2026-11-30.json",
-     "pick_generated_at": "2026-12-01T03:02:33",
-     "model_version": "v1.1",
-     "model_hash": "ce1e61207b30",
-     "data_dates": {
-      "prices": "2026-11-30",
-      "revenue": "2026-10",
-      "financials": "2026-Q3"
-     },
-     "rank": 3,
-     "score": 80.0,
-     "liq": "A",
-     "reason": "正式精選第 3 名，AI 量化評分 80.0；成長 97、動能 92",
-     "signal_close": 114.0,
-     "entry_date": "2026-12-01",
-     "entry_price": 116.6165,
-     "entry_open": 116.5,
-     "bought": 1506,
-     "shares": 1506,
-     "buy_value": 175624.45,
-     "buy_fee": 250,
-     "sold": 0,
-     "sell_fee": 0,
-     "sell_tax": 0,
-     "sell_value": 0.0,
-     "dividends": 0.0,
-     "stop_price": 104.95,
-     "target_price": 139.94,
-     "max_close": 122.0,
-     "min_close": 101.0,
-     "fill_note": null,
-     "exit_signal_date": "2026-12-11",
-     "last_close": 101.0,
-     "last_date": "2026-12-11",
-     "held_days": 9,
-     "market_value": 152106.0,
-     "unreal_ret": -13.514,
-     "pending_exit": "停損（收盤跌破買進價 10%）",
      "status": "open"
     },
     {
@@ -1522,11 +1482,11 @@
      "min_close": 5915.0,
      "fill_note": null,
      "exit_signal_date": null,
-     "last_close": 5915.0,
-     "last_date": "2026-12-11",
-     "held_days": 4,
-     "market_value": 153790.0,
-     "unreal_ret": -7.44,
+     "last_close": 5985.0,
+     "last_date": "2026-12-14",
+     "held_days": 5,
+     "market_value": 155610.0,
+     "unreal_ret": -6.345,
      "pending_exit": null,
      "status": "open"
     },
@@ -1566,14 +1526,61 @@
      "stop_price": 290.99,
      "target_price": 387.99,
      "max_close": 325.0,
-     "min_close": 303.0,
+     "min_close": 286.5,
+     "fill_note": null,
+     "exit_signal_date": "2026-12-14",
+     "last_close": 286.5,
+     "last_date": "2026-12-14",
+     "held_days": 4,
+     "market_value": 149840.0,
+     "unreal_ret": -11.515,
+     "pending_exit": "停損（收盤跌破買進價 10%）",
+     "status": "open"
+    },
+    {
+     "id": "B0021",
+     "mode": "balanced",
+     "sid": "2344",
+     "name": "華邦電",
+     "industry": "電子工業",
+     "signal_date": "2026-12-11",
+     "pick_file": "2026-12-11.v5.json",
+     "pick_generated_at": "2026-12-12T15:14:11",
+     "model_version": "v1.1",
+     "model_hash": "ce1e61207b30",
+     "data_dates": {
+      "prices": "2026-12-11",
+      "revenue": "2026-11",
+      "financials": "2026-Q3"
+     },
+     "rank": 2,
+     "score": 80.4,
+     "liq": "A",
+     "reason": "正式精選第 2 名，AI 量化評分 80.4；成長 97、品質 91",
+     "signal_close": 101.0,
+     "entry_date": "2026-12-14",
+     "entry_price": 103.6035,
+     "entry_open": 103.5,
+     "bought": 1542,
+     "shares": 1542,
+     "buy_value": 159756.6,
+     "buy_fee": 227,
+     "sold": 0,
+     "sell_fee": 0,
+     "sell_tax": 0,
+     "sell_value": 0.0,
+     "dividends": 0.0,
+     "stop_price": 93.24,
+     "target_price": 124.32,
+     "max_close": 96.4,
+     "min_close": 96.4,
      "fill_note": null,
      "exit_signal_date": null,
-     "last_close": 303.0,
-     "last_date": "2026-12-11",
-     "held_days": 3,
-     "market_value": 158469.0,
-     "unreal_ret": -6.418,
+     "last_close": 96.4,
+     "last_date": "2026-12-14",
+     "held_days": 1,
+     "market_value": 148649.0,
+     "unreal_ret": -7.085,
      "pending_exit": null,
      "status": "open"
     }
@@ -2358,6 +2365,58 @@
      "bench_ret": -7.062,
      "status": "closed",
      "excess": -6.206
+    },
+    {
+     "id": "B0017",
+     "mode": "balanced",
+     "sid": "2344",
+     "name": "華邦電",
+     "industry": "電子工業",
+     "signal_date": "2026-11-30",
+     "pick_file": "2026-11-30.json",
+     "pick_generated_at": "2026-12-01T03:02:33",
+     "model_version": "v1.1",
+     "model_hash": "ce1e61207b30",
+     "data_dates": {
+      "prices": "2026-11-30",
+      "revenue": "2026-10",
+      "financials": "2026-Q3"
+     },
+     "rank": 3,
+     "score": 80.0,
+     "liq": "A",
+     "reason": "正式精選第 3 名，AI 量化評分 80.0；成長 97、動能 92",
+     "signal_close": 114.0,
+     "entry_date": "2026-12-01",
+     "entry_price": 116.6165,
+     "entry_open": 116.5,
+     "bought": 1506,
+     "buy_value": 175624.45,
+     "buy_fee": 250,
+     "sell_fee": 221,
+     "sell_tax": 467,
+     "sell_value": 155715.12900000002,
+     "dividends": 0.0,
+     "stop_price": 104.95,
+     "target_price": 139.94,
+     "max_close": 122.0,
+     "min_close": 101.0,
+     "fill_note": null,
+     "exit_signal_date": "2026-12-11",
+     "last_close": 101.0,
+     "last_date": "2026-12-11",
+     "held_days": 9,
+     "shares": 1506,
+     "exit_date": "2026-12-14",
+     "exit_price": 103.3965,
+     "exit_reason": "停損（收盤跌破買進價 10%）",
+     "exit_kind": "stop",
+     "gross_ret": -11.336,
+     "net_ret": -11.854,
+     "pnl": -20847.0,
+     "bench_ret": -9.588,
+     "status": "closed",
+     "excess": -2.266
     }
    ],
    "orders": [
@@ -2822,6 +2881,31 @@
      "price": 323.323,
      "status": "filled",
      "why": null
+    },
+    {
+     "date": "2026-12-14",
+     "side": "sell",
+     "sid": "2344",
+     "name": "華邦電",
+     "want": 1506,
+     "reason": "停損（收盤跌破買進價 10%）",
+     "filled": 1506,
+     "price": 103.3965,
+     "status": "filled",
+     "why": null
+    },
+    {
+     "date": "2026-12-14",
+     "side": "buy",
+     "sid": "2344",
+     "name": "華邦電",
+     "signal_date": "2026-12-11",
+     "rank": 2,
+     "want": 1542,
+     "filled": 1542,
+     "price": 103.6035,
+     "status": "filled",
+     "why": null
     }
    ],
    "curve": [
@@ -3055,25 +3139,32 @@
      "mv": 781984.0,
      "equity": 800047.0,
      "n": 5
+    },
+    {
+     "date": "2026-12-14",
+     "cash": 13107.0,
+     "mv": 771973.0,
+     "equity": 785080.0,
+     "n": 5
     }
    ],
    "first_entry": "2026-10-28",
    "pending_sells": [
     {
-     "sid": "2344",
+     "sid": "2408",
      "reason": "停損（收盤跌破買進價 10%）"
     }
    ],
    "kpi": {
-    "equity": 800047.0,
-    "cash": 18063.0,
-    "ret": -19.995,
+    "equity": 785080.0,
+    "cash": 13107.0,
+    "ret": -21.492,
     "mdd": -26.99,
     "n_open": 5,
-    "n_closed": 15,
-    "realized": -164676.0,
-    "fees": 8509,
-    "taxes": 7514,
+    "n_closed": 16,
+    "realized": -185523.0,
+    "fees": 8957,
+    "taxes": 7981,
     "unfilled": {
      "開盤就在跌停價，賣不掉": 2
     }
@@ -3084,7 +3175,7 @@
     "label": "樣本不足，只能看方向",
     "early": {
      "target": 3,
-     "stop": 3,
+     "stop": 4,
      "expiry": 0
     },
     "rule": "只算進場後 20 個交易日都已過完的批次；同一天收盤只會觸發一種出場（先看停損，再看停利，最後看到期）；買不到的不算交易，另外列出",
@@ -3328,60 +3419,30 @@
      "notes": {
       "exit": "停損後還不到 10 個交易日，之後再判斷"
      }
+    },
+    {
+     "id": "B0017",
+     "mode": "balanced",
+     "sid": "2344",
+     "name": "華邦電",
+     "net_ret": -11.854,
+     "exit_reason": "停損（收盤跌破買進價 10%）",
+     "tags": [
+      "pick"
+     ],
+     "labels": [
+      "選股：比同期 0050 差"
+     ],
+     "notes": {
+      "exit": "停損後還不到 10 個交易日，之後再判斷"
+     }
     }
    ]
   },
   "aggressive": {
    "mode": "aggressive",
-   "cash": 56652.0,
+   "cash": 11269.0,
    "positions": [
-    {
-     "id": "A0019",
-     "mode": "aggressive",
-     "sid": "2465",
-     "name": "麗臺",
-     "industry": "電腦及週邊設備業",
-     "signal_date": "2026-11-19",
-     "pick_file": "2026-11-19.v3.json",
-     "pick_generated_at": "2026-11-20T06:33:40",
-     "model_version": "v1.1",
-     "model_hash": "ce1e61207b30",
-     "data_dates": {
-      "prices": "2026-11-19",
-      "revenue": "2026-10",
-      "financials": "2026-Q3"
-     },
-     "rank": 4,
-     "score": 69.9,
-     "liq": "A",
-     "reason": "正式精選第 4 名，AI 量化評分 69.9；成長 93、趨勢 80",
-     "signal_close": 122.5,
-     "entry_date": "2026-11-20",
-     "entry_price": 112.6125,
-     "entry_open": 112.5,
-     "bought": 874,
-     "shares": 874,
-     "buy_value": 98423.32,
-     "buy_fee": 140,
-     "sold": 0,
-     "sell_fee": 0,
-     "sell_tax": 0,
-     "sell_value": 0.0,
-     "dividends": 0.0,
-     "stop_price": 101.35,
-     "target_price": 135.13,
-     "max_close": 134.0,
-     "min_close": 95.4,
-     "fill_note": null,
-     "exit_signal_date": "2026-12-11",
-     "last_close": 95.4,
-     "last_date": "2026-12-11",
-     "held_days": 16,
-     "market_value": 83380.0,
-     "unreal_ret": -15.405,
-     "pending_exit": "停損（收盤跌破買進價 10%）",
-     "status": "open"
-    },
     {
      "id": "A0021",
      "mode": "aggressive",
@@ -3422,8 +3483,8 @@
      "fill_note": null,
      "exit_signal_date": null,
      "last_close": 251.5,
-     "last_date": "2026-12-11",
-     "held_days": 13,
+     "last_date": "2026-12-14",
+     "held_days": 14,
      "market_value": 122732.0,
      "unreal_ret": 0.357,
      "pending_exit": null,
@@ -3465,15 +3526,15 @@
      "stop_price": 1396.39,
      "target_price": 1861.86,
      "max_close": 1795.0,
-     "min_close": 1410.0,
+     "min_close": 1380.0,
      "fill_note": null,
-     "exit_signal_date": null,
-     "last_close": 1410.0,
-     "last_date": "2026-12-11",
-     "held_days": 10,
-     "market_value": 95880.0,
-     "unreal_ret": -9.252,
-     "pending_exit": null,
+     "exit_signal_date": "2026-12-14",
+     "last_close": 1380.0,
+     "last_date": "2026-12-14",
+     "held_days": 11,
+     "market_value": 93840.0,
+     "unreal_ret": -11.183,
+     "pending_exit": "停損（收盤跌破買進價 10%）",
      "status": "open"
     },
     {
@@ -3512,14 +3573,14 @@
      "stop_price": 1153.15,
      "target_price": 1537.54,
      "max_close": 1325.0,
-     "min_close": 1240.0,
+     "min_close": 1210.0,
      "fill_note": null,
      "exit_signal_date": null,
-     "last_close": 1285.0,
-     "last_date": "2026-12-11",
-     "held_days": 6,
-     "market_value": 140065.0,
-     "unreal_ret": 0.148,
+     "last_close": 1210.0,
+     "last_date": "2026-12-14",
+     "held_days": 7,
+     "market_value": 131890.0,
+     "unreal_ret": -5.698,
      "pending_exit": null,
      "status": "open"
     },
@@ -3558,15 +3619,62 @@
      "dividends": 0.0,
      "stop_price": 158.11,
      "target_price": 210.81,
-     "max_close": 183.0,
+     "max_close": 183.5,
      "min_close": 176.5,
      "fill_note": null,
      "exit_signal_date": null,
-     "last_close": 183.0,
-     "last_date": "2026-12-11",
-     "held_days": 5,
-     "market_value": 141276.0,
-     "unreal_ret": 4.021,
+     "last_close": 183.5,
+     "last_date": "2026-12-14",
+     "held_days": 6,
+     "market_value": 141662.0,
+     "unreal_ret": 4.306,
+     "pending_exit": null,
+     "status": "open"
+    },
+    {
+     "id": "A0026",
+     "mode": "aggressive",
+     "sid": "2355",
+     "name": "敬鵬",
+     "industry": "電子零組件業",
+     "signal_date": "2026-12-11",
+     "pick_file": "2026-12-11.v5.json",
+     "pick_generated_at": "2026-12-12T15:14:11",
+     "model_version": "v1.1",
+     "model_hash": "ce1e61207b30",
+     "data_dates": {
+      "prices": "2026-12-11",
+      "revenue": "2026-11",
+      "financials": "2026-Q3"
+     },
+     "rank": 1,
+     "score": 73.5,
+     "liq": "A",
+     "reason": "正式精選第 1 名，AI 量化評分 73.5；動能 84、趨勢 80",
+     "signal_close": 60.1,
+     "entry_date": "2026-12-14",
+     "entry_price": 60.5605,
+     "entry_open": 60.5,
+     "bought": 2110,
+     "shares": 2110,
+     "buy_value": 127782.65,
+     "buy_fee": 182,
+     "sold": 0,
+     "sell_fee": 0,
+     "sell_tax": 0,
+     "sell_value": 0.0,
+     "dividends": 0.0,
+     "stop_price": 54.5,
+     "target_price": 72.67,
+     "max_close": 58.4,
+     "min_close": 58.4,
+     "fill_note": null,
+     "exit_signal_date": null,
+     "last_close": 58.4,
+     "last_date": "2026-12-14",
+     "held_days": 1,
+     "market_value": 123224.0,
+     "unreal_ret": -3.705,
      "pending_exit": null,
      "status": "open"
     }
@@ -4611,6 +4719,58 @@
      "bench_ret": -1.62,
      "status": "closed",
      "excess": 7.795
+    },
+    {
+     "id": "A0019",
+     "mode": "aggressive",
+     "sid": "2465",
+     "name": "麗臺",
+     "industry": "電腦及週邊設備業",
+     "signal_date": "2026-11-19",
+     "pick_file": "2026-11-19.v3.json",
+     "pick_generated_at": "2026-11-20T06:33:40",
+     "model_version": "v1.1",
+     "model_hash": "ce1e61207b30",
+     "data_dates": {
+      "prices": "2026-11-19",
+      "revenue": "2026-10",
+      "financials": "2026-Q3"
+     },
+     "rank": 4,
+     "score": 69.9,
+     "liq": "A",
+     "reason": "正式精選第 4 名，AI 量化評分 69.9；成長 93、趨勢 80",
+     "signal_close": 122.5,
+     "entry_date": "2026-11-20",
+     "entry_price": 112.6125,
+     "entry_open": 112.5,
+     "bought": 874,
+     "buy_value": 98423.32,
+     "buy_fee": 140,
+     "sell_fee": 118,
+     "sell_tax": 248,
+     "sell_value": 82946.97,
+     "dividends": 0.0,
+     "stop_price": 101.35,
+     "target_price": 135.13,
+     "max_close": 134.0,
+     "min_close": 95.4,
+     "fill_note": null,
+     "exit_signal_date": "2026-12-11",
+     "last_close": 95.4,
+     "last_date": "2026-12-11",
+     "held_days": 16,
+     "shares": 874,
+     "exit_date": "2026-12-14",
+     "exit_price": 94.905,
+     "exit_reason": "停損（收盤跌破買進價 10%）",
+     "exit_kind": "stop",
+     "gross_ret": -15.724,
+     "net_ret": -16.215,
+     "pnl": -15982.0,
+     "bench_ret": 0.516,
+     "status": "closed",
+     "excess": -16.731
     }
    ],
    "orders": [
@@ -5235,6 +5395,31 @@
      "price": 175.6755,
      "status": "filled",
      "why": null
+    },
+    {
+     "date": "2026-12-14",
+     "side": "sell",
+     "sid": "2465",
+     "name": "麗臺",
+     "want": 874,
+     "reason": "停損（收盤跌破買進價 10%）",
+     "filled": 874,
+     "price": 94.905,
+     "status": "filled",
+     "why": null
+    },
+    {
+     "date": "2026-12-14",
+     "side": "buy",
+     "sid": "2355",
+     "name": "敬鵬",
+     "signal_date": "2026-12-11",
+     "rank": 1,
+     "want": 2110,
+     "filled": 2110,
+     "price": 60.5605,
+     "status": "filled",
+     "why": null
     }
    ],
    "curve": [
@@ -5468,25 +5653,32 @@
      "mv": 583333.0,
      "equity": 639985.0,
      "n": 5
+    },
+    {
+     "date": "2026-12-14",
+     "cash": 11269.0,
+     "mv": 613348.0,
+     "equity": 624617.0,
+     "n": 5
     }
    ],
    "first_entry": "2026-10-28",
    "pending_sells": [
     {
-     "sid": "2465",
+     "sid": "3491",
      "reason": "停損（收盤跌破買進價 10%）"
     }
    ],
    "kpi": {
-    "equity": 639985.0,
-    "cash": 56652.0,
-    "ret": -36.002,
-    "mdd": -37.42,
+    "equity": 624617.0,
+    "cash": 11269.0,
+    "ret": -37.538,
+    "mdd": -38.5,
     "n_open": 5,
-    "n_closed": 20,
-    "realized": -341161.0,
-    "fees": 9978,
-    "taxes": 9130,
+    "n_closed": 21,
+    "realized": -357143.0,
+    "fees": 10278,
+    "taxes": 9378,
     "unfilled": {
      "開盤就在跌停價，賣不掉": 3,
      "開盤就在漲停價，買不到": 2
@@ -5498,7 +5690,7 @@
     "label": "樣本不足，只能看方向",
     "early": {
      "target": 1,
-     "stop": 5,
+     "stop": 6,
      "expiry": 0
     },
     "rule": "只算進場後 20 個交易日都已過完的批次；同一天收盤只會觸發一種出場（先看停損，再看停利，最後看到期）；買不到的不算交易，另外列出",
@@ -5832,6 +6024,25 @@
       "選股：比同期 0050 差",
       "風控：虧損超過 12%（停損沒守住，例如跳空）"
      ],
+     "notes": {}
+    },
+    {
+     "id": "A0019",
+     "mode": "aggressive",
+     "sid": "2465",
+     "name": "麗臺",
+     "net_ret": -16.215,
+     "exit_reason": "停損（收盤跌破買進價 10%）",
+     "tags": [
+      "pick",
+      "hold",
+      "risk"
+     ],
+     "labels": [
+      "選股：比同期 0050 差",
+      "持有：曾經賺 10% 以上，最後卻虧損出場",
+      "風控：虧損超過 12%（停損沒守住，例如跳空）"
+     ],
      "notes": {
       "exit": "停損後還不到 10 個交易日，之後再判斷"
      }
@@ -6006,43 +6217,48 @@
     "date": "2026-12-11",
     "e0050": 793185.0,
     "taiex": 793366.0
+   },
+   {
+    "date": "2026-12-14",
+    "e0050": 801471.0,
+    "taiex": 797973.0
    }
   ],
   "shares": 9207,
   "price": 108.4583,
   "e0050": {
-   "ret": -20.681,
+   "ret": -19.853,
    "mdd": -22.27
   },
   "taiex": {
-   "ret": -20.663,
+   "ret": -20.203,
    "mdd": -23.39
   },
   "taiex_start": "open",
   "note": "0050：第一個進場日開盤用同樣 100 萬元買進（含手續費、滑價）放著；加權指數：從第一個進場日的證交所開盤指數換算，不含成本；開盤指數在 9:00 很多股票還沒成交，接近前一天收盤，和 0050 的可成交開盤價不完全同步，只能參考。"
  },
  "plan": {
-  "signal_date": "2026-12-11",
-  "entry_date": "2026-12-14",
-  "pick_file": "2026-12-11.v5.json",
-  "generated_at": "2026-12-12T15:14:11",
+  "signal_date": "2026-12-14",
+  "entry_date": "2026-12-15",
+  "pick_file": "2026-12-14.json",
+  "generated_at": "2026-12-15T07:38:17",
   "model_version": "v1.1",
   "buys": {
    "stable": [],
    "balanced": [
     {
-     "sid": "6531",
-     "name": "愛普*",
-     "rank": 4,
-     "score": 65.1
+     "sid": "2330",
+     "name": "台積電",
+     "rank": 2,
+     "score": 62.8
     }
    ],
    "aggressive": [
     {
-     "sid": "2355",
-     "name": "敬鵬",
-     "rank": 1,
-     "score": 73.5
+     "sid": "6782",
+     "name": "視陽",
+     "rank": 2,
+     "score": 72.3
     }
    ]
   },
@@ -6050,13 +6266,13 @@
    "stable": [],
    "balanced": [
     {
-     "sid": "2344",
+     "sid": "2408",
      "reason": "停損（收盤跌破買進價 10%）"
     }
    ],
    "aggressive": [
     {
-     "sid": "2465",
+     "sid": "3491",
      "reason": "停損（收盤跌破買進價 10%）"
     }
    ]
@@ -6370,6 +6586,17 @@
     "revenue": "2026-11",
     "financials": "2026-Q3"
    }
+  },
+  "2026-12-14": {
+   "file": "2026-12-14.json",
+   "generated_at": "2026-12-15T07:38:17",
+   "model_version": "v1.1",
+   "model_hash": "ce1e61207b30",
+   "data_dates": {
+    "prices": "2026-12-14",
+    "revenue": "2026-11",
+    "financials": "2026-Q3"
+   }
   }
  },
  "note": "這是依固定規則的模擬交易（前瞻紀錄，從 2026-10-28 開盤開始），不是回測，也沒有送出任何真實委託。",
@@ -6378,9 +6605,9 @@
   "books": {
    "stable": {
     "kpi": {
-     "equity": 808546.0,
+     "equity": 810784.0,
      "cash": 864.0,
-     "ret": -19.145,
+     "ret": -18.922,
      "mdd": -22.74,
      "n_open": 5,
      "n_closed": 8,
@@ -6402,15 +6629,15 @@
    },
    "balanced": {
     "kpi": {
-     "equity": 803342.0,
-     "cash": 24492.0,
-     "ret": -19.666,
+     "equity": 788380.0,
+     "cash": 19324.0,
+     "ret": -21.162,
      "mdd": -26.64,
      "n_open": 5,
-     "n_closed": 14,
-     "realized": -160949.0,
-     "fees": 8037,
-     "taxes": 7027,
+     "n_closed": 15,
+     "realized": -181851.0,
+     "fees": 8487,
+     "taxes": 7495,
      "unfilled": {
       "開盤就在跌停價，賣不掉": 2
      }
@@ -6425,20 +6652,21 @@
      "2026-11-30.json",
      "2026-12-03.json",
      "2026-12-07.json",
-     "2026-12-08.json"
+     "2026-12-08.json",
+     "2026-12-11.json"
     ]
    },
    "aggressive": {
     "kpi": {
-     "equity": 640232.0,
-     "cash": 56709.0,
-     "ret": -35.977,
-     "mdd": -37.39,
+     "equity": 624860.0,
+     "cash": 11453.0,
+     "ret": -37.514,
+     "mdd": -38.48,
      "n_open": 5,
-     "n_closed": 20,
-     "realized": -340879.0,
-     "fees": 9980,
-     "taxes": 9131,
+     "n_closed": 21,
+     "realized": -356898.0,
+     "fees": 10280,
+     "taxes": 9380,
      "unfilled": {
       "開盤就在跌停價，賣不掉": 3,
       "開盤就在漲停價，買不到": 2
@@ -6455,7 +6683,8 @@
      "2026-11-25.json",
      "2026-11-27.json",
      "2026-12-03.json",
-     "2026-12-04.json"
+     "2026-12-04.json",
+     "2026-12-11.json"
     ]
    }
   },
@@ -6487,7 +6716,8 @@
    "2026-12-08": "2026-12-08.v2.json",
    "2026-12-09": "2026-12-09.json",
    "2026-12-10": "2026-12-10.v2.json",
-   "2026-12-11": "2026-12-11.v5.json"
+   "2026-12-11": "2026-12-11.v5.json",
+   "2026-12-14": "2026-12-14.json"
   }
  }
 }
