@@ -62,6 +62,15 @@ class Shadow(unittest.TestCase):
             self.assertEqual(sh.seal(D, {"R2": "2026-11"}, out), [])
             self.assertEqual(json.loads(f.read_text())["rules"]["R2"]["picks"], ["1101"])
 
+    def test_r2_waits_for_complete_revenue(self):
+        import pandas as pd
+        rev = pd.DataFrame({"stock_id": ["A", "B", "C", "D", "A"], "ym": ["2026-10"] * 4 + ["2026-11"], "revenue": [1.0] * 5})
+        self.assertAlmostEqual(sh.rev_coverage(rev, "2026-11"), 0.25)
+        with tempfile.TemporaryDirectory() as t:
+            D = {"dates": ["2026-12-10", "2026-12-11"], "rev": rev}
+            self.assertEqual(sh.seal(D, {"R2": "2026-11"}, Path(t)), [])   # 營收不齊：不封存、不寫檔
+            self.assertEqual(list(Path(t).glob("*.json")), [])
+
     def test_score_matures_q1_after_20_days(self):
         with tempfile.TemporaryDirectory() as t:
             out = Path(t)
