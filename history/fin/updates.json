@@ -1,18 +1,18 @@
 {
- "generated_at": "2026-12-15T16:44:06",
+ "generated_at": "2026-12-15T18:49:51",
  "quarter": "2026-Q3",
  "announced": 1988,
- "synced": 1983,
- "waiting": 5,
+ "synced": 1984,
+ "waiting": 4,
  "slow": 0,
  "corrected": 1988,
  "mismatch": 4,
  "checks": "官方 EPS、營業收入、營業利益、本期淨利、歸屬母公司淨利任一項變動算更正；資料庫各季加總和官方累計營收（一般業、保險、其他業）與淨利比對，不一致就重抓，抓到的數字比原本更偏離官方時不寫入",
  "db_has_quarter": 1988,
  "latency_hours": {
-  "n": 1866,
+  "n": 1867,
   "median": 66.8,
-  "max": 427.0
+  "max": 666.7
  },
  "waiting_list": [
   {
@@ -40,19 +40,6 @@
    "last_try": "2026-12-15T07:28:18",
    "corrected_at": null,
    "note": "資料庫和官方累計數字不一致：營業收入 資料庫 2,654,509 千元／官方 2,825,823 千元"
-  },
-  {
-   "stock_id": "2067",
-   "name": "嘉鋼",
-   "period": "2026-Q3",
-   "first_seen": "2026-11-17T23:54:39",
-   "attempts": 0,
-   "eps": -5.35,
-   "status": "pending",
-   "slow": false,
-   "last_try": NaN,
-   "corrected_at": "2026-12-15T16:36:51",
-   "note": "官方更正：EPS、本期淨利、歸屬母公司淨利"
   },
   {
    "stock_id": "4804",
@@ -83,6 +70,31 @@
  ],
  "rescored": [
   {
+   "stock_id": "2067",
+   "name": "嘉鋼",
+   "period": "2026-Q3",
+   "synced_at": "2026-12-15T18:39:00",
+   "before": null,
+   "after": NaN,
+   "latency_h": 666.7,
+   "first_seen": "2026-11-17T23:54:39",
+   "fetched_at": "2026-12-15T18:39:00",
+   "rescored_at": "2026-12-15T18:49:49",
+   "corrected_at": "2026-12-15T16:36:51",
+   "check": {
+    "fin_in_db": true,
+    "fin_period": "2026-Q3",
+    "factors_recomputed": true,
+    "in_rank_universe": false,
+    "complete": false,
+    "score": null,
+    "ref_composite": null,
+    "eligible": false,
+    "site_updated": true,
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低、長期虧損），依規則不產生正式綜合分數"
+   }
+  },
+  {
    "stock_id": "8421",
    "name": "旭源",
    "period": "2026-Q3",
@@ -101,10 +113,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 45.7,
+    "ref_composite": 45.5,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 45.7"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 45.5"
    }
   },
   {
@@ -726,10 +738,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 32.6,
+    "ref_composite": 32.7,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 32.6"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 32.7"
    }
   },
   {
@@ -1126,10 +1138,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 42.7,
+    "ref_composite": 43.0,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 42.7"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 43.0"
    }
   },
   {
@@ -1401,10 +1413,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 43.5,
+    "ref_composite": 43.4,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 43.5"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 43.4"
    }
   },
   {
@@ -1476,10 +1488,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 59.7,
+    "ref_composite": 59.6,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 59.7"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 59.6"
    }
   },
   {
@@ -1601,10 +1613,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 48.0,
+    "ref_composite": 47.9,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 48.0"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 47.9"
    }
   },
   {
@@ -1651,10 +1663,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 45.1,
+    "ref_composite": 45.0,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 45.1"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 45.0"
    }
   },
   {
@@ -1676,10 +1688,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 31.1,
+    "ref_composite": 30.9,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 31.1"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 30.9"
    }
   },
   {
@@ -1701,10 +1713,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 31.7,
+    "ref_composite": 31.6,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 31.7"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 31.6"
    }
   },
   {
@@ -1776,10 +1788,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 37.7,
+    "ref_composite": 37.4,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 37.7"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 37.4"
    }
   },
   {
@@ -1901,10 +1913,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 37.5,
+    "ref_composite": 37.4,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 37.5"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 37.4"
    }
   },
   {
@@ -2101,10 +2113,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 45.6,
+    "ref_composite": 45.7,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 45.6"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 45.7"
    }
   },
   {
@@ -2226,10 +2238,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 32.9,
+    "ref_composite": 33.0,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 32.9"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 33.0"
    }
   },
   {
@@ -2251,10 +2263,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 48.8,
+    "ref_composite": 49.1,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 48.8"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 49.1"
    }
   },
   {
@@ -2276,10 +2288,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 27.5,
+    "ref_composite": 27.3,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 27.5"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 27.3"
    }
   },
   {
@@ -2301,10 +2313,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 37.4,
+    "ref_composite": 37.3,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 37.4"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 37.3"
    }
   },
   {
@@ -2326,10 +2338,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 55.3,
+    "ref_composite": 55.4,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 55.3"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 55.4"
    }
   },
   {
@@ -2376,10 +2388,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 29.8,
+    "ref_composite": 29.9,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 29.8"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 29.9"
    }
   },
   {
@@ -2401,10 +2413,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 33.5,
+    "ref_composite": 33.4,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 33.5"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 33.4"
    }
   },
   {
@@ -2551,10 +2563,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 55.2,
+    "ref_composite": 55.4,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 55.2"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 55.4"
    }
   },
   {
@@ -2601,10 +2613,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 36.8,
+    "ref_composite": 36.6,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 36.8"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 36.6"
    }
   },
   {
@@ -2676,10 +2688,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 33.9,
+    "ref_composite": 34.0,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 33.9"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 34.0"
    }
   },
   {
@@ -2701,10 +2713,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 49.2,
+    "ref_composite": 49.1,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 49.2"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 49.1"
    }
   },
   {
@@ -2726,10 +2738,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 27.1,
+    "ref_composite": 27.0,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 27.1"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 27.0"
    }
   },
   {
@@ -2776,10 +2788,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 24.5,
+    "ref_composite": 24.4,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 24.5"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 24.4"
    }
   },
   {
@@ -3051,10 +3063,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 53.0,
+    "ref_composite": 53.1,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 53.0"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 53.1"
    }
   },
   {
@@ -3076,10 +3088,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 45.9,
+    "ref_composite": 45.5,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 45.9"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 45.5"
    }
   },
   {
@@ -3201,10 +3213,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 37.1,
+    "ref_composite": 37.0,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 37.1"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 37.0"
    }
   },
   {
@@ -3251,10 +3263,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 27.5,
+    "ref_composite": 27.4,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 27.5"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 27.4"
    }
   },
   {
@@ -3301,10 +3313,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 44.5,
+    "ref_composite": 44.6,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 44.5"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 44.6"
    }
   },
   {
@@ -3326,10 +3338,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 53.4,
+    "ref_composite": 53.2,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 53.4"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 53.2"
    }
   },
   {
@@ -3426,10 +3438,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 38.6,
+    "ref_composite": 38.8,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 38.6"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 38.8"
    }
   },
   {
@@ -3576,10 +3588,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 35.1,
+    "ref_composite": 35.0,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 35.1"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 35.0"
    }
   },
   {
@@ -3626,10 +3638,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 30.7,
+    "ref_composite": 30.6,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 30.7"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 30.6"
    }
   },
   {
@@ -3676,10 +3688,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 49.5,
+    "ref_composite": 49.3,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 49.5"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 49.3"
    }
   },
   {
@@ -3726,10 +3738,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 50.4,
+    "ref_composite": 50.3,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 50.4"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 50.3"
    }
   },
   {
@@ -3751,10 +3763,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 38.6,
+    "ref_composite": 37.6,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 38.6"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 37.6"
    }
   },
   {
@@ -3951,10 +3963,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 46.3,
+    "ref_composite": 46.2,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 46.3"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 46.2"
    }
   },
   {
@@ -4051,10 +4063,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 27.7,
+    "ref_composite": 27.6,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 27.7"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 27.6"
    }
   },
   {
@@ -4326,10 +4338,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 36.5,
+    "ref_composite": 36.4,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 36.5"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 36.4"
    }
   },
   {
@@ -4351,10 +4363,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 22.7,
+    "ref_composite": 22.8,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 22.7"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 22.8"
    }
   },
   {
@@ -4376,10 +4388,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 39.2,
+    "ref_composite": 39.0,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 39.2"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 39.0"
    }
   },
   {
@@ -4401,10 +4413,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 37.2,
+    "ref_composite": 37.4,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 37.2"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 37.4"
    }
   },
   {
@@ -4426,10 +4438,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 55.4,
+    "ref_composite": 55.5,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 55.4"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 55.5"
    }
   },
   {
@@ -4601,10 +4613,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 18.1,
+    "ref_composite": 18.3,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 18.1"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 18.3"
    }
   },
   {
@@ -4626,10 +4638,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 22.9,
+    "ref_composite": 22.8,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 22.9"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 22.8"
    }
   },
   {
@@ -4676,10 +4688,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 45.4,
+    "ref_composite": 45.3,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 45.4"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 45.3"
    }
   },
   {
@@ -4701,10 +4713,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 38.6,
+    "ref_composite": 38.8,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 38.6"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 38.8"
    }
   },
   {
@@ -4776,10 +4788,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 40.2,
+    "ref_composite": 40.1,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 40.2"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 40.1"
    }
   },
   {
@@ -4901,10 +4913,10 @@
     "in_rank_universe": false,
     "complete": false,
     "score": null,
-    "ref_composite": 46.4,
+    "ref_composite": 46.3,
     "eligible": false,
     "site_updated": true,
-    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 46.4"
+    "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數；同一套公式的母體外綜合分數 46.3"
    }
   },
   {
@@ -5056,34 +5068,340 @@
     "site_updated": true,
     "why": "財報已入庫、因子已重算，但不在正式排名母體（成交金額過低），依規則不產生正式綜合分數"
    }
-  },
-  {
-   "stock_id": "2885",
-   "name": "元大金",
-   "period": "2026-Q3",
-   "synced_at": "2026-11-24T08:39:41",
-   "before": null,
-   "after": 48.6,
-   "latency_h": 74.7,
-   "first_seen": "2026-11-21T05:57:44",
-   "fetched_at": "2026-11-24T08:39:41",
-   "rescored_at": "2026-11-24T08:50:06",
-   "corrected_at": null,
-   "check": {
-    "fin_in_db": true,
-    "fin_period": "2026-Q3",
-    "factors_recomputed": true,
-    "in_rank_universe": true,
-    "complete": true,
-    "score": 48.6,
-    "ref_composite": null,
-    "eligible": true,
-    "site_updated": true,
-    "why": "已產生新的正式 AI 綜合分數"
-   }
   }
  ],
  "revisions": [
+  {
+   "stock_id": "2444",
+   "period": "2020-Q3",
+   "detected_at": "2026-12-15T18:47:15",
+   "fields": {
+    "net_income": [
+     -96587000.0,
+     12181000.0
+    ]
+   }
+  },
+  {
+   "stock_id": "8104",
+   "period": "2019-Q2",
+   "detected_at": "2026-12-15T18:46:34",
+   "fields": {
+    "net_income": [
+     46831000.0,
+     18163000.0
+    ]
+   }
+  },
+  {
+   "stock_id": "8104",
+   "period": "2021-Q3",
+   "detected_at": "2026-12-15T18:46:34",
+   "fields": {
+    "revenue": [
+     746642000.0,
+     590338000.0
+    ],
+    "gross_profit": [
+     122208000.0,
+     111873000.0
+    ],
+    "operating_income": [
+     42124000.0,
+     41134000.0
+    ]
+   }
+  },
+  {
+   "stock_id": "5011",
+   "period": "2019-Q3",
+   "detected_at": "2026-12-15T18:46:20",
+   "fields": {
+    "net_income": [
+     2829000.0,
+     -7941000.0
+    ]
+   }
+  },
+  {
+   "stock_id": "8071",
+   "period": "2019-Q3",
+   "detected_at": "2026-12-15T18:45:59",
+   "fields": {
+    "operating_income": [
+     47316000.0,
+     47831000.0
+    ]
+   }
+  },
+  {
+   "stock_id": "8071",
+   "period": "2021-Q2",
+   "detected_at": "2026-12-15T18:45:59",
+   "fields": {
+    "revenue": [
+     172003000.0,
+     583506000.0
+    ],
+    "gross_profit": [
+     -20882000.0,
+     96601000.0
+    ],
+    "operating_income": [
+     1242000.0,
+     15378000.0
+    ]
+   }
+  },
+  {
+   "stock_id": "8071",
+   "period": "2023-Q2",
+   "detected_at": "2026-12-15T18:45:59",
+   "fields": {
+    "operating_income": [
+     6534000.0,
+     2534000.0
+    ],
+    "net_income": [
+     513000.0,
+     -3487000.0
+    ]
+   }
+  },
+  {
+   "stock_id": "8071",
+   "period": "2023-Q3",
+   "detected_at": "2026-12-15T18:45:59",
+   "fields": {
+    "operating_income": [
+     14395000.0,
+     14095000.0
+    ],
+    "net_income": [
+     -11435000.0,
+     -11735000.0
+    ]
+   }
+  },
+  {
+   "stock_id": "8071",
+   "period": "2023-Q4",
+   "detected_at": "2026-12-15T18:45:59",
+   "fields": {
+    "operating_income": [
+     5869000.0,
+     5159000.0
+    ],
+    "net_income": [
+     -13355000.0,
+     -14065000.0
+    ]
+   }
+  },
+  {
+   "stock_id": "8071",
+   "period": "2024-Q2",
+   "detected_at": "2026-12-15T18:45:59",
+   "fields": {
+    "operating_income": [
+     -10298000.0,
+     -13798000.0
+    ],
+    "net_income": [
+     -14546000.0,
+     -18046000.0
+    ]
+   }
+  },
+  {
+   "stock_id": "8071",
+   "period": "2025-Q3",
+   "detected_at": "2026-12-15T18:45:59",
+   "fields": {
+    "gross_profit": [
+     89933000.0,
+     88720000.0
+    ],
+    "operating_income": [
+     -12226000.0,
+     -13896000.0
+    ]
+   }
+  },
+  {
+   "stock_id": "2705",
+   "period": "2020-Q2",
+   "detected_at": "2026-12-15T18:45:16",
+   "fields": {
+    "revenue": [
+     165814000.0,
+     206538000.0
+    ],
+    "gross_profit": [
+     -62133000.0,
+     -42387000.0
+    ],
+    "operating_income": [
+     -191265000.0,
+     -189464000.0
+    ]
+   }
+  },
+  {
+   "stock_id": "3050",
+   "period": "2019-Q3",
+   "detected_at": "2026-12-15T18:45:08",
+   "fields": {
+    "revenue": [
+     300616000.0,
+     283463000.0
+    ],
+    "gross_profit": [
+     133480000.0,
+     122089000.0
+    ],
+    "operating_income": [
+     74962000.0,
+     66769000.0
+    ]
+   }
+  },
+  {
+   "stock_id": "5403",
+   "period": "2022-Q2",
+   "detected_at": "2026-12-15T18:44:50",
+   "fields": {
+    "revenue": [
+     228906000.0,
+     648389000.0
+    ],
+    "gross_profit": [
+     168932000.0,
+     210642000.0
+    ],
+    "operating_income": [
+     98801000.0,
+     104545000.0
+    ]
+   }
+  },
+  {
+   "stock_id": "5519",
+   "period": "2023-Q2",
+   "detected_at": "2026-12-15T18:44:39",
+   "fields": {
+    "net_income": [
+     241634000.0,
+     182737000.0
+    ]
+   }
+  },
+  {
+   "stock_id": "1568",
+   "period": "2023-Q2",
+   "detected_at": "2026-12-15T18:44:00",
+   "fields": {
+    "revenue": [
+     264144000.0,
+     347950000.0
+    ],
+    "operating_income": [
+     103981000.0,
+     93409000.0
+    ]
+   }
+  },
+  {
+   "stock_id": "1103",
+   "period": "2018-Q2",
+   "detected_at": "2026-12-15T18:40:10",
+   "fields": {
+    "operating_income": [
+     28794000.0,
+     6363000.0
+    ]
+   }
+  },
+  {
+   "stock_id": "2534",
+   "period": "2017-Q4",
+   "detected_at": "2026-12-15T18:39:48",
+   "fields": {
+    "net_income": [
+     2607646000.0,
+     838615000.0
+    ]
+   }
+  },
+  {
+   "stock_id": "6763",
+   "period": "2023-Q3",
+   "detected_at": "2026-12-15T18:39:45",
+   "fields": {
+    "net_income": [
+     288595000.0,
+     101798000.0
+    ]
+   }
+  },
+  {
+   "stock_id": "6841",
+   "period": "2023-Q3",
+   "detected_at": "2026-12-15T18:39:41",
+   "fields": {
+    "net_income": [
+     -43212000.0,
+     -44761000.0
+    ]
+   }
+  },
+  {
+   "stock_id": "6208",
+   "period": "2026-Q3",
+   "detected_at": "2026-12-15T18:39:21",
+   "fields": {
+    "source": "拒絕寫入",
+    "reason": "新抓到的數字和官方公告不一致，資料庫原本的數字和官方一致，保留原本的",
+    "revenue": [
+     2580667,
+     2223797.0
+    ]
+   }
+  },
+  {
+   "stock_id": "7703",
+   "period": "2024-Q2",
+   "detected_at": "2026-12-15T18:39:18",
+   "fields": {
+    "net_income": [
+     103251000.0,
+     40107000.0
+    ]
+   }
+  },
+  {
+   "stock_id": "2067",
+   "period": "2026-Q3",
+   "detected_at": "2026-12-15T18:39:00",
+   "fields": {
+    "net_income": [
+     -72837000.0,
+     -111002000.0
+    ],
+    "eps": [
+     -2.15,
+     -3.28
+    ],
+    "total_assets": [
+     1881005000.0,
+     1836348000.0
+    ],
+    "equity": [
+     118134000.0,
+     79304000.0
+    ]
+   }
+  },
   {
    "stock_id": "2067",
    "period": "2026-Q3",
@@ -5461,374 +5779,15 @@
      196970000.0
     ]
    }
-  },
-  {
-   "stock_id": "4909",
-   "period": "2024-Q2",
-   "detected_at": "2026-12-10T13:16:59",
-   "fields": {
-    "revenue": [
-     583679000.0,
-     605295000.0
-    ],
-    "gross_profit": [
-     241828000.0,
-     230073000.0
-    ],
-    "operating_income": [
-     203696000.0,
-     187138000.0
-    ]
-   }
-  },
-  {
-   "stock_id": "2204",
-   "period": "2024-Q3",
-   "detected_at": "2026-12-10T13:16:47",
-   "fields": {
-    "operating_income": [
-     280805000.0,
-     273617000.0
-    ]
-   }
-  },
-  {
-   "stock_id": "7722",
-   "period": "2023-Q4",
-   "detected_at": "2026-12-10T13:16:39",
-   "fields": {
-    "net_income": [
-     481608000.0,
-     248929000.0
-    ]
-   }
-  },
-  {
-   "stock_id": "3518",
-   "period": "2024-Q3",
-   "detected_at": "2026-12-10T13:15:35",
-   "fields": {
-    "revenue": [
-     91366000.0,
-     93126000.0
-    ],
-    "gross_profit": [
-     26382000.0,
-     12319000.0
-    ],
-    "operating_income": [
-     -34855000.0,
-     -57019000.0
-    ]
-   }
-  },
-  {
-   "stock_id": "2392",
-   "period": "2026-Q3",
-   "detected_at": "2026-12-10T13:13:48",
-   "fields": {
-    "source": "拒絕寫入",
-    "reason": "新抓到的數字和官方公告不一致，資料庫原本的數字和官方一致，保留原本的",
-    "revenue": [
-     55723646,
-     49597275.0
-    ]
-   }
-  },
-  {
-   "stock_id": "3587",
-   "period": "2026-Q3",
-   "detected_at": "2026-12-10T13:13:34",
-   "fields": {
-    "source": "拒絕寫入",
-    "reason": "新抓到的數字和官方公告不一致，資料庫原本的數字和官方一致，保留原本的",
-    "revenue": [
-     4130855,
-     3045205.0
-    ]
-   }
-  },
-  {
-   "stock_id": "6588",
-   "period": "2024-Q3",
-   "detected_at": "2026-12-10T13:12:45",
-   "fields": {
-    "net_income": [
-     -70172000.0,
-     -19953000.0
-    ]
-   }
-  },
-  {
-   "stock_id": "6670",
-   "period": "2018-Q3",
-   "detected_at": "2026-12-10T12:08:39",
-   "fields": {
-    "revenue": [
-     3709135000.0,
-     3506365000.0
-    ],
-    "gross_profit": [
-     1020483000.0,
-     946542000.0
-    ],
-    "operating_income": [
-     638546000.0,
-     604743000.0
-    ]
-   }
-  },
-  {
-   "stock_id": "3685",
-   "period": "2018-Q2",
-   "detected_at": "2026-12-10T12:08:34",
-   "fields": {
-    "revenue": [
-     352688000.0,
-     237978000.0
-    ],
-    "gross_profit": [
-     68777000.0,
-     51190000.0
-    ],
-    "operating_income": [
-     19486000.0,
-     17675000.0
-    ]
-   }
-  },
-  {
-   "stock_id": "7714",
-   "period": "2023-Q4",
-   "detected_at": "2026-12-10T12:07:40",
-   "fields": {
-    "net_income": [
-     92124000.0,
-     48692000.0
-    ]
-   }
-  },
-  {
-   "stock_id": "1808",
-   "period": "2018-Q3",
-   "detected_at": "2026-12-10T12:06:51",
-   "fields": {
-    "revenue": [
-     3431159000.0,
-     3190059000.0
-    ],
-    "gross_profit": [
-     714465000.0,
-     730869000.0
-    ],
-    "operating_income": [
-     534287000.0,
-     557454000.0
-    ],
-    "net_income": [
-     1998099000.0,
-     455204000.0
-    ]
-   }
-  },
-  {
-   "stock_id": "5515",
-   "period": "2020-Q3",
-   "detected_at": "2026-12-09T09:09:07",
-   "fields": {
-    "revenue": [
-     1404258000.0,
-     1787677000.0
-    ],
-    "gross_profit": [
-     98952000.0,
-     135353000.0
-    ],
-    "operating_income": [
-     53889000.0,
-     76056000.0
-    ]
-   }
-  },
-  {
-   "stock_id": "8390",
-   "period": "2021-Q3",
-   "detected_at": "2026-12-09T09:07:05",
-   "fields": {
-    "revenue": [
-     518014000.0,
-     791336000.0
-    ],
-    "gross_profit": [
-     163483000.0,
-     158313000.0
-    ],
-    "operating_income": [
-     127871000.0,
-     110889000.0
-    ]
-   }
-  },
-  {
-   "stock_id": "6291",
-   "period": "2021-Q3",
-   "detected_at": "2026-12-09T09:03:59",
-   "fields": {
-    "revenue": [
-     507280000.0,
-     231902000.0
-    ],
-    "gross_profit": [
-     79582000.0,
-     38963000.0
-    ],
-    "operating_income": [
-     -10200000.0,
-     2689000.0
-    ]
-   }
-  },
-  {
-   "stock_id": "6291",
-   "period": "2024-Q3",
-   "detected_at": "2026-12-09T09:03:59",
-   "fields": {
-    "revenue": [
-     576026000.0,
-     451337000.0
-    ],
-    "gross_profit": [
-     157823000.0,
-     140150000.0
-    ],
-    "operating_income": [
-     18524000.0,
-     51063000.0
-    ]
-   }
-  },
-  {
-   "stock_id": "4540",
-   "period": "2019-Q3",
-   "detected_at": "2026-12-09T09:02:16",
-   "fields": {
-    "net_income": [
-     -24581000.0,
-     -27177000.0
-    ]
-   }
-  },
-  {
-   "stock_id": "4743",
-   "period": "2017-Q2",
-   "detected_at": "2026-12-09T08:08:39",
-   "fields": {
-    "net_income": [
-     -78780000.0,
-     -38104000.0
-    ]
-   }
-  },
-  {
-   "stock_id": "2915",
-   "period": "2026-Q3",
-   "detected_at": "2026-12-09T08:08:09",
-   "fields": {
-    "source": "拒絕寫入",
-    "reason": "新抓到的數字和官方公告不一致，資料庫原本的數字和官方一致，保留原本的",
-    "revenue": [
-     1261928,
-     1010658.0
-    ]
-   }
-  },
-  {
-   "stock_id": "4551",
-   "period": "2020-Q2",
-   "detected_at": "2026-12-09T08:07:58",
-   "fields": {
-    "revenue": [
-     2046467000.0,
-     1463708000.0
-    ],
-    "gross_profit": [
-     498213000.0,
-     363954000.0
-    ],
-    "operating_income": [
-     250353000.0,
-     157278000.0
-    ]
-   }
-  },
-  {
-   "stock_id": "8926",
-   "period": "2024-Q2",
-   "detected_at": "2026-12-09T08:07:15",
-   "fields": {
-    "revenue": [
-     2382796000.0,
-     2395680000.0
-    ],
-    "gross_profit": [
-     167245000.0,
-     164309000.0
-    ],
-    "operating_income": [
-     68926000.0,
-     64997000.0
-    ]
-   }
-  },
-  {
-   "stock_id": "6282",
-   "period": "2023-Q3",
-   "detected_at": "2026-12-09T08:04:31",
-   "fields": {
-    "revenue": [
-     9531201000.0,
-     9783654000.0
-    ],
-    "gross_profit": [
-     2067854000.0,
-     2167693000.0
-    ],
-    "operating_income": [
-     114917000.0,
-     210927000.0
-    ]
-   }
-  },
-  {
-   "stock_id": "6282",
-   "period": "2024-Q3",
-   "detected_at": "2026-12-09T08:04:31",
-   "fields": {
-    "operating_income": [
-     -85106000.0,
-     -88787000.0
-    ]
-   }
-  },
-  {
-   "stock_id": "5439",
-   "period": "2024-Q4",
-   "detected_at": "2026-12-09T08:04:00",
-   "fields": {
-    "net_income": [
-     326769000.0,
-     94589000.0
-    ]
-   }
   }
  ],
  "detect": {
-  "at": "2026-12-15T16:36:51",
+  "at": "2026-12-15T18:38:56",
   "endpoints_ok": 12,
   "endpoints": 12,
   "stocks": 1988,
   "new": 0,
-  "corrected": 1,
+  "corrected": 0,
   "mismatch": 0
  },
  "endpoints": [
