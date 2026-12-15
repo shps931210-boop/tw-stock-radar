@@ -353,6 +353,12 @@ def build(demo: bool = False) -> dict:
         print(f"cash_profit 略過：{e}")
         cash = {}
     sector_info = sector_pick.apply(rows, issued=issued, cp=cash)
+    from . import agg_r2   # 2026-12-15 積極型一半原本名單＋一半 R2（使用者同意）
+    try:
+        r2_sig, r2_ids = agg_r2.r2_list()
+        sector_info["aggressive_r2"] = agg_r2.apply(rows, r2_ids, r2_sig)
+    except Exception as e:
+        print(f"agg_r2 略過：{e}")
     with db.connect(dbname) as con:
         fm_done = {k for (k,) in con.execute("SELECT key FROM fetch_log WHERE source='fm_financials' AND ok=1")} if not demo else None
         try:
