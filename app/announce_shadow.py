@@ -69,19 +69,41 @@ def _exit_index(dates: list[str], rule: str, i_sig: int) -> int | None:
     return j if j is not None and j < len(dates) else None
 
 
+MIN_REV_COVERAGE = 0.95   # 2026-12-15：12/11 第一次封存時 11 月營收還沒抓齊，名單和完整資料算的差很多；營收資料要夠齊才封存
+
+
+def rev_coverage(rev: pd.DataFrame, ym: str) -> float:
+    """這個月有營收的股票數 ÷ 上個月有營收的股票數（只算上個月有資料的股票）。"""
+    if rev is None or not len(rev):
+        return 0.0
+    prev = str(pd.Period(ym, "M") - 1)
+    a = set(rev.loc[rev["ym"].astype(str) == prev, "stock_id"])
+    b = set(rev.loc[rev["ym"].astype(str) == ym, "stock_id"])
+    return len(a & b) / len(a) if a else 0.0
+
+
 def seal(D: dict, due: dict, out: Path = DIR) -> list[str]:
     dates, i = D["dates"], len(D["dates"]) - 1
     sig = dates[i]
     f = out / f"{sig}.json"
     if f.exists():
         return []
+    due = dict(due)
+    if "R2" in due:
+        cov = rev_coverage(D.get("rev"), due["R2"])
+        if cov < MIN_REV_COVERAGE:
+            print(f"R2 暫不封存：{due['R2']} 營收只有上個月的 {cov:.0%}（需要 {MIN_REV_COVERAGE:.0%}），等下一次完整更新")
+            due.pop("R2")
+            if not due:
+                return []
     rec = {"schema_version": 1, "signal_date": sig, "generated_at": config.now().isoformat(timespec="seconds"),
            "status": "shadow", "prereg": "docs/prereg_announce_1120.md", "study": "history/backtest/announce.json",
            "trade": "訊號日收盤後封存，隔一個交易日開盤買，等權 10 檔；R2 持有到下個月訊號日的隔天開盤，Q1、G2、E1 持有 20 個交易日；扣成本＋滑價 0.2%",
            "rules": {}}
     if "R2" in due:
         P = A.monthly_picks(D, A.surge_table(D["rev"]), pd.Period(due["R2"], "M"), i)
-        rec["rules"]["R2"] = {"name": RULES["R2"], "ym": due["R2"], "picks": P["R2"], "universe": P["universe"]}
+        rec["rules"]["R2"] = {"name": RULES["R2"], "ym": due["R2"], "picks": P["R2"], "universe": P["universe"],
+                              "rev_coverage": round(rev_coverage(D["rev"], due["R2"]), 3)}
         P3 = R3.picks(D, pd.Period(due["R2"], "M"), i)
         for k in R3.NAMES:
             rec["rules"][k] = {"name": RULES[k], "ym": due["R2"], "picks": P3[k], "universe": P3["universe"]}
