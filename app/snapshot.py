@@ -352,7 +352,12 @@ def build(demo: bool = False) -> dict:
     except Exception as e:
         print(f"cash_profit 略過：{e}")
         cash = {}
-    sector_info = sector_pick.apply(rows, issued=issued, cp=cash)
+    try:   # 2026-12-15 穩健型產業內加入季報獲利驚喜（使用者同意）
+        sue = sector_pick.sue_latest(dbname)
+    except Exception as e:
+        print(f"sue_latest 略過：{e}")
+        sue = {}
+    sector_info = sector_pick.apply(rows, issued=issued, cp=cash, sue=sue)
     from . import agg_r2   # 2026-12-15 積極型一半原本名單＋一半 R2（使用者同意）
     try:
         r2_sig, r2_ids = agg_r2.r2_list()
