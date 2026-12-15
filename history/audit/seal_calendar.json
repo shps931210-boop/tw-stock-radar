@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T13:40:21",
+ "generated_at": "2026-12-15T16:50:44",
  "summary": {
   "first": "2026-10-16",
-  "last_data": "2026-12-14",
+  "last_data": "2026-12-15",
   "today": "2026-12-15",
-  "expected": 40,
-  "sealed": 35,
-  "on_time": 34,
+  "expected": 41,
+  "sealed": 36,
+  "on_time": 35,
   "missing": [
    "2026-11-09",
    "2026-11-10",
@@ -23,7 +23,7 @@
    "2026-11-13"
   ],
   "unexplained": [],
-  "picks": 35,
+  "picks": 36,
   "pre_open": 9,
   "pre_open_on_time": 9,
   "pre_open_note": "盤前版＝盤前情報：開盤前依隔夜國際市場與收盤後公告更新風險標示，AI 分數沿用前一天收盤後封存的正式預測（還沒有驗證過的事件模型不改分數）。正式前瞻預測是收盤後封存、隔天開盤前就已存在的那一份。",
@@ -38,26 +38,26 @@
    }
   ],
   "matured": {
-   "5": 29,
-   "20": 14,
+   "5": 30,
+   "20": 15,
    "60": 0
   },
   "scorecard": {
-   "generated_at": "2026-12-15T07:42:01",
-   "days": 35,
-   "last": "2026-12-14",
+   "generated_at": "2026-12-15T16:46:31",
+   "days": 36,
+   "last": "2026-12-15",
    "matured": {
-    "5": 28,
+    "5": 29,
     "20": 14,
     "60": 0
    }
   },
   "next_due": {
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "horizon": "20"
   },
   "matured_on_time": {
-   "5": 28,
+   "5": 29,
    "20": 14,
    "60": 0
   },
@@ -631,7 +631,7 @@
     },
     "20": {
      "due": "2026-12-15",
-     "matured": false
+     "matured": true
     },
     "60": {
      "due": "2027-02-17",
@@ -1050,7 +1050,7 @@
    "maturity": {
     "5": {
      "due": "2026-12-15",
-     "matured": false
+     "matured": true
     },
     "20": {
      "due": "2027-01-06",
@@ -1206,10 +1206,15 @@
    "date": "2026-12-15",
    "trading": true,
    "entry": "2026-12-16",
-   "picks": false,
+   "picks": true,
    "pre_open": false,
-   "sealed": false,
-   "reason": "今天的收盤資料還沒更新（完整更新後才會封存）",
+   "sealed": true,
+   "generated_at": "2026-12-15T16:45:46",
+   "on_time": true,
+   "model_version": "2026-12-15-ec6958673c",
+   "n": 763,
+   "status": "experimental",
+   "data_ok": true,
    "maturity": {
     "5": {
      "due": "2026-12-23",
