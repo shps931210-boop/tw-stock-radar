@@ -135,3 +135,20 @@ class Mix(unittest.TestCase):
         self.assertEqual(by["0012"]["ai"]["rec"]["balanced"]["mix_from"], "stable")
         top = sorted(got, key=lambda s: by[s]["ai"]["rec"]["balanced"]["rank"])
         self.assertEqual([by[s]["ai"]["rec"]["balanced"]["rank"] for s in top], list(range(1, len(top) + 1)))
+
+
+class Sue(unittest.TestCase):
+    def test_order_three_way(self):
+        got = SP._order(["a", "b", "c"], {"a": 0.0, "b": 0.0, "c": 0.0}, {"c": 5.0, "a": -5.0})
+        self.assertEqual(sorted(got), ["a", "b", "c"])
+        self.assertLess(got.index("c"), 2)
+        self.assertEqual(SP._order(["a", "b", "c"], {"a": 1.0, "b": 0.0, "c": 0.0}, {}), SP._order(["a", "b", "c"], {"a": 1.0, "b": 0.0, "c": 0.0}))
+
+    def test_sue_changes_stable_only(self):
+        R = Sector().rows()
+        cp = {r["stock_id"]: 0.0 for r in R}
+        sue = {"0013": 9.0}
+        base = SP.weights(R, "stable", cp=cp)
+        w = SP.weights(R, "stable", cp=cp, sue=sue)
+        self.assertNotIn("0013", base)
+        self.assertIn("0013", w)
