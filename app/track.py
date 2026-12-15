@@ -171,8 +171,10 @@ def eligible(s: dict, mode: str) -> bool:
     """正式推薦資格（V13 再加一道保險）：要有推薦名次、資格是 normal／capped、流動性不是 E／F／未知、資料完整、不是處置股。
     不合格的股票只留在研究用的原始排名，正式名單不足 TOP_N 檔就照實際數量，不拿不合格的補。"""
     rec = ((s.get("ai") or {}).get("rec") or {}).get(mode) or {}
+    # 2026-12-16 只因營收驚喜（R2）入選的股票不用 AI 因子，因子不齊不影響它；流動性、處置股照樣檢查
+    complete_ok = s.get("complete", True) is not False or rec.get("mix_from") == "r2"
     return (bool(rec.get("rank")) and rec.get("recommendation_eligibility") in ("normal", "capped")
-            and s.get("liquidity_grade") not in ("E", "F", "?") and s.get("complete", True) is not False and not s.get("disposition"))
+            and s.get("liquidity_grade") not in ("E", "F", "?") and complete_ok and not s.get("disposition"))
 
 
 def _rec_picks(snap: dict) -> dict:
@@ -184,7 +186,10 @@ def _rec_picks(snap: dict) -> dict:
         rec_picks[mode] = [{"stock_id": s["stock_id"], "name": s["name"], "rank": s["ai"]["rec"][mode]["rank"], "raw_rank": s["ai"]["modes"][mode]["rank"],
                             "score": s["ai"]["modes"][mode]["score"], "liq": s.get("liquidity_grade"), "close": s.get("close"), "industry": s.get("industry"),
                             "factors": {f: s.get(f"score_{f}") for f in FACTORS},
-                            "rec": s["ai"]["rec"][mode]["recommendation_eligibility"]} for s in ranked]
+                            "rec": s["ai"]["rec"][mode]["recommendation_eligibility"],
+                            # 2026-12-16 有權重的名單（穩健／均衡依產業權重、積極一半 R2）記下實際建議權重，到期對帳才能照權重算
+                            **({"weight": s["ai"]["rec"][mode]["weight"]} if s["ai"]["rec"][mode].get("weight") is not None else {}),
+                            **({"mix_from": s["ai"]["rec"][mode]["mix_from"]} if s["ai"]["rec"][mode].get("mix_from") else {})} for s in ranked]
     return rec_picks
 
 

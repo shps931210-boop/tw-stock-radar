@@ -36,9 +36,11 @@ def apply(rows: list[dict], r2: list[str], sig: str | None = None) -> dict:
     rec = lambda s: ((by[s].get("ai") or {}).get("rec") or {}).get(MODE) or {}
     top = sorted((s for s in by if (rec(s).get("rank") or 10 ** 9) <= N and rec(s).get("recommendation_eligibility") == "normal"),
                  key=lambda s: rec(s)["rank"])[:N]
-    r2 = [s for s in r2 if s in by and not by[s].get("disposition")]
+    # 2026-12-16 和正式名單同一道流動性關卡：E／F／不明不放進建議（買不到或買了賣不掉）
+    thin = [s for s in r2 if s in by and by[s].get("liquidity_grade") in ("E", "F", "?")]
+    r2 = [s for s in r2 if s in by and not by[s].get("disposition") and s not in thin]
     if not top or not r2:
-        return {"used": False, "signal_date": sig, "r2": r2}
+        return {"used": False, "signal_date": sig, "r2": r2, "thin_dropped": thin}
     w = {}
     for s in top:
         w[s] = w.get(s, 0) + HALF / len(top)
@@ -54,4 +56,4 @@ def apply(rows: list[dict], r2: list[str], sig: str | None = None) -> dict:
     for i, s in enumerate(rest, len(head) + 1):
         by[s]["ai"]["rec"][MODE]["rank"] = i
     return {"used": True, "signal_date": sig, "rule": "積極型：一半原本名單、一半營收驚喜名單 R2（docs/result_aggr2_1215.md）",
-            "weights": {s: round(w[s] * 100, 1) for s in head}, "source": src}
+            "weights": {s: round(w[s] * 100, 1) for s in head}, "source": src, "thin_dropped": thin}

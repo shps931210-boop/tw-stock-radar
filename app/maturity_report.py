@@ -172,13 +172,38 @@ def build_one(D: dict, sig: str, h: str, pred: Path = PRED, picks: Path = PICKS)
                 continue
             ext = {c["stock_id"]: {"rank": c.get("rank"), "score": c.get("score")} for c in rows}
             out["official"]["modes"][m] = {"name": label, **_cohort(D, [c["stock_id"] for c in rows], entry, exit_, b, names, ext)}
+        # 2b. 照實際建議權重（2026-12-16 起名單有權重才有）：全部有權重的股票、照權重平均。前 10 名等權仍保留在上面，舊批次可以比較。
+        wm = {}
+        for m, label in MODES.items():
+            wr = [c for c in (lists.get(m) or []) if c.get("weight")]
+            if wr:
+                wm[m] = {"name": label, **_wcohort(D, wr, entry, exit_, b, names)}
+        if wm:
+            out["official_weighted"] = {k: out["official"][k] for k in ("file", "generated_at", "on_time", "eligible", "excluded_why")}
+            out["official_weighted"]["modes"] = wm
     return out
+
+
+def _wcohort(D: dict, rows: list[dict], entry: str, exit_: str, bench: float | None, names: dict) -> dict:
+    """照建議權重的組合報酬：買不到的股票權重拿掉、其餘按比例放大（和等權版一樣不把買不到的算進來）。"""
+    ext = {c["stock_id"]: {"rank": c.get("rank"), "score": c.get("score"), "weight": c["weight"]} for c in rows}
+    c = _cohort(D, [x["stock_id"] for x in rows], entry, exit_, bench, names, ext)
+    ok = [x for x in c["stocks"] if x["net"] is not None]
+    tw = sum(x["weight"] for x in ok)
+    if tw > 0:
+        c["mean_net"] = round(sum(x["net"] * x["weight"] for x in ok) / tw, 2)
+        exs = [x for x in ok if x["excess"] is not None]
+        tx = sum(x["weight"] for x in exs)
+        c["mean_excess"] = round(sum(x["excess"] * x["weight"] for x in exs) / tx, 2) if tx > 0 else None
+    c["weighted"] = True
+    c["weight_filled"] = round(tw, 1)
+    return c
 
 
 def gate(r: dict) -> dict:
     """到期檔原檔不改；讀進來後依資格把不合格部分的統計清空（列表保留供查核）。舊檔沒有 eligible 欄位時用 on_time 判斷。"""
     r = json.loads(json.dumps(r))
-    for k, sub in (("shadow", "models"), ("official", "modes"), ("academic", "lists")):
+    for k, sub in (("shadow", "models"), ("official", "modes"), ("official_weighted", "modes"), ("academic", "lists")):
         part = r.get(k)
         if not part:
             continue
