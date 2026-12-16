@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-15T21:02:10",
+ "generated_at": "2026-12-16T10:20:16",
  "summary": {
   "first": "2026-10-16",
   "last_data": "2026-12-15",
-  "today": "2026-12-15",
+  "today": "2026-12-16",
   "expected": 41,
   "sealed": 36,
   "on_time": 35,
@@ -24,8 +24,8 @@
   ],
   "unexplained": [],
   "picks": 36,
-  "pre_open": 9,
-  "pre_open_on_time": 9,
+  "pre_open": 10,
+  "pre_open_on_time": 10,
   "pre_open_note": "盤前版＝盤前情報：開盤前依隔夜國際市場與收盤後公告更新風險標示，AI 分數沿用前一天收盤後封存的正式預測（還沒有驗證過的事件模型不改分數）。正式前瞻預測是收盤後封存、隔天開盤前就已存在的那一份。",
   "closed": [
    {
@@ -1207,7 +1207,10 @@
    "trading": true,
    "entry": "2026-12-16",
    "picks": true,
-   "pre_open": false,
+   "pre_open": true,
+   "pre_open_at": "2026-12-16T07:45:17",
+   "pre_open_on_time": true,
+   "pre_open_scores_changed": false,
    "sealed": true,
    "generated_at": "2026-12-15T16:45:46",
    "on_time": true,
@@ -1226,6 +1229,29 @@
     },
     "60": {
      "due": "2027-03-19",
+     "matured": false
+    }
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "trading": true,
+   "entry": "2026-12-17",
+   "picks": false,
+   "pre_open": false,
+   "sealed": false,
+   "reason": "今天的收盤資料還沒更新（完整更新後才會封存）",
+   "maturity": {
+    "5": {
+     "due": "2026-12-24",
+     "matured": false
+    },
+    "20": {
+     "due": "2027-01-15",
+     "matured": false
+    },
+    "60": {
+     "due": "2027-03-22",
      "matured": false
     }
    }
