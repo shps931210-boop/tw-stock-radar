@@ -1,19 +1,19 @@
 {
  "schema_version": 1,
  "date": "2026-12-16",
- "generated_at": "2026-12-16T15:23:06",
- "seconds": 20,
- "summary": "今天有 2 批預測到期（1509 筆股票結果，已寫入到期對帳與錯誤觀察）；新增的研究訓練標籤 0 筆（原因見 label_flow）。沒有重新訓練：今天行情不完整，不訓練：上櫃只有 0 檔（前一交易日 986 檔）",
+ "generated_at": "2026-12-17T05:49:20",
+ "seconds": 22,
+ "summary": "今天有 2 批預測到期（1509 筆股票結果，已寫入到期對帳與錯誤觀察）；新增的研究訓練標籤 0 筆（原因見 label_flow）。沒有重新訓練：沒有新到期的訓練標籤（訊號每 10 個交易日一個，標籤要等持有期結束才確定），沿用目前的候選模型",
  "data": {
-  "ok": false,
+  "ok": true,
   "prices": "2026-12-16",
-  "why": "上櫃只有 0 檔（前一交易日 986 檔）"
+  "why": null
  },
  "sealed": {
-  "today": false,
-  "on_time": null,
-  "model_version": null,
-  "n": null
+  "today": true,
+  "on_time": true,
+  "model_version": "2026-12-15-ec6958673c",
+  "n": 755
  },
  "matured_today": [
   {
@@ -31,16 +31,29 @@
  ],
  "matured_stocks_today": 1509,
  "live": {
-  "sealed_days": 36,
+  "sealed_days": 37,
   "matured": {
-   "5": 29,
-   "20": 14,
+   "5": 30,
+   "20": 15,
    "60": 0
   }
  },
  "candidate": {
   "retrained": false,
-  "reason": "今天行情不完整，不訓練：上櫃只有 0 檔（前一交易日 986 檔）"
+  "reason": "沒有新到期的訓練標籤（訊號每 10 個交易日一個，標籤要等持有期結束才確定），沿用目前的候選模型",
+  "new_signals": [],
+  "new_labels": {
+   "5": 0,
+   "20": 0,
+   "60": 0
+  },
+  "labeled_through": {
+   "5": "2026-11-27",
+   "20": "2026-11-13",
+   "60": "2026-09-11"
+  },
+  "panel_rows": 130449,
+  "panel_start": "2019-08-01"
  },
  "champion": {
   "id": "v21",
@@ -50,18 +63,18 @@
  "challenger": "2026-12-15-ec6958673c",
  "gate": {
   "status": "accumulating",
-  "label": "累積中（13／60 天）",
-  "days": 13,
+  "label": "累積中（14／60 天）",
+  "days": 14,
   "need": 60,
   "live": {
    "v21": {
-    "ic": -0.033,
-    "top_net": -10.88,
+    "ic": -0.0393,
+    "top_net": -10.52,
     "mdd": -9.5
    },
    "ens": {
-    "ic": 0.062,
-    "top_net": -10.79,
+    "ic": 0.0456,
+    "top_net": -10.26,
     "mdd": -12.7
    }
   },
@@ -70,19 +83,19 @@
    {
     "name": "到期的真實預測天數",
     "need": "≥ 60 天",
-    "value": "13 天",
+    "value": "14 天",
     "ok": false
    },
    {
     "name": "Rank IC 勝過 V21（Newey-West t）",
     "need": "t ≥ 2.24",
-    "value": "差 +0.095，t 7.39",
+    "value": "差 +0.085，t 4.99",
     "ok": true
    },
    {
     "name": "前 20 名扣成本超額報酬",
     "need": "> 0 且高於 V21",
-    "value": "-10.79%（V21 -10.88%）",
+    "value": "-10.26%（V21 -10.52%）",
     "ok": false
    },
    {
@@ -104,13 +117,30 @@
  "auto_promote": false,
  "model_drift": {
   "status": "accumulating",
-  "label": "樣本不足（14／20 天）",
+  "label": "樣本不足（15／20 天）",
   "recent_ic": null,
   "research_ic": 0.0269
  },
  "feature_drift": {
-  "status": "no_data",
-  "label": "今天沒有特徵快照"
+  "status": "warn",
+  "label": "2 項特徵缺漏或分布明顯改變",
+  "reference_days": 20,
+  "flagged": [
+   {
+    "feature": "ret_1m",
+    "missing": 0.0,
+    "missing_ref": 0.0,
+    "psi": 0.417,
+    "flag": true
+   },
+   {
+    "feature": "vol_ratio",
+    "missing": 0.0,
+    "missing_ref": 0.0,
+    "psi": 0.613,
+    "flag": true
+   }
+  ]
  },
  "feature_effect": {
   "dates": 11,
@@ -121,7 +151,7 @@
     "dates": 11,
     "live_ic": -0.4068,
     "t": -3.08,
-    "research_ic": null,
+    "research_ic": -0.071,
     "status": "樣本不足"
    },
    {
@@ -129,7 +159,7 @@
     "dates": 11,
     "live_ic": -0.4041,
     "t": -3.07,
-    "research_ic": null,
+    "research_ic": -0.0665,
     "status": "樣本不足"
    },
    {
@@ -137,7 +167,7 @@
     "dates": 11,
     "live_ic": -0.3788,
     "t": -2.81,
-    "research_ic": null,
+    "research_ic": -0.0045,
     "status": "樣本不足"
    },
    {
@@ -145,7 +175,7 @@
     "dates": 11,
     "live_ic": -0.252,
     "t": -2.97,
-    "research_ic": null,
+    "research_ic": -0.0088,
     "status": "樣本不足"
    },
    {
@@ -153,7 +183,7 @@
     "dates": 11,
     "live_ic": -0.252,
     "t": -2.97,
-    "research_ic": null,
+    "research_ic": -0.0088,
     "status": "樣本不足"
    },
    {
@@ -161,7 +191,7 @@
     "dates": 11,
     "live_ic": -0.252,
     "t": -2.97,
-    "research_ic": null,
+    "research_ic": -0.0088,
     "status": "樣本不足"
    },
    {
@@ -169,7 +199,7 @@
     "dates": 11,
     "live_ic": -0.1912,
     "t": -2.33,
-    "research_ic": null,
+    "research_ic": -0.0079,
     "status": "樣本不足"
    },
    {
@@ -177,7 +207,7 @@
     "dates": 11,
     "live_ic": -0.1281,
     "t": -3.48,
-    "research_ic": null,
+    "research_ic": 0.0099,
     "status": "樣本不足"
    },
    {
@@ -185,7 +215,7 @@
     "dates": 11,
     "live_ic": -0.1114,
     "t": -1.77,
-    "research_ic": null,
+    "research_ic": 0.0161,
     "status": "樣本不足"
    },
    {
@@ -193,7 +223,7 @@
     "dates": 11,
     "live_ic": -0.0909,
     "t": -1.45,
-    "research_ic": null,
+    "research_ic": 0.0165,
     "status": "樣本不足"
    },
    {
@@ -201,7 +231,7 @@
     "dates": 11,
     "live_ic": -0.0726,
     "t": -2.35,
-    "research_ic": null,
+    "research_ic": -0.0102,
     "status": "樣本不足"
    },
    {
@@ -209,7 +239,7 @@
     "dates": 11,
     "live_ic": -0.071,
     "t": -1.25,
-    "research_ic": null,
+    "research_ic": 0.019,
     "status": "樣本不足"
    },
    {
@@ -217,7 +247,7 @@
     "dates": 11,
     "live_ic": -0.0689,
     "t": -1.98,
-    "research_ic": null,
+    "research_ic": 0.0077,
     "status": "樣本不足"
    },
    {
@@ -225,7 +255,7 @@
     "dates": 11,
     "live_ic": -0.0534,
     "t": -4.22,
-    "research_ic": null,
+    "research_ic": 0.0055,
     "status": "樣本不足"
    },
    {
@@ -233,7 +263,7 @@
     "dates": 11,
     "live_ic": -0.0056,
     "t": -0.38,
-    "research_ic": null,
+    "research_ic": 0.0001,
     "status": "樣本不足"
    },
    {
@@ -241,7 +271,7 @@
     "dates": 11,
     "live_ic": 0.0232,
     "t": 1.22,
-    "research_ic": null,
+    "research_ic": 0.0139,
     "status": "樣本不足"
    },
    {
@@ -249,7 +279,7 @@
     "dates": 11,
     "live_ic": 0.0408,
     "t": 2.24,
-    "research_ic": null,
+    "research_ic": -0.019,
     "status": "樣本不足"
    },
    {
@@ -257,7 +287,7 @@
     "dates": 11,
     "live_ic": 0.0548,
     "t": 3.01,
-    "research_ic": null,
+    "research_ic": 0.0458,
     "status": "樣本不足"
    },
    {
@@ -265,7 +295,7 @@
     "dates": 11,
     "live_ic": 0.0619,
     "t": 1.8,
-    "research_ic": null,
+    "research_ic": -0.021,
     "status": "樣本不足"
    },
    {
@@ -273,7 +303,7 @@
     "dates": 11,
     "live_ic": 0.066,
     "t": 2.39,
-    "research_ic": null,
+    "research_ic": 0.0251,
     "status": "樣本不足"
    },
    {
@@ -281,7 +311,7 @@
     "dates": 11,
     "live_ic": 0.0783,
     "t": 3.31,
-    "research_ic": null,
+    "research_ic": 0.0019,
     "status": "樣本不足"
    },
    {
@@ -289,7 +319,7 @@
     "dates": 11,
     "live_ic": 0.0888,
     "t": 5.58,
-    "research_ic": null,
+    "research_ic": 0.005,
     "status": "樣本不足"
    },
    {
@@ -297,7 +327,7 @@
     "dates": 11,
     "live_ic": 0.0935,
     "t": 2.34,
-    "research_ic": null,
+    "research_ic": -0.006,
     "status": "樣本不足"
    },
    {
@@ -305,7 +335,7 @@
     "dates": 11,
     "live_ic": 0.1057,
     "t": 5.53,
-    "research_ic": null,
+    "research_ic": 0.0011,
     "status": "樣本不足"
    },
    {
@@ -313,7 +343,7 @@
     "dates": 11,
     "live_ic": 0.1134,
     "t": 3.28,
-    "research_ic": null,
+    "research_ic": -0.0035,
     "status": "樣本不足"
    },
    {
@@ -321,7 +351,7 @@
     "dates": 11,
     "live_ic": 0.1409,
     "t": 3.06,
-    "research_ic": null,
+    "research_ic": -0.029,
     "status": "樣本不足"
    },
    {
@@ -329,7 +359,7 @@
     "dates": 11,
     "live_ic": 0.1474,
     "t": 1.52,
-    "research_ic": null,
+    "research_ic": 0.0394,
     "status": "樣本不足"
    },
    {
@@ -337,7 +367,7 @@
     "dates": 11,
     "live_ic": 0.1847,
     "t": 3.46,
-    "research_ic": null,
+    "research_ic": 0.0269,
     "status": "樣本不足"
    },
    {
@@ -345,7 +375,7 @@
     "dates": 11,
     "live_ic": 0.2626,
     "t": 2.75,
-    "research_ic": null,
+    "research_ic": 0.049,
     "status": "樣本不足"
    },
    {
@@ -353,7 +383,7 @@
     "dates": 11,
     "live_ic": 0.2636,
     "t": 2.58,
-    "research_ic": null,
+    "research_ic": 0.0491,
     "status": "樣本不足"
    },
    {
@@ -361,7 +391,7 @@
     "dates": 11,
     "live_ic": 0.349,
     "t": 3.34,
-    "research_ic": null,
+    "research_ic": 0.0772,
     "status": "樣本不足"
    },
    {
@@ -369,7 +399,7 @@
     "dates": 11,
     "live_ic": 0.3692,
     "t": 3.54,
-    "research_ic": null,
+    "research_ic": 0.0558,
     "status": "樣本不足"
    }
   ],
@@ -695,27 +725,23 @@
   "note": "分組少於 30 筆的只供觀察；這裡只描述哪裡錯，原因要再用對照實驗驗證。"
  },
  "risks": [
-  "行情不完整：上櫃只有 0 檔（前一交易日 986 檔）",
-  "今天沒有封存預測"
+  "2 項特徵缺漏或分布明顯改變"
  ],
  "needs_human": true,
  "human_why": [
-  "行情不完整：上櫃只有 0 檔（前一交易日 986 檔）",
-  "今天沒有封存預測"
+  "2 項特徵缺漏或分布明顯改變"
  ],
  "steps": [
   "到期對帳：這次新增 0 份，今天累計 2 份"
  ],
- "skipped": [
-  "重新訓練"
- ],
+ "skipped": [],
  "limits": [
   "每天跑學習流程不代表每天變準；是否變好只看到期的真實預測與樣本外比賽",
   "20 日預測要 20 個交易日後才知道對錯，真實樣本累積很慢",
   "資料庫沒有法人、融資券等籌碼資料，也沒有歷史處置股、全額交割紀錄"
  ],
  "first_run_at": "2026-12-16T14:47:30",
- "runs": 2,
+ "runs": 3,
  "label_flow": {
   "batches": 2,
   "stocks": 1509,
@@ -747,9 +773,9 @@
    "unused_stocks": 1509,
    "note": "訓練標籤只來自研究訊號日；今天到期的批次如果不是研究訊號日，結果只進前瞻績效與錯誤觀察",
    "next_label": {
-    "signal_date": "2026-11-19",
-    "trading_days_left": 2,
-    "note": "研究訊號日 2026-11-19 的 20 日標籤再 2 個交易日到期，到期後才會新增訓練標籤"
+    "signal_date": "2026-11-27",
+    "trading_days_left": 8,
+    "note": "研究訊號日 2026-11-27 的 20 日標籤再 8 個交易日到期，到期後才會新增訓練標籤"
    }
   },
   "C_errors": {
@@ -759,7 +785,7 @@
   },
   "D_retrain": {
    "retrained": false,
-   "why": "今天行情不完整，不訓練：上櫃只有 0 檔（前一交易日 986 檔）"
+   "why": "沒有新到期的訓練標籤（訊號每 10 個交易日一個，標籤要等持有期結束才確定），沿用目前的候選模型"
   },
   "E_improved": {
    "proven": false,
@@ -1209,12 +1235,12 @@
     {
      "kind": "訓練候選模型",
      "done": false,
-     "evidence": "今天行情不完整，不訓練：上櫃只有 0 檔（前一交易日 986 檔）"
+     "evidence": "沒有新到期的訓練標籤（訊號每 10 個交易日一個，標籤要等持有期結束才確定），沿用目前的候選模型"
     },
     {
      "kind": "驗證候選模型改善",
      "done": false,
-     "evidence": "累積中（13／60 天）"
+     "evidence": "累積中（14／60 天）"
     }
    ],
    "supervised_learning": true,
@@ -1350,12 +1376,12 @@
     {
      "gate": "排序改善",
      "ok": true,
-     "value": "差 +0.095，t 7.39"
+     "value": "差 +0.085，t 4.99"
     },
     {
      "gate": "策略改善",
      "ok": false,
-     "value": "-10.79%（V21 -10.88%）"
+     "value": "-10.26%（V21 -10.52%）"
     },
     {
      "gate": "風險合理",
@@ -1365,7 +1391,7 @@
     {
      "gate": "前瞻驗證",
      "ok": false,
-     "value": "已到期的真實預測 13／60 天"
+     "value": "已到期的真實預測 14／60 天"
     }
    ],
    "recommend": false,
@@ -1399,7 +1425,7 @@
    },
    {
     "q": "新模型變好了嗎？",
-    "answer": "還不知道：同期到期的真實預測只有 13／60 天",
+    "answer": "還不知道：同期到期的真實預測只有 14／60 天",
     "evidence": "history/predictions/scorecard.json",
     "yes": null
    },
@@ -1418,8 +1444,8 @@
   ],
   "memory": {
    "prediction": {
-    "n": 36,
-    "last": "2026-12-15",
+    "n": 37,
+    "last": "2026-12-16",
     "path": "history/predictions/",
     "rule": "開盤前封存，不可覆寫"
    },
@@ -1483,13 +1509,13 @@
  "pipeline": [
   {
    "step": "資料品質檢查",
-   "status": "failed",
-   "why": "上櫃只有 0 檔（前一交易日 986 檔）"
+   "status": "success",
+   "why": null
   },
   {
    "step": "預測封存",
-   "status": "skipped",
-   "why": "今天沒有封存預測"
+   "status": "success",
+   "why": null
   },
   {
    "step": "成熟標籤對帳",
@@ -1509,7 +1535,7 @@
   {
    "step": "特徵漂移分析",
    "status": "success",
-   "why": "今天沒有特徵快照"
+   "why": "2 項特徵缺漏或分布明顯改變"
   },
   {
    "step": "研究任務更新",
@@ -1519,12 +1545,12 @@
   {
    "step": "候選模型訓練",
    "status": "skipped",
-   "why": "今天行情不完整，不訓練：上櫃只有 0 檔（前一交易日 986 檔）"
+   "why": "沒有新到期的訓練標籤（訊號每 10 個交易日一個，標籤要等持有期結束才確定），沿用目前的候選模型"
   },
   {
    "step": "模型競賽",
    "status": "success",
-   "why": "累積中（13／60 天）"
+   "why": "累積中（14／60 天）"
   },
   {
    "step": "晉升資格評估",
