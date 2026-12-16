@@ -58,8 +58,9 @@ def _r(x, n=2):
     return None if x is None else round(float(x), n)
 
 
-def basis(D: dict, ids: list[str], a: str, b: str, kind: str, tx: dict, path_days: list[str]) -> dict:
-    """kind = 'open'（a 開盤 → b 開盤）或 'close'（a 收盤 → b 收盤）。"""
+def basis(D: dict, ids: list[str], a: str, b: str, kind: str, tx: dict, path_days: list[str], weights: dict | None = None) -> dict:
+    """kind = 'open'（a 開盤 → b 開盤）或 'close'（a 收盤 → b 收盤）。
+    weights（2026-12-16）：給了就照建議權重算組合報酬與回撤（買不到的拿掉、其餘按比例放大）；命中率、重大虧損仍按檔數。"""
     nets = {}
     for sid in ids:
         p0, p1 = _px(D, sid, a, kind), _px(D, sid, b, kind)
@@ -78,21 +79,27 @@ def basis(D: dict, ids: list[str], a: str, b: str, kind: str, tx: dict, path_day
     if kind == "open":   # 證交所開盤指數不是可成交的開盤價：只當參考，不算相對加權超額（見模組說明）
         ref, etx = etx, None
     v = list(nets.values())
+    wv = None if not weights else np.array([float(weights.get(sid) or 0) for sid in nets])
+    if wv is not None and wv.sum() <= 0:
+        wv = None
+    avg = (lambda xs: float(np.average(xs, weights=wv))) if wv is not None else (lambda xs: float(np.mean(xs)))
     # 持有期間等權組合（每檔從起點價格算）的每日收盤淨值 → 最大回撤
     mdd = None
     if nets and path_days:
         curve = []
         for d in path_days:
-            xs = [(_px(D, sid, d, "close") or np.nan) / _px(D, sid, a, kind) for sid in nets]
-            xs = [x for x in xs if not np.isnan(x)]
-            if xs:
-                curve.append(np.mean(xs))
+            xs = np.array([(_px(D, sid, d, "close") or np.nan) / _px(D, sid, a, kind) for sid in nets])
+            keep = ~np.isnan(xs)
+            if keep.any():
+                ww = None if wv is None else wv[keep]
+                curve.append(float(np.average(xs[keep], weights=ww)) if ww is not None and ww.sum() > 0 else float(np.mean(xs[keep])))
         if curve:
             c = np.array([1.0] + curve)
             mdd = float((c / np.maximum.accumulate(c) - 1).min() * 100)
-    return {"net": _r(np.mean(v)) if v else None, "n": len(v), "e0050": _r(e50), "taiex": _r(etx),
-            "ex_0050": _r(np.mean(v) - e50) if v and e50 is not None else None,
-            "ex_taiex": _r(np.mean(v) - etx) if v and etx is not None else None,
+    return {"net": _r(avg(v)) if v else None, "n": len(v), "e0050": _r(e50), "taiex": _r(etx),
+            "ex_0050": _r(avg(v) - e50) if v and e50 is not None else None,
+            "ex_taiex": _r(avg(v) - etx) if v and etx is not None else None,
+            **({"weighted": True} if wv is not None else {}),
             "up_hit": _r(np.mean([x > 0 for x in v]) * 100, 1) if v else None,
             "beat_0050_hit": _r(np.mean([x > e50 for x in v]) * 100, 1) if v and e50 is not None else None,
             "beat_taiex_hit": _r(np.mean([x > etx for x in v]) * 100, 1) if v and etx is not None else None,
@@ -120,6 +127,12 @@ def batch(D: dict, r: dict, tx: dict) -> dict | None:
         ids = [s["id"] for s in c["stocks"]]
         out["modes"][m] = {"name": MODES.get(m, m), "open": basis(D, ids, entry, exit_, "open", tx, hold_oo),
                            "close": basis(D, ids, sig, last, "close", tx, hold_cc)}
+    wo = (mr.gate(r).get("official_weighted") or {}).get("modes") or {}
+    for m, c in wo.items():   # 照實際建議權重（2026-12-16 起的名單才有）
+        w = {s["id"]: s.get("weight") for s in c["stocks"]}
+        ids = list(w)
+        out["modes"].setdefault(m, {"name": MODES.get(m, m)})["weighted"] = {
+            "open": basis(D, ids, entry, exit_, "open", tx, hold_oo, w), "close": basis(D, ids, sig, last, "close", tx, hold_cc, w)}
     return out
 
 
@@ -127,13 +140,17 @@ def aggregate(batches: list[dict]) -> dict:
     agg = {}
     for m in MODES:
         for k in ("open", "close"):
-            rows = [b["modes"][m][k] for b in batches if b["eligible"] and m in b["modes"]]
+            rows = [b["modes"][m][k] for b in batches if b["eligible"] and k in b["modes"].get(m, {})]
             def avg(key):
                 v = [x[key] for x in rows if x.get(key) is not None]
                 return _r(np.mean(v)) if v else None
             agg.setdefault(m, {})[k] = {"batches": len(rows), **{key: avg(key) for key in
                                         ("net", "e0050", "taiex", "ex_0050", "ex_taiex", "up_hit", "beat_0050_hit", "beat_taiex_hit", "mdd", "big_loss_pct")},
                                         "taiex_batches": sum(1 for x in rows if x.get("taiex") is not None)}
+        wrows = [b["modes"][m]["weighted"]["open"] for b in batches if b["eligible"] and "weighted" in b["modes"].get(m, {})]
+        if wrows:
+            agg.setdefault(m, {})["weighted_open"] = {"batches": len(wrows), **{key: _r(np.mean([x[key] for x in wrows if x.get(key) is not None]))
+                                                      for key in ("net", "e0050", "ex_0050", "mdd")}}
     return agg
 
 

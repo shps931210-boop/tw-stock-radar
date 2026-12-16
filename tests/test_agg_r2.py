@@ -29,6 +29,19 @@ class AggR2(unittest.TestCase):
         self.assertEqual(by["R0"]["ai"]["rec"]["aggressive"]["mix_from"], "r2")
         self.assertEqual(by["A10"]["ai"]["rec"]["aggressive"]["rank"], len(w) + 1)
 
+    def test_thin_r2_dropped_and_r2_only_skips_factor_check(self):
+        from app import track
+        R = rows()
+        R.append({"stock_id": "R2", "ai": {"rec": {}}, "liquidity_grade": "E"})
+        by = {r["stock_id"]: r for r in R}
+        by["R0"].update(liquidity_grade="C", complete=False, is_common=True)
+        info = AR.apply(R, ["R0", "R2"], "2026-12-11")
+        self.assertNotIn("R2", info["weights"])          # E 級流動性不放
+        self.assertEqual(info["thin_dropped"], ["R2"])
+        self.assertTrue(track.eligible(by["R0"], "aggressive"))   # 只靠 R2 入選：AI 因子不齊不影響
+        by["A0"].update(liquidity_grade="C", complete=False)
+        self.assertFalse(track.eligible(by["A0"], "aggressive"))  # AI 名單的股票仍要因子齊全
+
     def test_stale_or_missing_r2(self):
         with tempfile.TemporaryDirectory() as t:
             p = Path(t) / "c.json"
