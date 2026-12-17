@@ -56,6 +56,18 @@ class Calendar(unittest.TestCase):
         self.assertIn("2026-10-27", c["summary"]["missing"])  # 有行情但沒封存
 
 
+    def test_same_day_not_yet_sealed_is_pending_not_missing(self):
+        """2026-12-16：當天資料剛進來、封存還在等資料完整，不算缺漏（隔天開盤前封存都算準時）；過了那天沒封存才算。"""
+        days = ["2026-10-16", "2026-10-19", "2026-10-20", "2026-10-21", "2026-10-22", "2026-10-27"]
+        c = seal_calendar.build(today=date(2026, 10, 27), data_days=days, **self.kw)
+        S, D = c["summary"], {d["date"]: d for d in c["days"]}
+        self.assertTrue(D["2026-10-27"]["pending"])
+        self.assertNotIn("2026-10-27", S["missing"])
+        self.assertNotIn("2026-10-27", S["unexplained"])
+        self.assertEqual(S["expected"], 5)
+        c = seal_calendar.build(today=date(2026, 10, 28), data_days=days, **self.kw)
+        self.assertIn("2026-10-27", c["summary"]["unexplained"])
+
     def test_outage_is_still_missing_but_explained(self):
         """2026-11-19：自己系統停擺（帳號停權）造成的缺漏照樣算缺漏、不補做，但寫明原因，整合測試只擋沒有原因的。"""
         (Path(self.t.name) / "out.json").write_text(json.dumps({"2026-10-20": "帳號停權"}))

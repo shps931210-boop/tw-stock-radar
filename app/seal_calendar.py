@@ -96,6 +96,8 @@ def build(today: date | None = None, data_days: list[str] | None = None, pred: P
                          data_ok=(rec.get("data_complete") or {}).get("ok"))
             elif s > last_data:
                 r.update(sealed=False, reason="今天的收盤資料還沒更新（完整更新後才會封存）" if s == today.isoformat() else "資料還沒更新到這一天")
+            elif s == today.isoformat():   # 2026-12-16：當天資料剛進來、還沒達到完整門檻，封存要到隔天開盤前才算遲到
+                r.update(sealed=False, pending=True, reason="今天的收盤資料還在補齊（完整後才封存，隔天開盤前都算準時）")
             else:
                 r.update(sealed=False, reason="缺漏：這個交易日沒有封存的預測，不會事後補做" + (f"（{O[s]}）" if s in O else ""),
                          outage=s in O)
@@ -106,7 +108,7 @@ def build(today: date | None = None, data_days: list[str] | None = None, pred: P
             r["maturity"] = mat
             rows.append(r)
         d += timedelta(days=1)
-    tr = [r for r in rows if r["trading"] and r["date"] <= last_data]
+    tr = [r for r in rows if r["trading"] and r["date"] <= last_data and not r.get("pending")]
     nxt = sorted((m["due"], h) for r in rows if r.get("sealed") for h, m in r["maturity"].items() if not m["matured"])
     summary = {
         "first": first.isoformat(), "last_data": last_data, "today": today.isoformat(),
