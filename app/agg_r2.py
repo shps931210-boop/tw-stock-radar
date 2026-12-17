@@ -2,6 +2,7 @@
 
 - 原本名單＝積極型推薦前 10 名（AS30 排序、高波動剔除、同產業最多 2 檔之後），各 5%。
 - R2 名單＝history/predictions/announce/current.json（最近一次營收公告後的 R2 10 檔），各 5%；兩邊都有的相加。
+  2026-12-17 起改用同一檔的 s13（單月與近三個月營收驚喜都 > 0＋公告期強勢，docs/result_aggs13_1217.md，使用者選「改」）。
 - 推薦名次依合併後比重排序；原始分數與名次（ai.modes）不動。R2 名單超過 45 天沒更新就不用（只用原本名單）。
 - 研究是月底訊號日重算 R2；上線用每月 11 日起的 R2 名單（R2 本來的時間點），這是已知差異。
 """
@@ -28,6 +29,8 @@ def r2_list(path: Path = CURRENT, today: str | None = None) -> tuple[str | None,
     today = today or config.today().isoformat()
     if not sig or (date.fromisoformat(today) - date.fromisoformat(sig)).days > MAX_AGE:
         return sig, []
+    if d.get("s13") is not None:   # 2026-12-17 使用者選「改」：改用 S13（單月＋近三個月營收驚喜），舊檔沒有 s13 才用 R2
+        return sig, [str(x) for x in d["s13"]][:N]
     return sig, [str(p["stock_id"]) for p in d.get("picks") or []][:N]
 
 

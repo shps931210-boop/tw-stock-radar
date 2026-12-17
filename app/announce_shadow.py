@@ -167,6 +167,7 @@ def current(D: dict, out: Path = DIR) -> dict | None:
     ym = pd.Period(dates[i][:7], "M") - 1
     P = A.monthly_picks(D, A.surge_table(D["rev"]), ym, i)
     j = _exit_index(dates, "R2", i)
+    s13 = R3.picks(D, ym, i)["S13"]   # 2026-12-17 積極型的營收驚喜那一半改用 S13（使用者選「改」；docs/result_aggs13_1217.md）
     rows = []
     for sid in P["R2"]:
         c = D["C"][sid]
@@ -178,7 +179,7 @@ def current(D: dict, out: Path = DIR) -> dict | None:
     b_in = D["bo"].iloc[i + 1] if i + 1 <= last else np.nan
     rec = {"schema_version": 1, "rule": "R2", "name": RULES["R2"], "revenue_month": str(ym), "signal_date": dates[i],
            "entry_date": dates[i + 1] if i + 1 <= last else None, "exit_date": dates[j] if j is not None else None,
-           "as_of": dates[last], "picks": rows,
+           "as_of": dates[last], "picks": rows, "s13": [str(x) for x in s13],
            "bench_since_entry": round((float(D["bc"].iloc[last]) / float(b_in) - 1) * 100, 2) if np.isfinite(b_in) and b_in > 0 else None,
            "exit_rule": "下個月營收公告後（11 日起第一個交易日）的隔天開盤換一批；沒有停損是這條規則回測時的做法",
            "status": "shadow"}
