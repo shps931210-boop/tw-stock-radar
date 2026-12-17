@@ -1,6 +1,6 @@
 {
  "schema_version": 2,
- "generated_at": "2026-12-17T07:15:34",
+ "generated_at": "2026-12-17T21:04:18",
  "violations": 0,
  "method": "不經過 maturity_report／pit_backtest 的報酬函式，直接用還原後開盤價重算報酬、扣成本、0050 超額與名單（首次發布版前 10 名）",
  "tolerance_pp": 0.011,
@@ -648,6 +648,22 @@
    "sha256": "d589014599c71f4d3f4a8bb66302c67bc2ee6f03a657237abe224b9f9c44ae6e"
   },
   {
+   "file": "2026-11-18_h20.json",
+   "entry": "2026-11-19",
+   "exit": "2026-12-17",
+   "ok": true,
+   "problems": [],
+   "mean_excess": {
+    "stable": -4.39,
+    "balanced": -1.32,
+    "aggressive": -5.36,
+    "shadow_v21": -0.44,
+    "shadow_ridge": 1.85,
+    "shadow_lgbm": -2.5
+   },
+   "sha256": "a96fa8fcb7be488e5c7e9b1aadb4d9dffa2f5d45088e5ce9f8917326018a15bb"
+  },
+  {
    "file": "2026-11-18_h5.json",
    "entry": "2026-11-19",
    "exit": "2026-11-26",
@@ -886,6 +902,22 @@
     "shadow_lgbm": -10.0
    },
    "sha256": "17f2a775ad3b965cd3a3ed668a1c3d361d0c0d92e74fde51d98048c8f3c72de5"
+  },
+  {
+   "file": "2026-12-09_h5.json",
+   "entry": "2026-12-10",
+   "exit": "2026-12-17",
+   "ok": true,
+   "problems": [],
+   "mean_excess": {
+    "stable": 4.15,
+    "balanced": -0.8,
+    "aggressive": 0.32,
+    "shadow_v21": -0.34,
+    "shadow_ridge": -0.0,
+    "shadow_lgbm": -8.2
+   },
+   "sha256": "aee6e109dd36f3483da1fcb4d8a6d9f463ca69ec356ec0b40a251fdeea88ac70"
   }
  ],
  "all_ok": true,
@@ -1141,6 +1173,14 @@
    "same_basis_match": true
   },
   {
+   "batch": "2026-11-18_h20",
+   "maturity_v21_top10_net": -0.44,
+   "scorecard_top20_gross": -2.09,
+   "scorecard_top10_net": -0.44,
+   "note": "到期對帳＝前 10 名、扣成本；成績單 top_excess＝前 20 名、未扣成本（口徑不同，不能直接比）；top10_net_excess 才和到期對帳同口徑（成績單遇到買不到的會往下補第 11 名，到期對帳則不補；有買不到的股票時兩者可能有小差異）",
+   "same_basis_match": true
+  },
+  {
    "batch": "2026-11-18_h5",
    "maturity_v21_top10_net": -5.91,
    "scorecard_top20_gross": -4.23,
@@ -1259,6 +1299,14 @@
    "scorecard_top10_net": -2.83,
    "note": "到期對帳＝前 10 名、扣成本；成績單 top_excess＝前 20 名、未扣成本（口徑不同，不能直接比）；top10_net_excess 才和到期對帳同口徑（成績單遇到買不到的會往下補第 11 名，到期對帳則不補；有買不到的股票時兩者可能有小差異）",
    "same_basis_match": false
+  },
+  {
+   "batch": "2026-12-09_h5",
+   "maturity_v21_top10_net": -0.34,
+   "scorecard_top20_gross": -1.35,
+   "scorecard_top10_net": -0.34,
+   "note": "到期對帳＝前 10 名、扣成本；成績單 top_excess＝前 20 名、未扣成本（口徑不同，不能直接比）；top10_net_excess 才和到期對帳同口徑（成績單遇到買不到的會往下補第 11 名，到期對帳則不補；有買不到的股票時兩者可能有小差異）",
+   "same_basis_match": true
   }
  ],
  "definitions": {
