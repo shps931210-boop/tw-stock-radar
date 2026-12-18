@@ -50,6 +50,8 @@ class AggR2(unittest.TestCase):
             self.assertEqual(AR.r2_list(p, "2026-12-15")[1], [])
             p.write_text(json.dumps({"signal_date": "2026-12-11", "picks": [{"stock_id": "1"}]}))
             self.assertEqual(AR.r2_list(p, "2026-12-15")[1], ["1"])
+            p.write_text(json.dumps({"signal_date": "2026-12-11", "picks": [{"stock_id": "1"}], "s13": ["7", "8"]}))
+            self.assertEqual(AR.r2_list(p, "2026-12-15")[1], ["7", "8"])   # 有 S13 就用 S13
         self.assertFalse(AR.apply(rows(), [], None)["used"])
 
 
