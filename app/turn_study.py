@@ -87,7 +87,8 @@ def run(log=print) -> dict:
     return {"schema_version": 1, "prereg": "docs/prereg_turn_1219.md", "generated_at": config.now().isoformat(timespec="seconds"),
             "periods": len(P), "t_need": T_NEED, "bench_holdout_total": round(float(np.prod(1 + b[~dev]) - 1) * 100, 1),
             "bench_full_total": round(float(np.prod(1 + b) - 1) * 100, 1), "bench_mdd": S.mdd(list(b)), "results": res,
-            "passed": [k for k in ("TP",) if res[k]["passed"]], "improves": [k for k in ("AT",) if res[k]["improves"]]}
+            "passed": [k for k in ("TP",) if (res[k]["dev"].get("t_excess") or 0) >= T_NEED and min(res[k]["halves"]) > 0
+                       and res[k]["holdout"]["avg_excess"] > 0], "improves": [k for k in ("AT",) if res[k]["improves"]]}
 
 
 if __name__ == "__main__":
@@ -95,5 +96,5 @@ if __name__ == "__main__":
     OUT.write_text(json.dumps(r, ensure_ascii=False, indent=1), "utf-8")
     for k, x in r["results"].items():
         print(k, "dev", x["dev"]["avg_excess"], "t", x["dev"].get("t_excess"), "ho", x["holdout"]["avg_excess"], "halves", x["halves"], "vs", x.get("vs_base"),
-              "mdd", x["mdd"], "worst", x["worst"], "turn", x["turnover"], "ho_tot", x["holdout_total"], "tot", x["full_total"], x.get("passed"), x.get("improves"))
+              "mdd", x["mdd"], "worst", x["worst"], "turn", x["turnover"], "ho_tot", x["holdout_total"], "tot", x["full_total"], x.get("passed"), x.get("improves"), x["dev"].get("t_excess"))
     print("bench", r["bench_holdout_total"], r["bench_full_total"], r["bench_mdd"], r["passed"], r["improves"])
