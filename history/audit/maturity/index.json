@@ -1,7 +1,112 @@
 {
- "generated_at": "2026-12-22T07:16:17",
- "new": [],
+ "generated_at": "2026-12-22T22:02:55",
+ "new": [
+  "2026-11-23_h20.json",
+  "2026-12-14_h5.json"
+ ],
  "batches": [
+  {
+   "file": "2026-12-14_h5.json",
+   "signal_date": "2026-12-14",
+   "horizon": 5,
+   "exit": "2026-12-22",
+   "bench_0050": 6.92,
+   "taiex": 6.73,
+   "taiex_window": [
+    "2026-12-14",
+    "2026-12-21"
+   ],
+   "bench_0050_close": 7.01,
+   "corrected": false,
+   "shadow": {
+    "v21": {
+     "ic": 0.074,
+     "mean_net": 8.92,
+     "mean_excess": 2.0,
+     "up_hit": 100.0,
+     "beat_0050": 50.0,
+     "filled": 10
+    },
+    "ridge": {
+     "ic": 0.103,
+     "mean_net": 9.8,
+     "mean_excess": 2.88,
+     "up_hit": 100.0,
+     "beat_0050": 60.0,
+     "filled": 10
+    },
+    "lgbm": {
+     "ic": 0.122,
+     "mean_net": 6.54,
+     "mean_excess": -0.38,
+     "up_hit": 100.0,
+     "beat_0050": 30.0,
+     "filled": 10
+    }
+   },
+   "shadow_on_time": true,
+   "shadow_model": "998b51e9ea",
+   "official": {
+    "stable": {
+     "mean_net": 7.35,
+     "mean_excess": 0.44,
+     "up_hit": 80.0,
+     "beat_0050": 50.0,
+     "filled": 10
+    },
+    "balanced": {
+     "mean_net": 10.72,
+     "mean_excess": 3.8,
+     "up_hit": 100.0,
+     "beat_0050": 70.0,
+     "filled": 10
+    },
+    "aggressive": {
+     "mean_net": 10.03,
+     "mean_excess": 3.11,
+     "up_hit": 70.0,
+     "beat_0050": 40.0,
+     "filled": 10
+    }
+   },
+   "academic": {
+    "balanced": {
+     "mean_net": 8.92,
+     "mean_excess": 2.0,
+     "beat_0050": 50.0,
+     "big_loss": 0.0,
+     "filled": 10
+    },
+    "balanced_msurge": {
+     "mean_net": 5.98,
+     "mean_excess": -0.94,
+     "beat_0050": 40.0,
+     "big_loss": 0.0,
+     "filled": 10
+    },
+    "aggressive": {
+     "mean_net": 14.65,
+     "mean_excess": 7.73,
+     "beat_0050": 60.0,
+     "big_loss": 0.0,
+     "filled": 10
+    },
+    "aggressive_volcap": {
+     "mean_net": 14.19,
+     "mean_excess": 7.27,
+     "beat_0050": 50.0,
+     "big_loss": 0.0,
+     "filled": 10
+    }
+   },
+   "official_kind": "正式精選",
+   "official_on_time": true,
+   "eligible": {
+    "shadow": true,
+    "official": true,
+    "academic": true
+   }
+  },
   {
    "file": "2026-12-11_h5.json",
    "signal_date": "2026-12-11",
@@ -1521,6 +1626,108 @@
      "mean_excess": 2.58,
      "beat_0050": 57.1,
      "big_loss": 0.0,
+     "filled": 7
+    }
+   },
+   "official_kind": "正式精選",
+   "official_on_time": true,
+   "eligible": {
+    "shadow": true,
+    "official": true,
+    "academic": true
+   }
+  },
+  {
+   "file": "2026-11-23_h20.json",
+   "signal_date": "2026-11-23",
+   "horizon": 20,
+   "exit": "2026-12-22",
+   "bench_0050": -3.92,
+   "taiex": 7.36,
+   "taiex_window": [
+    "2026-11-23",
+    "2026-12-21"
+   ],
+   "bench_0050_close": 7.07,
+   "corrected": false,
+   "shadow": {
+    "v21": {
+     "ic": -0.008,
+     "mean_net": -5.24,
+     "mean_excess": -1.32,
+     "up_hit": 42.9,
+     "beat_0050": 42.9,
+     "filled": 7
+    },
+    "ridge": {
+     "ic": -0.013,
+     "mean_net": null,
+     "mean_excess": null,
+     "up_hit": null,
+     "beat_0050": null,
+     "filled": 0
+    },
+    "lgbm": {
+     "ic": 0.047,
+     "mean_net": null,
+     "mean_excess": null,
+     "up_hit": null,
+     "beat_0050": null,
+     "filled": 0
+    }
+   },
+   "shadow_on_time": true,
+   "shadow_model": "495b288672",
+   "official": {
+    "stable": {
+     "mean_net": 5.61,
+     "mean_excess": 9.53,
+     "up_hit": 62.5,
+     "beat_0050": 87.5,
+     "filled": 8
+    },
+    "balanced": {
+     "mean_net": -2.59,
+     "mean_excess": 1.33,
+     "up_hit": 66.7,
+     "beat_0050": 66.7,
+     "filled": 6
+    },
+    "aggressive": {
+     "mean_net": 3.68,
+     "mean_excess": 7.6,
+     "up_hit": 66.7,
+     "beat_0050": 66.7,
+     "filled": 6
+    }
+   },
+   "academic": {
+    "balanced": {
+     "mean_net": -5.24,
+     "mean_excess": -1.32,
+     "beat_0050": 42.9,
+     "big_loss": 42.9,
+     "filled": 7
+    },
+    "balanced_msurge": {
+     "mean_net": -1.41,
+     "mean_excess": 2.5,
+     "beat_0050": 80.0,
+     "big_loss": 20.0,
+     "filled": 5
+    },
+    "aggressive": {
+     "mean_net": 11.6,
+     "mean_excess": 15.52,
+     "beat_0050": 100.0,
+     "big_loss": 0.0,
+     "filled": 6
+    },
+    "aggressive_volcap": {
+     "mean_net": 8.48,
+     "mean_excess": 12.4,
+     "beat_0050": 85.7,
+     "big_loss": 14.3,
      "filled": 7
     }
    },
