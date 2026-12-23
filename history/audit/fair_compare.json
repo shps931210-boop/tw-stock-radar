@@ -1,8 +1,129 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T05:43:49",
- "taiex_open_days": 1840,
+ "generated_at": "2026-12-23T21:46:10",
+ "taiex_open_days": 1841,
  "batches": [
+  {
+   "file": "2026-12-15_h5.json",
+   "signal_date": "2026-12-15",
+   "horizon": 5,
+   "eligible": true,
+   "open_window": [
+    "2026-12-16",
+    "2026-12-23"
+   ],
+   "close_window": [
+    "2026-12-15",
+    "2026-12-22"
+   ],
+   "modes": {
+    "stable": {
+     "name": "穩健型",
+     "open": {
+      "net": 8.53,
+      "n": 10,
+      "e0050": 6.96,
+      "taiex": null,
+      "ex_0050": 1.58,
+      "ex_taiex": null,
+      "up_hit": 70.0,
+      "beat_0050_hit": 20.0,
+      "beat_taiex_hit": null,
+      "mdd": -0.0,
+      "big_loss_pct": 0.0,
+      "worst": -4.31,
+      "taiex_open_index": 7.76,
+      "taiex_missing": true
+     },
+     "close": {
+      "net": 7.41,
+      "n": 10,
+      "e0050": 6.41,
+      "taiex": 7.11,
+      "ex_0050": 1.0,
+      "ex_taiex": 0.3,
+      "up_hit": 70.0,
+      "beat_0050_hit": 30.0,
+      "beat_taiex_hit": 20.0,
+      "mdd": 0.0,
+      "big_loss_pct": 0.0,
+      "worst": -5.24,
+      "taiex_open_index": null,
+      "taiex_missing": false
+     }
+    },
+    "balanced": {
+     "name": "均衡型",
+     "open": {
+      "net": 14.0,
+      "n": 10,
+      "e0050": 6.96,
+      "taiex": null,
+      "ex_0050": 7.04,
+      "ex_taiex": null,
+      "up_hit": 100.0,
+      "beat_0050_hit": 70.0,
+      "beat_taiex_hit": null,
+      "mdd": -2.93,
+      "big_loss_pct": 0.0,
+      "worst": 2.21,
+      "taiex_open_index": 7.76,
+      "taiex_missing": true
+     },
+     "close": {
+      "net": 11.86,
+      "n": 10,
+      "e0050": 6.41,
+      "taiex": 7.11,
+      "ex_0050": 5.44,
+      "ex_taiex": 4.75,
+      "up_hit": 100.0,
+      "beat_0050_hit": 70.0,
+      "beat_taiex_hit": 60.0,
+      "mdd": -2.94,
+      "big_loss_pct": 0.0,
+      "worst": 0.58,
+      "taiex_open_index": null,
+      "taiex_missing": false
+     }
+    },
+    "aggressive": {
+     "name": "積極型",
+     "open": {
+      "net": 12.42,
+      "n": 9,
+      "e0050": 6.96,
+      "taiex": null,
+      "ex_0050": 5.46,
+      "ex_taiex": null,
+      "up_hit": 88.9,
+      "beat_0050_hit": 44.4,
+      "beat_taiex_hit": null,
+      "mdd": -0.4,
+      "big_loss_pct": 11.1,
+      "worst": -11.76,
+      "taiex_open_index": 7.76,
+      "taiex_missing": true
+     },
+     "close": {
+      "net": 12.3,
+      "n": 9,
+      "e0050": 6.41,
+      "taiex": 7.11,
+      "ex_0050": 5.88,
+      "ex_taiex": 5.19,
+      "up_hit": 88.9,
+      "beat_0050_hit": 55.6,
+      "beat_taiex_hit": 55.6,
+      "mdd": -0.4,
+      "big_loss_pct": 11.1,
+      "worst": -12.46,
+      "taiex_open_index": null,
+      "taiex_missing": false
+     }
+    }
+   }
+  },
   {
    "file": "2026-12-14_h5.json",
    "signal_date": "2026-12-14",
@@ -1812,6 +1933,127 @@
       "mdd": -5.88,
       "big_loss_pct": 0.0,
       "worst": -4.61,
+      "taiex_open_index": null,
+      "taiex_missing": false
+     }
+    }
+   }
+  },
+  {
+   "file": "2026-11-24_h20.json",
+   "signal_date": "2026-11-24",
+   "horizon": 20,
+   "eligible": true,
+   "open_window": [
+    "2026-11-25",
+    "2026-12-23"
+   ],
+   "close_window": [
+    "2026-11-24",
+    "2026-12-22"
+   ],
+   "modes": {
+    "stable": {
+     "name": "穩健型",
+     "open": {
+      "net": 0.55,
+      "n": 10,
+      "e0050": -1.91,
+      "taiex": null,
+      "ex_0050": 2.46,
+      "ex_taiex": null,
+      "up_hit": 70.0,
+      "beat_0050_hit": 70.0,
+      "beat_taiex_hit": null,
+      "mdd": -9.08,
+      "big_loss_pct": 10.0,
+      "worst": -17.47,
+      "taiex_open_index": -3.31,
+      "taiex_missing": true
+     },
+     "close": {
+      "net": -1.49,
+      "n": 10,
+      "e0050": -5.49,
+      "taiex": -3.63,
+      "ex_0050": 4.0,
+      "ex_taiex": 2.14,
+      "up_hit": 50.0,
+      "beat_0050_hit": 80.0,
+      "beat_taiex_hit": 70.0,
+      "mdd": -9.08,
+      "big_loss_pct": 10.0,
+      "worst": -19.52,
+      "taiex_open_index": null,
+      "taiex_missing": false
+     }
+    },
+    "balanced": {
+     "name": "均衡型",
+     "open": {
+      "net": 3.38,
+      "n": 10,
+      "e0050": -1.91,
+      "taiex": null,
+      "ex_0050": 5.29,
+      "ex_taiex": null,
+      "up_hit": 80.0,
+      "beat_0050_hit": 80.0,
+      "beat_taiex_hit": null,
+      "mdd": -17.51,
+      "big_loss_pct": 10.0,
+      "worst": -17.47,
+      "taiex_open_index": -3.31,
+      "taiex_missing": true
+     },
+     "close": {
+      "net": -1.38,
+      "n": 10,
+      "e0050": -5.49,
+      "taiex": -3.63,
+      "ex_0050": 4.11,
+      "ex_taiex": 2.25,
+      "up_hit": 50.0,
+      "beat_0050_hit": 70.0,
+      "beat_taiex_hit": 60.0,
+      "mdd": -17.42,
+      "big_loss_pct": 10.0,
+      "worst": -19.52,
+      "taiex_open_index": null,
+      "taiex_missing": false
+     }
+    },
+    "aggressive": {
+     "name": "積極型",
+     "open": {
+      "net": -5.47,
+      "n": 10,
+      "e0050": -1.91,
+      "taiex": null,
+      "ex_0050": -3.56,
+      "ex_taiex": null,
+      "up_hit": 50.0,
+      "beat_0050_hit": 50.0,
+      "beat_taiex_hit": null,
+      "mdd": -16.14,
+      "big_loss_pct": 50.0,
+      "worst": -26.44,
+      "taiex_open_index": -3.31,
+      "taiex_missing": true
+     },
+     "close": {
+      "net": -6.91,
+      "n": 10,
+      "e0050": -5.49,
+      "taiex": -3.63,
+      "ex_0050": -1.42,
+      "ex_taiex": -3.28,
+      "up_hit": 50.0,
+      "beat_0050_hit": 50.0,
+      "beat_taiex_hit": 50.0,
+      "mdd": -16.02,
+      "big_loss_pct": 50.0,
+      "worst": -27.3,
       "taiex_open_index": null,
       "taiex_missing": false
      }
@@ -7872,92 +8114,92 @@
  "average": {
   "stable": {
    "open": {
-    "batches": 62,
-    "net": -3.19,
-    "e0050": -3.57,
+    "batches": 64,
+    "net": -2.95,
+    "e0050": -3.38,
     "taiex": null,
-    "ex_0050": 0.38,
+    "ex_0050": 0.43,
     "ex_taiex": null,
-    "up_hit": 32.9,
-    "beat_0050_hit": 51.94,
+    "up_hit": 34.06,
+    "beat_0050_hit": 51.72,
     "beat_taiex_hit": null,
-    "mdd": -7.52,
-    "big_loss_pct": 20.65,
+    "mdd": -7.43,
+    "big_loss_pct": 20.16,
     "taiex_batches": 0
    },
    "close": {
-    "batches": 62,
-    "net": -3.57,
-    "e0050": -3.89,
-    "taiex": -4.33,
-    "ex_0050": 0.32,
-    "ex_taiex": 0.75,
-    "up_hit": 30.97,
-    "beat_0050_hit": 52.1,
-    "beat_taiex_hit": 53.06,
-    "mdd": -7.8,
-    "big_loss_pct": 20.65,
-    "taiex_batches": 62
+    "batches": 64,
+    "net": -3.37,
+    "e0050": -3.76,
+    "taiex": -4.14,
+    "ex_0050": 0.39,
+    "ex_taiex": 0.77,
+    "up_hit": 31.88,
+    "beat_0050_hit": 52.19,
+    "beat_taiex_hit": 52.81,
+    "mdd": -7.7,
+    "big_loss_pct": 20.16,
+    "taiex_batches": 64
    }
   },
   "balanced": {
    "open": {
-    "batches": 62,
-    "net": -6.44,
-    "e0050": -3.57,
+    "batches": 64,
+    "net": -5.97,
+    "e0050": -3.38,
     "taiex": null,
-    "ex_0050": -2.87,
+    "ex_0050": -2.59,
     "ex_taiex": null,
-    "up_hit": 28.71,
-    "beat_0050_hit": 37.74,
+    "up_hit": 30.62,
+    "beat_0050_hit": 38.91,
     "beat_taiex_hit": null,
-    "mdd": -12.6,
-    "big_loss_pct": 36.45,
+    "mdd": -12.52,
+    "big_loss_pct": 35.47,
     "taiex_batches": 0
    },
    "close": {
-    "batches": 62,
-    "net": -7.03,
-    "e0050": -3.89,
-    "taiex": -4.33,
-    "ex_0050": -3.13,
-    "ex_taiex": -2.7,
-    "up_hit": 25.32,
-    "beat_0050_hit": 37.58,
-    "beat_taiex_hit": 38.55,
-    "mdd": -12.91,
-    "big_loss_pct": 35.32,
-    "taiex_batches": 62
+    "batches": 64,
+    "net": -6.64,
+    "e0050": -3.76,
+    "taiex": -4.14,
+    "ex_0050": -2.88,
+    "ex_taiex": -2.5,
+    "up_hit": 26.88,
+    "beat_0050_hit": 38.59,
+    "beat_taiex_hit": 39.22,
+    "mdd": -12.83,
+    "big_loss_pct": 34.38,
+    "taiex_batches": 64
    }
   },
   "aggressive": {
    "open": {
-    "batches": 62,
-    "net": -10.21,
-    "e0050": -3.57,
+    "batches": 64,
+    "net": -9.78,
+    "e0050": -3.38,
     "taiex": null,
-    "ex_0050": -6.64,
+    "ex_0050": -6.4,
     "ex_taiex": null,
-    "up_hit": 28.82,
-    "beat_0050_hit": 27.67,
+    "up_hit": 30.09,
+    "beat_0050_hit": 28.28,
     "beat_taiex_hit": null,
-    "mdd": -16.73,
-    "big_loss_pct": 46.11,
+    "mdd": -16.47,
+    "big_loss_pct": 45.62,
     "taiex_batches": 0
    },
    "close": {
-    "batches": 62,
-    "net": -10.76,
-    "e0050": -3.89,
-    "taiex": -4.33,
-    "ex_0050": -6.86,
-    "ex_taiex": -6.43,
-    "up_hit": 25.54,
-    "beat_0050_hit": 27.36,
-    "beat_taiex_hit": 27.52,
-    "mdd": -17.06,
-    "big_loss_pct": 46.06,
-    "taiex_batches": 62
+    "batches": 64,
+    "net": -10.34,
+    "e0050": -3.76,
+    "taiex": -4.14,
+    "ex_0050": -6.58,
+    "ex_taiex": -6.2,
+    "up_hit": 26.91,
+    "beat_0050_hit": 28.16,
+    "beat_taiex_hit": 28.31,
+    "mdd": -16.79,
+    "big_loss_pct": 45.57,
+    "taiex_batches": 64
    }
   }
  },
