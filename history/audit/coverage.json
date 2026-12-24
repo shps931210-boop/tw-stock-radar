@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-24T23:57:32",
+ "generated_at": "2026-12-25T03:39:52",
  "source": "正式資料庫 data/stocks.db（證交所、櫃買中心、FinMind）；不含示範資料",
  "as_of": {
   "prices": "2026-12-24",
@@ -10,40 +10,9 @@
  },
  "universe": {
   "common": 2018,
-  "twse": 1101,
-  "tpex": 911,
-  "other": [
-   {
-    "id": "4565",
-    "name": "宏偉",
-    "market": "emerging"
-   },
-   {
-    "id": "7801",
-    "name": "華芸科技",
-    "market": "emerging"
-   },
-   {
-    "id": "7843",
-    "name": "英柏得",
-    "market": "emerging"
-   },
-   {
-    "id": "7861",
-    "name": "貝爾威勒",
-    "market": "emerging"
-   },
-   {
-    "id": "7872",
-    "name": "登豐",
-    "market": "emerging"
-   },
-   {
-    "id": "7901",
-    "name": "大大寬頻",
-    "market": "emerging"
-   }
-  ],
+  "twse": 1104,
+  "tpex": 914,
+  "other": [],
   "note": "分母＝這次快照裡的普通股（ETF、特別股、存託憑證不算）。上市＋上櫃以外的是股票清單市場別還是「emerging（興櫃）」的股票，多半是剛從興櫃轉上市櫃、已經有正式行情；股票清單每週更新時會改正市場別。"
  },
  "summary": [
@@ -152,14 +121,14 @@
   {
    "key": "ai_official",
    "label": "有正式 AI 綜合分數（推薦母體內，參與排名）",
-   "stocks": 717,
-   "pct": 35.5
+   "stocks": 718,
+   "pct": 35.6
   },
   {
    "key": "ai_ref_full",
    "label": "有母體外綜合分數（同一套公式，不排名）",
-   "stocks": 615,
-   "pct": 30.5
+   "stocks": 614,
+   "pct": 30.4
   },
   {
    "key": "ai_full",
@@ -170,13 +139,13 @@
   {
    "key": "eligible",
    "label": "可納入正式推薦",
-   "stocks": 270,
+   "stocks": 271,
    "pct": 13.4
   }
  ],
  "overall": {
-  "完整可用": 712,
-  "部分可用": 1215,
+  "完整可用": 713,
+  "部分可用": 1214,
   "資料過期": 60,
   "歷史不足": 31
  },
@@ -497,9 +466,8 @@
   },
   {
    "why": "不符合正式推薦資格：處置股票",
-   "stocks": 2,
+   "stocks": 1,
    "examples": [
-    "1795",
     "6614"
    ]
   },
@@ -512,11 +480,11 @@
   }
  ],
  "score_tiers": {
-  "official": 717,
-  "ref_full": 615,
+  "official": 718,
+  "ref_full": 614,
   "partial": 679,
   "none": 7,
-  "eligible": 270,
+  "eligible": 271,
   "rule": "正式綜合分數只在推薦母體內排名（成交金額、交易日數、長期虧損、處置股的門檻沒有放寬）；母體外但五個因子都算得出來的股票，用同一套權重算綜合分數，只給個股研究參考，不排名、不進 AI 精選。"
  },
  "score_gaps": [
