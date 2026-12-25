@@ -340,7 +340,13 @@ def build(demo: bool = False) -> dict:
     for r in rows:
         if r.get("stock_id") in surp:
             r["rev_surprise"] = round(surp[r["stock_id"]], 2)
-    liquidity.annotate(rows, ai_model.MODES, surp)  # 推薦資格另外存；原始分數與名次不動
+    from . import agg_buffer
+    try:   # 2026-12-25 積極型 AI 半續抱緩衝（使用者同意後上線）
+        held = agg_buffer.previous_ai(str(config.today()))
+    except Exception as e:
+        print(f"agg_buffer 略過：{e}")
+        held = set()
+    liquidity.annotate(rows, ai_model.MODES, surp, held)  # 推薦資格另外存；原始分數與名次不動
     from . import sector_pick   # 2026-12-05 穩健、均衡型照 0050 產業比重挑股（使用者同意）
     try:   # 2026-12-09 穩健型剔除近一年大幅增資（使用者同意）
         issued = sector_pick.issuers(dbname)
