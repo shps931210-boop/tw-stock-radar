@@ -7,6 +7,7 @@
 """
 from __future__ import annotations
 
+from . import agg_buffer as AB
 from . import agg_surprise as AS
 
 GRADES = (("A", 1e9), ("B", 3e8), ("C", 1e8), ("D", 3e7), ("E", 1e7), ("F", 0.0))
@@ -143,7 +144,7 @@ def alerts(r: dict) -> list[dict]:
     return out
 
 
-def annotate(rows: list[dict], modes, surprise: dict | None = None) -> None:
+def annotate(rows: list[dict], modes, surprise: dict | None = None, held: set | None = None) -> None:
     """網站用：每檔股票加上流動性等級，以及各模式的推薦資格（ai.rec）。不改 ai.modes 的原始分數與名次。"""
     for r in rows:
         L = grade(r)
@@ -156,6 +157,8 @@ def annotate(rows: list[dict], modes, surprise: dict | None = None) -> None:
                         key=lambda r: r["ai"]["modes"][mode]["rank"])
         if surprise and mode in AS.MODES:   # 2026-12-08 積極型前 30 名用營收驚喜幫忙排序
             ranked = AS.reorder(ranked, surprise)
+        if held and mode in AB.MODES:   # 2026-12-25 積極型 AI 半續抱緩衝：上一份還在原始前 90 名就續抱
+            ranked = AB.promote(ranked, held, mode)
         hot = {r["stock_id"] for r in ranked if mode in HOT_MODES and (_num(r.get("vol_60_pct")) or 0) >= HOT_PCT}
         cap = IND_CAP if mode in IND_CAP_MODES else None
         rec, exc = order([(r["stock_id"], r["ai"]["modes"][mode]["score"], r["liq"]["grade"], r.get("vol_1y_pct")) for r in ranked if not r.get("disposition")],
