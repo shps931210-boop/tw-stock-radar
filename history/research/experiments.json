@@ -1666,6 +1666,272 @@
     "EXP-20261025-020"
    ],
    "repeat_of_failed": 1
+  },
+  {
+   "id": "EXP-20261226-001",
+   "key": "bea95a9271ee",
+   "run_at": "2026-12-26T19:04:07",
+   "family": "lgbm_study",
+   "spec": "t_excess",
+   "kind": "target",
+   "goal": "G1",
+   "hypothesis": "目標一：直接預測 20 日超額報酬（每天截掉頭尾 1%）",
+   "baseline": "base（LightGBM 排名目標、全部歷史）",
+   "model_version": "2026-10-25",
+   "data_end": "2026-11-13",
+   "periods": 84,
+   "oos": {
+    "net_excess": 0.78,
+    "ic": 0.0321,
+    "mdd": -46.33,
+    "holdout": 0.12
+   },
+   "vs_baseline": {
+    "diff": 1.3,
+    "t": 1.61,
+    "n": 84
+   },
+   "baseline_oos": {
+    "net_excess": -0.52
+   },
+   "cost_pct": 0.585,
+   "t_need": 2.69,
+   "passed": false,
+   "conclusion": "方向較好但證據不足",
+   "source": "history/backtest/lgbm_study.json",
+   "related": [
+    "EXP-20261025-001",
+    "EXP-20261205-001"
+   ],
+   "repeat_of_failed": 2
+  },
+  {
+   "id": "EXP-20261226-002",
+   "key": "9a2b5e11dfd7",
+   "run_at": "2026-12-26T19:04:07",
+   "family": "lgbm_study",
+   "spec": "t_riskadj",
+   "kind": "target",
+   "goal": "G1",
+   "hypothesis": "目標三：超額報酬 ÷ 已知的一年波動率（風險調整）",
+   "baseline": "base（LightGBM 排名目標、全部歷史）",
+   "model_version": "2026-10-25",
+   "data_end": "2026-11-13",
+   "periods": 84,
+   "oos": {
+    "net_excess": -0.25,
+    "ic": 0.0193,
+    "mdd": -35.8,
+    "holdout": -2.35
+   },
+   "vs_baseline": {
+    "diff": 0.27,
+    "t": 0.36,
+    "n": 84
+   },
+   "baseline_oos": {
+    "net_excess": -0.52
+   },
+   "cost_pct": 0.585,
+   "t_need": 2.69,
+   "passed": false,
+   "conclusion": "方向較好但證據不足",
+   "source": "history/backtest/lgbm_study.json",
+   "related": [
+    "EXP-20261025-002",
+    "EXP-20261205-002"
+   ],
+   "repeat_of_failed": 2
+  },
+  {
+   "id": "EXP-20261226-003",
+   "key": "dad9349f4760",
+   "run_at": "2026-12-26T19:04:07",
+   "family": "lgbm_study",
+   "spec": "w_25",
+   "kind": "train_window",
+   "goal": "G1",
+   "hypothesis": "只用最近 25 個訊號日訓練（約 1 年）",
+   "baseline": "base（LightGBM 排名目標、全部歷史）",
+   "model_version": "2026-10-25",
+   "data_end": "2026-11-13",
+   "periods": 84,
+   "oos": {
+    "net_excess": -0.15,
+    "ic": 0.0803,
+    "mdd": -37.46,
+    "holdout": -0.6
+   },
+   "vs_baseline": {
+    "diff": 0.37,
+    "t": 0.77,
+    "n": 84
+   },
+   "baseline_oos": {
+    "net_excess": -0.52
+   },
+   "cost_pct": 0.585,
+   "t_need": 2.69,
+   "passed": false,
+   "conclusion": "方向較好但證據不足",
+   "source": "history/backtest/lgbm_study.json",
+   "related": [
+    "EXP-20261025-003",
+    "EXP-20261205-003"
+   ],
+   "repeat_of_failed": 2
+  },
+  {
+   "id": "EXP-20261226-004",
+   "key": "321bbb711187",
+   "run_at": "2026-12-26T19:04:07",
+   "family": "lgbm_study",
+   "spec": "w_50",
+   "kind": "train_window",
+   "goal": "G1",
+   "hypothesis": "只用最近 50 個訊號日訓練（約 2 年）",
+   "baseline": "base（LightGBM 排名目標、全部歷史）",
+   "model_version": "2026-10-25",
+   "data_end": "2026-11-13",
+   "periods": 84,
+   "oos": {
+    "net_excess": -0.74,
+    "ic": 0.0867,
+    "mdd": -31.0,
+    "holdout": -0.54
+   },
+   "vs_baseline": {
+    "diff": -0.22,
+    "t": -0.53,
+    "n": 84
+   },
+   "baseline_oos": {
+    "net_excess": -0.52
+   },
+   "cost_pct": 0.585,
+   "t_need": 2.69,
+   "passed": false,
+   "conclusion": "沒有比基準好",
+   "source": "history/backtest/lgbm_study.json",
+   "related": [
+    "EXP-20261025-004",
+    "EXP-20261205-004"
+   ],
+   "repeat_of_failed": 2
+  },
+  {
+   "id": "EXP-20261226-005",
+   "key": "eb437d4e8bf4",
+   "run_at": "2026-12-26T19:04:07",
+   "family": "lgbm_study",
+   "spec": "w_100",
+   "kind": "train_window",
+   "goal": "G1",
+   "hypothesis": "只用最近 100 個訊號日訓練（約 4 年）",
+   "baseline": "base（LightGBM 排名目標、全部歷史）",
+   "model_version": "2026-10-25",
+   "data_end": "2026-11-13",
+   "periods": 84,
+   "oos": {
+    "net_excess": -0.23,
+    "ic": 0.0934,
+    "mdd": -32.8,
+    "holdout": -0.14
+   },
+   "vs_baseline": {
+    "diff": 0.29,
+    "t": 1.13,
+    "n": 84
+   },
+   "baseline_oos": {
+    "net_excess": -0.52
+   },
+   "cost_pct": 0.585,
+   "t_need": 2.69,
+   "passed": false,
+   "conclusion": "方向較好但證據不足",
+   "source": "history/backtest/lgbm_study.json",
+   "related": [
+    "EXP-20261025-005",
+    "EXP-20261205-005"
+   ],
+   "repeat_of_failed": 2
+  },
+  {
+   "id": "EXP-20261226-006",
+   "key": "2dccaa8af2f5",
+   "run_at": "2026-12-26T19:04:07",
+   "family": "lgbm_study",
+   "spec": "fuse_targets",
+   "kind": "target",
+   "goal": "G1",
+   "hypothesis": "融合：三種目標預測的百分位平均",
+   "baseline": "base（LightGBM 排名目標、全部歷史）",
+   "model_version": "2026-10-25",
+   "data_end": "2026-11-13",
+   "periods": 84,
+   "oos": {
+    "net_excess": -0.73,
+    "ic": 0.0589,
+    "mdd": -39.77,
+    "holdout": -3.25
+   },
+   "vs_baseline": {
+    "diff": -0.21,
+    "t": -0.41,
+    "n": 84
+   },
+   "baseline_oos": {
+    "net_excess": -0.52
+   },
+   "cost_pct": 0.585,
+   "t_need": 2.69,
+   "passed": false,
+   "conclusion": "沒有比基準好",
+   "source": "history/backtest/lgbm_study.json",
+   "related": [
+    "EXP-20261025-006",
+    "EXP-20261205-006"
+   ],
+   "repeat_of_failed": 2
+  },
+  {
+   "id": "EXP-20261226-007",
+   "key": "4d753cb6d12d",
+   "run_at": "2026-12-26T19:04:07",
+   "family": "lgbm_study",
+   "spec": "ens_v21",
+   "kind": "train_window",
+   "goal": "G1",
+   "hypothesis": "融合：基準 LightGBM 和 V21 的百分位平均",
+   "baseline": "base（LightGBM 排名目標、全部歷史）",
+   "model_version": "2026-10-25",
+   "data_end": "2026-11-13",
+   "periods": 84,
+   "oos": {
+    "net_excess": -0.37,
+    "ic": 0.0793,
+    "mdd": -50.97,
+    "holdout": -1.55
+   },
+   "vs_baseline": {
+    "diff": 0.15,
+    "t": 0.32,
+    "n": 84
+   },
+   "baseline_oos": {
+    "net_excess": -0.52
+   },
+   "cost_pct": 0.585,
+   "t_need": 2.69,
+   "passed": false,
+   "conclusion": "方向較好但證據不足",
+   "source": "history/backtest/lgbm_study.json",
+   "related": [
+    "EXP-20261025-007",
+    "EXP-20261205-007"
+   ],
+   "repeat_of_failed": 2
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-13T01:27:03",
- "data_end": "2026-12-11",
+ "generated_at": "2026-12-26T17:07:37",
+ "data_end": "2026-12-24",
  "checks": [
   {
    "id": "future_invariance",
@@ -23,8 +23,8 @@
      "ok": true
     },
     {
-     "signal": "2026-11-27",
-     "values": 265633,
+     "signal": "2026-12-11",
+     "values": 265439,
      "changed": 0,
      "examples": [],
      "ok": true
@@ -87,19 +87,19 @@
    "detail": [
     {
      "horizon": 5,
-     "tests": 171,
+     "tests": 172,
      "violations": [],
      "ok": true
     },
     {
      "horizon": 20,
-     "tests": 169,
+     "tests": 170,
      "violations": [],
      "ok": true
     },
     {
      "horizon": 60,
-     "tests": 165,
+     "tests": 166,
      "violations": [],
      "ok": true
     }
@@ -118,8 +118,8 @@
    "name": "母體包含期間內下市或停止交易的股票",
    "ok": true,
    "detail": {
-    "stocks_with_prices": 2097,
-    "stopped_trading_in_period": 106,
+    "stocks_with_prices": 2105,
+    "stopped_trading_in_period": 107,
     "examples": [
      "1258",
      "1262",
@@ -133,7 +133,7 @@
      "1704"
     ],
     "ok": true,
-    "note": "資料庫有 106 檔期間內停止交易的普通股，回測會把它們算進當時的母體；但無法確認是否包含所有下市股票（下市股票的歷史若沒補到，仍有部分存活者偏誤）"
+    "note": "資料庫有 107 檔期間內停止交易的普通股，回測會把它們算進當時的母體；但無法確認是否包含所有下市股票（下市股票的歷史若沒補到，仍有部分存活者偏誤）"
    }
   },
   {
@@ -141,7 +141,7 @@
    "name": "每日封存預測都在進場日開盤前產生、訓練資料早於訊號日",
    "ok": false,
    "detail": {
-    "files": 34,
+    "files": 43,
     "late_or_leaky": [
      {
       "signal": "2026-11-16",
@@ -154,72 +154,72 @@
     "ok": false,
     "rows": [
      {
-      "signal": "2026-11-30",
-      "generated_at": "2026-12-01T03:07:10",
-      "entry": "2026-12-01",
-      "on_time": true,
-      "trained_before_signal": true
-     },
-     {
-      "signal": "2026-12-01",
-      "generated_at": "2026-12-01T15:22:31",
-      "entry": "2026-12-02",
-      "on_time": true,
-      "trained_before_signal": true
-     },
-     {
-      "signal": "2026-12-02",
-      "generated_at": "2026-12-02T19:52:51",
-      "entry": "2026-12-03",
-      "on_time": true,
-      "trained_before_signal": true
-     },
-     {
-      "signal": "2026-12-03",
-      "generated_at": "2026-12-03T15:10:34",
-      "entry": "2026-12-04",
-      "on_time": true,
-      "trained_before_signal": true
-     },
-     {
-      "signal": "2026-12-04",
-      "generated_at": "2026-12-04T18:05:56",
-      "entry": "2026-12-07",
-      "on_time": true,
-      "trained_before_signal": true
-     },
-     {
-      "signal": "2026-12-07",
-      "generated_at": "2026-12-08T03:09:43",
-      "entry": "2026-12-08",
-      "on_time": true,
-      "trained_before_signal": true
-     },
-     {
-      "signal": "2026-12-08",
-      "generated_at": "2026-12-09T02:12:56",
-      "entry": "2026-12-09",
-      "on_time": true,
-      "trained_before_signal": true
-     },
-     {
-      "signal": "2026-12-09",
-      "generated_at": "2026-12-10T04:45:03",
-      "entry": "2026-12-10",
-      "on_time": true,
-      "trained_before_signal": true
-     },
-     {
-      "signal": "2026-12-10",
-      "generated_at": "2026-12-11T06:33:14",
-      "entry": "2026-12-11",
-      "on_time": true,
-      "trained_before_signal": true
-     },
-     {
       "signal": "2026-12-11",
       "generated_at": "2026-12-11T15:20:50",
       "entry": "2026-12-14",
+      "on_time": true,
+      "trained_before_signal": true
+     },
+     {
+      "signal": "2026-12-14",
+      "generated_at": "2026-12-15T07:41:19",
+      "entry": "2026-12-15",
+      "on_time": true,
+      "trained_before_signal": true
+     },
+     {
+      "signal": "2026-12-15",
+      "generated_at": "2026-12-15T16:45:46",
+      "entry": "2026-12-16",
+      "on_time": true,
+      "trained_before_signal": true
+     },
+     {
+      "signal": "2026-12-16",
+      "generated_at": "2026-12-16T15:51:55",
+      "entry": "2026-12-17",
+      "on_time": true,
+      "trained_before_signal": true
+     },
+     {
+      "signal": "2026-12-17",
+      "generated_at": "2026-12-17T21:02:38",
+      "entry": "2026-12-18",
+      "on_time": true,
+      "trained_before_signal": true
+     },
+     {
+      "signal": "2026-12-18",
+      "generated_at": "2026-12-18T20:42:30",
+      "entry": "2026-12-21",
+      "on_time": true,
+      "trained_before_signal": true
+     },
+     {
+      "signal": "2026-12-21",
+      "generated_at": "2026-12-21T23:06:11",
+      "entry": "2026-12-22",
+      "on_time": true,
+      "trained_before_signal": true
+     },
+     {
+      "signal": "2026-12-22",
+      "generated_at": "2026-12-22T22:01:26",
+      "entry": "2026-12-23",
+      "on_time": true,
+      "trained_before_signal": true
+     },
+     {
+      "signal": "2026-12-23",
+      "generated_at": "2026-12-23T21:43:58",
+      "entry": "2026-12-24",
+      "on_time": true,
+      "trained_before_signal": true
+     },
+     {
+      "signal": "2026-12-24",
+      "generated_at": "2026-12-24T21:52:58",
+      "entry": "2026-12-25",
       "on_time": true,
       "trained_before_signal": true
      }

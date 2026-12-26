@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "study_version": "2026-10-29",
- "generated_at": "2026-12-13T03:53:25",
+ "generated_at": "2026-12-26T19:33:42",
  "periods": 89,
  "first": "2019-07-31",
  "last": "2026-10-29",
@@ -12,26 +12,26 @@
   "A": {
    "rule": "均衡型原版前 10 名",
    "periods": 89,
-   "total": 103.04,
+   "total": 104.93,
    "bench_total": 451.2,
-   "avg_excess": -1.09,
-   "t_excess": -1.3,
+   "avg_excess": -1.08,
+   "t_excess": -1.28,
    "beat_0050": 44.9,
    "mdd": -33.64,
    "big_loss": 5.6,
    "dev": {
     "periods": 67,
-    "total": 128.72,
+    "total": 130.68,
     "bench_total": 188.49,
-    "avg_excess": -0.27,
-    "t_excess": -0.29,
+    "avg_excess": -0.25,
+    "t_excess": -0.27,
     "beat_0050": 49.3,
     "mdd": -33.64,
     "big_loss": 4.5
    },
    "holdout": {
     "periods": 22,
-    "total": -11.23,
+    "total": -11.16,
     "bench_total": 91.06,
     "avg_excess": -3.59,
     "t_excess": -1.99,
@@ -43,42 +43,42 @@
   "B": {
    "rule": "0.75×均衡型＋0.25×MSURGE",
    "periods": 89,
-   "total": 797.47,
+   "total": 795.73,
    "bench_total": 451.2,
    "avg_excess": 0.82,
    "t_excess": 0.92,
    "beat_0050": 44.9,
-   "mdd": -36.98,
+   "mdd": -38.22,
    "big_loss": 12.4,
    "dev": {
     "periods": 67,
-    "total": 516.86,
+    "total": 522.68,
     "bench_total": 188.49,
-    "avg_excess": 1.36,
-    "t_excess": 1.38,
+    "avg_excess": 1.38,
+    "t_excess": 1.4,
     "beat_0050": 47.8,
     "mdd": -30.37,
     "big_loss": 10.4
    },
    "holdout": {
     "periods": 22,
-    "total": 45.49,
+    "total": 43.85,
     "bench_total": 91.06,
-    "avg_excess": -0.84,
-    "t_excess": -0.42,
+    "avg_excess": -0.87,
+    "t_excess": -0.43,
     "beat_0050": 36.4,
-    "mdd": -36.98,
+    "mdd": -38.22,
     "big_loss": 18.2
    }
   },
   "C": {
    "rule": "MSURGE＋營收年增（等權）",
    "periods": 89,
-   "total": 498.24,
+   "total": 500.59,
    "bench_total": 451.2,
    "avg_excess": 0.28,
    "t_excess": 0.33,
-   "beat_0050": 46.1,
+   "beat_0050": 44.9,
    "mdd": -34.74,
    "big_loss": 6.7,
    "dev": {
@@ -93,11 +93,11 @@
    },
    "holdout": {
     "periods": 22,
-    "total": 18.62,
+    "total": 19.09,
     "bench_total": 91.06,
-    "avg_excess": -2.02,
-    "t_excess": -1.12,
-    "beat_0050": 40.9,
+    "avg_excess": -2.01,
+    "t_excess": -1.13,
+    "beat_0050": 36.4,
     "mdd": -24.49,
     "big_loss": 13.6
    }
@@ -136,60 +136,60 @@
   "E": {
    "rule": "MSURGE＋產業動能",
    "periods": 89,
-   "total": 126.57,
+   "total": 143.27,
    "bench_total": 451.2,
-   "avg_excess": -0.77,
-   "t_excess": -0.83,
-   "beat_0050": 44.9,
-   "mdd": -41.15,
-   "big_loss": 11.2,
+   "avg_excess": -0.71,
+   "t_excess": -0.82,
+   "beat_0050": 43.8,
+   "mdd": -43.71,
+   "big_loss": 9.0,
    "dev": {
     "periods": 67,
-    "total": 156.48,
+    "total": 140.2,
     "bench_total": 188.49,
-    "avg_excess": 0.02,
-    "t_excess": 0.03,
-    "beat_0050": 49.3,
-    "mdd": -32.47,
-    "big_loss": 9.0
+    "avg_excess": -0.11,
+    "t_excess": -0.13,
+    "beat_0050": 46.3,
+    "mdd": -28.01,
+    "big_loss": 7.5
    },
    "holdout": {
     "periods": 22,
-    "total": -11.66,
+    "total": 1.28,
     "bench_total": 91.06,
-    "avg_excess": -3.19,
-    "t_excess": -1.44,
-    "beat_0050": 31.8,
-    "mdd": -29.26,
-    "big_loss": 18.2
+    "avg_excess": -2.51,
+    "t_excess": -1.17,
+    "beat_0050": 36.4,
+    "mdd": -28.75,
+    "big_loss": 13.6
    }
   },
   "F": {
    "rule": "B 的前 30 名裡進場機會最高 10 檔",
    "periods": 89,
-   "total": 340.11,
+   "total": 339.24,
    "bench_total": 451.2,
-   "avg_excess": -0.07,
-   "t_excess": -0.09,
+   "avg_excess": -0.08,
+   "t_excess": -0.1,
    "beat_0050": 50.6,
    "mdd": -37.07,
    "big_loss": 9.0,
    "dev": {
     "periods": 67,
-    "total": 197.6,
+    "total": 211.84,
     "bench_total": 188.49,
-    "avg_excess": 0.15,
-    "t_excess": 0.18,
+    "avg_excess": 0.21,
+    "t_excess": 0.25,
     "beat_0050": 52.2,
     "mdd": -37.07,
     "big_loss": 9.0
    },
    "holdout": {
     "periods": 22,
-    "total": 47.89,
+    "total": 40.85,
     "bench_total": 91.06,
-    "avg_excess": -0.73,
-    "t_excess": -0.36,
+    "avg_excess": -0.95,
+    "t_excess": -0.47,
     "beat_0050": 45.5,
     "mdd": -33.48,
     "big_loss": 9.1
@@ -200,52 +200,52 @@
   "B_vs_A": {
    "dev_diff": 1.63,
    "dev_t": 2.18,
-   "first_half": 1.9,
+   "first_half": 1.91,
    "second_half": 1.36,
-   "holdout_diff": 2.75,
-   "mdd_gap": -3.34,
+   "holdout_diff": 2.72,
+   "mdd_gap": -4.58,
    "passed": false
   },
   "C_vs_A": {
-   "dev_diff": 1.3,
-   "dev_t": 1.51,
-   "first_half": 1.55,
+   "dev_diff": 1.28,
+   "dev_t": 1.49,
+   "first_half": 1.52,
    "second_half": 1.05,
-   "holdout_diff": 1.57,
+   "holdout_diff": 1.58,
    "mdd_gap": -1.1,
    "passed": false
   },
   "D_vs_A": {
-   "dev_diff": 1.52,
-   "dev_t": 1.6,
-   "first_half": 2.63,
+   "dev_diff": 1.5,
+   "dev_t": 1.58,
+   "first_half": 2.6,
    "second_half": 0.44,
    "holdout_diff": 1.07,
    "mdd_gap": 7.55,
    "passed": false
   },
   "E_vs_A": {
-   "dev_diff": 0.29,
-   "dev_t": 0.34,
+   "dev_diff": 0.14,
+   "dev_t": 0.17,
    "first_half": 0.46,
-   "second_half": 0.12,
-   "holdout_diff": 0.4,
-   "mdd_gap": -7.51,
+   "second_half": -0.18,
+   "holdout_diff": 1.08,
+   "mdd_gap": -10.07,
    "passed": false
   },
   "F_vs_A": {
-   "dev_diff": 0.41,
-   "dev_t": 0.55,
-   "first_half": 0.27,
-   "second_half": 0.55,
-   "holdout_diff": 2.86,
+   "dev_diff": 0.46,
+   "dev_t": 0.62,
+   "first_half": 0.39,
+   "second_half": 0.54,
+   "holdout_diff": 2.63,
    "mdd_gap": -3.43,
    "passed": false
   }
  },
  "overlap_with_A": {
   "B": 3.2,
-  "C": 0.4,
+  "C": 0.5,
   "D": 0.1,
   "E": 0.4,
   "F": 1.9
@@ -254,13 +254,13 @@
  "side": {
   "already_priced": {
    "pre_up_half": {
-    "mean_pct": 0.21,
-    "t": 0.32,
+    "mean_pct": 0.18,
+    "t": 0.28,
     "n": 89
    },
    "pre_down_half": {
-    "mean_pct": 0.18,
-    "t": 0.3,
+    "mean_pct": 0.17,
+    "t": 0.29,
     "n": 89
    },
    "note": "MSURGE 前十分位，依訊號前 20 日漲跌分兩半，20 日超額（未扣成本）"
@@ -272,16 +272,16 @@
     "n": 19
    },
    "other_months": {
-    "mean": 0.0384,
-    "t": 4.07,
+    "mean": 0.0385,
+    "t": 4.08,
     "n": 70
    },
    "note": "1～3 月訊號會用到 12、1 月營收（農曆年月份），季節性最強"
   },
   "size": {
    "大型": {
-    "mean": 0.0396,
-    "t": 3.48,
+    "mean": 0.0397,
+    "t": 3.49,
     "n": 89
    },
    "中型": {
@@ -291,40 +291,40 @@
    },
    "小型": {
     "mean": 0.0368,
-    "t": 3.53,
+    "t": 3.54,
     "n": 89
    }
   },
   "industry": [
    {
-    "industry": "電腦及週邊設備業",
+    "industry": "生技醫療業",
     "periods": 89,
-    "ic": 0.068,
-    "pos_pct": 39.3
-   },
-   {
-    "industry": "電子工業",
-    "periods": 89,
-    "ic": 0.055,
-    "pos_pct": 70.8
-   },
-   {
-    "industry": "電子零組件業",
-    "periods": 89,
-    "ic": 0.045,
-    "pos_pct": 61.8
+    "ic": 0.076,
+    "pos_pct": 1.1
    },
    {
     "industry": "半導體業",
     "periods": 89,
-    "ic": 0.044,
-    "pos_pct": 50.6
+    "ic": 0.057,
+    "pos_pct": 49.4
    },
    {
-    "industry": "生技醫療業",
+    "industry": "電子工業",
     "periods": 89,
-    "ic": 0.026,
-    "pos_pct": 1.1
+    "ic": 0.05,
+    "pos_pct": 65.2
+   },
+   {
+    "industry": "電子零組件業",
+    "periods": 89,
+    "ic": 0.047,
+    "pos_pct": 64.0
+   },
+   {
+    "industry": "電腦及週邊設備業",
+    "periods": 89,
+    "ic": 0.041,
+    "pos_pct": 38.2
    },
    {
     "industry": "其他",
@@ -358,13 +358,7 @@
    },
    {
     "industry": "通信網路業",
-    "periods": 78,
-    "ic": null,
-    "pos_pct": 0.0
-   },
-   {
-    "industry": "化學生技醫療",
-    "periods": 72,
+    "periods": 61,
     "ic": null,
     "pos_pct": 0.0
    },
@@ -376,13 +370,13 @@
    },
    {
     "industry": "電子通路業",
-    "periods": 34,
+    "periods": 60,
     "ic": null,
     "pos_pct": 0.0
    },
    {
     "industry": "光電業",
-    "periods": 57,
+    "periods": 54,
     "ic": null,
     "pos_pct": 0.0
    },
