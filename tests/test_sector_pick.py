@@ -104,6 +104,23 @@ class Issue(unittest.TestCase):
                 got = SP.issuers("x.db", "2026-09-01")
         self.assertEqual(got, {"A"})
 
+    def test_leverage_up(self):
+        import sqlite3
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as t:
+            p = Path(t) / "x.db"
+            con = sqlite3.connect(p)
+            con.execute("CREATE TABLE financials (stock_id TEXT, period TEXT, total_liabilities REAL, total_assets REAL)")
+            con.executemany("INSERT INTO financials VALUES (?,?,?,?)", [
+                ("A", "2025-Q2", 30, 100), ("A", "2026-Q2", 45, 100),   # 0.30 → 0.45 → 剔除
+                ("B", "2025-Q2", 30, 100), ("B", "2026-Q2", 35, 100),   # +0.05
+                ("C", "2025-Q3", 10, 100), ("C", "2026-Q3", 90, 100)])  # Q3 還不能用
+            con.commit(); con.close()
+            from app import db
+            with mock.patch.object(db, "connect", lambda name: sqlite3.connect(p)):
+                got = SP.leverage_up("x.db", "2026-09-01")
+        self.assertEqual(got, {"A"})
+
 
 class CashProfit(unittest.TestCase):
     def test_order_blends_rank_and_cp(self):
