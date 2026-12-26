@@ -1,0 +1,72 @@
+{
+ "schema_version": 1,
+ "prereg": "docs/prereg_qttm_1207.md",
+ "generated_at": "2026-12-07T07:18:59",
+ "data_end": "2026-12-04",
+ "t_need": 2.3,
+ "events_n": 24,
+ "results": {
+  "Q1": {
+   "dev": 7.12,
+   "t": 2.81,
+   "halves": [
+    10.88,
+    3.35
+   ],
+   "beat_share": 83.3,
+   "holdout": 0.61,
+   "n_holdout": 6,
+   "worst": -6.57,
+   "big_loss_pct": 14.6,
+   "passed": true
+  },
+  "QT": {
+   "dev": 5.77,
+   "t": 2.24,
+   "halves": [
+    8.94,
+    2.61
+   ],
+   "beat_share": 72.2,
+   "holdout": 1.21,
+   "n_holdout": 6,
+   "worst": -11.74,
+   "big_loss_pct": 20.0,
+   "passed": false,
+   "vs_q1": {
+    "dev": -1.34,
+    "t": -1.14,
+    "halves": [
+     -1.94,
+     -0.75
+    ],
+    "holdout": 0.6
+   },
+   "better": false
+  },
+  "Q14": {
+   "dev": 6.12,
+   "t": 2.68,
+   "halves": [
+    8.69,
+    3.55
+   ],
+   "beat_share": 83.3,
+   "holdout": 0.83,
+   "n_holdout": 6,
+   "worst": -8.68,
+   "big_loss_pct": 17.1,
+   "passed": true,
+   "vs_q1": {
+    "dev": -1.0,
+    "t": -1.18,
+    "halves": [
+     -2.19,
+     0.19
+    ],
+    "holdout": 0.22
+   },
+   "better": false
+  }
+ }
+}
