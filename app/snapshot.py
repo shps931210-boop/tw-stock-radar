@@ -353,6 +353,10 @@ def build(demo: bool = False) -> dict:
     except Exception as e:
         print(f"issuers 略過：{e}")
         issued = set()
+    try:   # 2026-12-27 穩健型也剔除負債比一年上升 10 個百分點以上（使用者同意後上線）
+        issued = issued | sector_pick.leverage_up(dbname)
+    except Exception as e:
+        print(f"leverage_up 略過：{e}")
     try:   # 2026-12-12 穩健型產業內加入現金獲利能力排序（使用者同意）
         cash = sector_pick.cash_profit(dbname)
     except Exception as e:
