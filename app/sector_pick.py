@@ -34,6 +34,7 @@ BUFFER_MODES, BUF = ("stable",), 2
 PICKS = config.ROOT / "history" / "picks"
 N, BIG, LARGE = 10, 50, 150
 ISSUE_MODES, ISSUE_MAX = ("stable",), 0.10
+LEV_UP = 0.10   # 2026-12-27 研究 stlev LV10：負債比一年上升 ≥ 10 個百分點，穩健型同樣剔除
 CP_MODES = ("stable",)
 MIX = {"balanced": ("stable", 0.5)}   # 均衡＝一半穩健名單＋一半均衡名單
 ISSUE_REASON = "近一年股本增加超過 10%（增資或轉換），穩健型不選"
@@ -80,6 +81,27 @@ def issuers(dbname: str = "stocks.db", today: str | None = None) -> set[str]:
             out.add(str(sid))
     return out
 
+
+
+def leverage_up(dbname: str = "stocks.db", today: str | None = None) -> set[str]:
+    """最新可用一季負債比（總負債 ÷ 總資產）比四季前上升 LEV_UP 以上的股票（研究：docs/result_stlev_1227.md）。"""
+    from . import db
+    from . import pit_backtest as pb
+    today = today or config.today().isoformat()
+    with db.connect(dbname) as con:
+        fin = db.read(con, "SELECT stock_id, period, total_liabilities, total_assets FROM financials WHERE total_assets > 0")
+    if fin.empty:
+        return set()
+    fin = fin[fin["period"].map(pb.fin_available) <= today]
+    lr = {(str(a), b): float(c) / float(d) for a, b, c, d in zip(fin["stock_id"], fin["period"], fin["total_liabilities"], fin["total_assets"])
+          if c is not None and c == c}
+    out = set()
+    for sid, per in fin.groupby("stock_id")["period"].max().items():
+        y, q = per.split("-Q")
+        old, now = lr.get((str(sid), f"{int(y) - 1}-Q{q}")), lr.get((str(sid), per))
+        if old is not None and now is not None and now - old >= LEV_UP:
+            out.add(str(sid))
+    return out
 
 def cash_profit(dbname: str = "stocks.db", today: str | None = None) -> dict[str, float]:
     """近四季（當天已可使用）營業現金流加總 ÷ 最新一季總資產；四季不齊的不列。"""
