@@ -34,6 +34,7 @@ BUFFER_MODES, BUF = ("stable",), 2
 PICKS = config.ROOT / "history" / "picks"
 N, BIG, LARGE = 10, 50, 150
 ISSUE_MODES, ISSUE_MAX = ("stable",), 0.10
+LEV_MODES = ("balanced",)   # 2026-12-28 研究 ballev BLV：均衡型（自己那一半）只剔除負債比大增，不剔除增資
 LEV_UP = 0.10   # 2026-12-27 研究 stlev LV10：負債比一年上升 ≥ 10 個百分點，穩健型同樣剔除
 CP_MODES = ("stable",)
 MIX = {"balanced": ("stable", 0.5)}   # 均衡＝一半穩健名單＋一半均衡名單
@@ -180,14 +181,14 @@ def weights(rows: list[dict], mode: str, prev: set[str] | frozenset = frozenset(
 
 
 def apply(rows: list[dict], picks: Path = PICKS, issued: set[str] | None = None, cp: dict | None = None,
-          sue: dict | None = None) -> dict:
+          sue: dict | None = None, lev: set[str] | None = None) -> dict:
     """改寫穩健、均衡型的推薦名次（ai.rec[mode].rank），並記錄每檔建議比重。回傳摘要給 snapshot。"""
     by = {r["stock_id"]: r for r in rows}
     asof = max((str(r.get("date") or "")[:10] for r in rows), default="") or config.today().isoformat()
     info, got = {}, {}
     for mode in MODES:
         prev = previous(mode, asof, picks) if mode in BUFFER_MODES else set()
-        drop = (issued or set()) if mode in ISSUE_MODES else set()
+        drop = (issued or set()) if mode in ISSUE_MODES else (lev or set()) if mode in LEV_MODES else set()
         w = weights(rows, mode, prev, drop, cp if mode in CP_MODES else None, sue if mode in CP_MODES else None)
         if not w:
             continue

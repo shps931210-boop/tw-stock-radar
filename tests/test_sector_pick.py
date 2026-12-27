@@ -87,6 +87,13 @@ class Issue(unittest.TestCase):
         self.assertEqual(info["modes"]["stable"]["issue_excluded"], ["0000"])
         self.assertIn("issue_excluded", by["0000"]["ai"]["rec"]["stable"])
 
+    def test_balanced_drops_leverage(self):
+        R = Sector().rows()
+        with tempfile.TemporaryDirectory() as t:
+            info = SP.apply(R, picks=Path(t), issued={"0000"}, lev={"0000"})
+        self.assertNotIn("0000", info["modes"]["stable"]["weights"])
+        self.assertNotIn("0000", info["modes"]["balanced"]["weights"])
+
     def test_issuers_from_share_capital(self):
         import sqlite3
         from unittest import mock

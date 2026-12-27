@@ -354,9 +354,11 @@ def build(demo: bool = False) -> dict:
         print(f"issuers 略過：{e}")
         issued = set()
     try:   # 2026-12-27 穩健型也剔除負債比一年上升 10 個百分點以上（使用者同意後上線）
-        issued = issued | sector_pick.leverage_up(dbname)
+        lev = sector_pick.leverage_up(dbname)
     except Exception as e:
         print(f"leverage_up 略過：{e}")
+        lev = set()
+    issued = issued | lev   # 2026-12-28 均衡型自己那一半也剔除負債比大增（lev，使用者同意後上線）
     try:   # 2026-12-12 穩健型產業內加入現金獲利能力排序（使用者同意）
         cash = sector_pick.cash_profit(dbname)
     except Exception as e:
@@ -367,7 +369,7 @@ def build(demo: bool = False) -> dict:
     except Exception as e:
         print(f"sue_latest 略過：{e}")
         sue = {}
-    sector_info = sector_pick.apply(rows, issued=issued, cp=cash, sue=sue)
+    sector_info = sector_pick.apply(rows, issued=issued, cp=cash, sue=sue, lev=lev)
     from . import agg_r2   # 2026-12-15 積極型一半原本名單＋一半 R2（使用者同意）
     try:
         r2_sig, r2_ids = agg_r2.r2_list()
