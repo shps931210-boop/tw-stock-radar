@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T03:24:56",
+ "generated_at": "2026-12-29T07:31:47",
  "quarter": "2026-Q3",
  "announced": 1996,
  "synced": 1992,
@@ -20,11 +20,11 @@
    "name": "嘉里大榮",
    "period": "2026-Q3",
    "first_seen": "2026-11-17T10:28:36",
-   "attempts": 12,
+   "attempts": 13,
    "eps": 1.56,
    "status": "waiting_source",
    "slow": false,
-   "last_try": "2026-12-26T03:20:42",
+   "last_try": "2026-12-29T07:19:53",
    "corrected_at": null,
    "note": "資料庫和官方累計數字不一致：營業收入 資料庫 10,933,558 千元／官方 12,701,169 千元"
   },
@@ -33,11 +33,11 @@
    "name": "諾貝兒",
    "period": "2026-Q3",
    "first_seen": "2026-11-17T10:28:36",
-   "attempts": 11,
+   "attempts": 12,
    "eps": 4.77,
    "status": "waiting_source",
    "slow": false,
-   "last_try": "2026-12-26T03:20:48",
+   "last_try": "2026-12-29T07:19:59",
    "corrected_at": null,
    "note": "資料庫和官方累計數字不一致：營業收入 資料庫 2,654,509 千元／官方 2,825,823 千元"
   },
@@ -46,11 +46,11 @@
    "name": "大略-KY",
    "period": "2026-Q3",
    "first_seen": "2026-11-17T23:54:39",
-   "attempts": 10,
+   "attempts": 11,
    "eps": -0.7,
    "status": "waiting_source",
    "slow": false,
-   "last_try": "2026-12-26T03:20:51",
+   "last_try": "2026-12-29T07:20:02",
    "corrected_at": null,
    "note": "資料庫和官方累計數字不一致：本期淨利 資料庫 -61,313 千元／官方 -50,261 千元"
   },
@@ -59,11 +59,11 @@
    "name": "全達",
    "period": "2026-Q3",
    "first_seen": "2026-11-17T23:54:39",
-   "attempts": 12,
+   "attempts": 13,
    "eps": -0.58,
    "status": "waiting_source",
    "slow": false,
-   "last_try": "2026-12-26T03:20:45",
+   "last_try": "2026-12-29T07:19:56",
    "corrected_at": null,
    "note": "資料庫和官方累計數字不一致：營業收入 資料庫 1,083,957 千元／官方 1,058,513 千元"
   }
@@ -5074,6 +5074,19 @@
   {
    "stock_id": "4804",
    "period": "2026-Q2",
+   "detected_at": "2026-12-29T07:20:02",
+   "fields": {
+    "source": "拒絕寫入",
+    "reason": "新抓到的數字和官方公告不一致，資料庫原本的數字和官方一致，保留原本的",
+    "net_income": [
+     -44659,
+     -55781.0
+    ]
+   }
+  },
+  {
+   "stock_id": "4804",
+   "period": "2026-Q2",
    "detected_at": "2026-12-26T03:20:51",
    "fields": {
     "source": "拒絕寫入",
@@ -5777,21 +5790,10 @@
      14049000.0
     ]
    }
-  },
-  {
-   "stock_id": "8279",
-   "period": "2017-Q2",
-   "detected_at": "2026-12-19T03:14:11",
-   "fields": {
-    "net_income": [
-     64854000.0,
-     44453000.0
-    ]
-   }
   }
  ],
  "detect": {
-  "at": "2026-12-29T03:21:10",
+  "at": "2026-12-29T07:19:49",
   "endpoints_ok": 12,
   "endpoints": 12,
   "stocks": 1995,

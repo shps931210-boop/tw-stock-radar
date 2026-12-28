@@ -7,7 +7,7 @@
    "key": "nm:lgbm_study:t_excess",
    "created": "2026-10-22",
    "status": "待研究",
-   "question": "目標一：直接預測 20 日超額報酬（每天截掉頭尾 1%）：方向較好（每期 1.12%，t 1.32）但證據不足，要不要放進影子預測累積真實前瞻？",
+   "question": "目標一：直接預測 20 日超額報酬（每天截掉頭尾 1%）：方向較好（每期 1.3%，t 1.61）但證據不足，要不要放進影子預測累積真實前瞻？",
    "goal": "G1",
    "goal_text": "G1（P0）提高 20 日 AI 選股的成本後超額報酬",
    "hypothesis": "待驗證假設：目標一：直接預測 20 日超額報酬（每天截掉頭尾 1%）：方向較好（每期 0.93%，t 1.03）但證據不足，要不要放進影子預測累積真實前瞻？",
@@ -20,16 +20,16 @@
    "action": "target",
    "allowed": true,
    "needs_human": false,
-   "last_seen": "2026-12-24",
-   "priority": 1.6,
-   "prior_failed_experiments": 2
+   "last_seen": "2026-12-28",
+   "priority": 1.2,
+   "prior_failed_experiments": 3
   },
   {
    "id": "RT-20261022-002",
    "key": "nm:lgbm_study:t_riskadj",
    "created": "2026-10-22",
    "status": "待研究",
-   "question": "目標三：超額報酬 ÷ 已知的一年波動率（風險調整）：方向較好（每期 0.11%，t 0.14）但證據不足，要不要放進影子預測累積真實前瞻？",
+   "question": "目標三：超額報酬 ÷ 已知的一年波動率（風險調整）：方向較好（每期 0.27%，t 0.36）但證據不足，要不要放進影子預測累積真實前瞻？",
    "goal": "G1",
    "goal_text": "G1（P0）提高 20 日 AI 選股的成本後超額報酬",
    "hypothesis": "待驗證假設：目標三：超額報酬 ÷ 已知的一年波動率（風險調整）：方向較好（每期 0.42%，t 0.58）但證據不足，要不要放進影子預測累積真實前瞻？",
@@ -42,16 +42,16 @@
    "action": "target",
    "allowed": true,
    "needs_human": false,
-   "last_seen": "2026-12-24",
-   "priority": 1.6,
-   "prior_failed_experiments": 2
+   "last_seen": "2026-12-28",
+   "priority": 1.2,
+   "prior_failed_experiments": 3
   },
   {
    "id": "RT-20261022-003",
    "key": "nm:lgbm_study:w_25",
    "created": "2026-10-22",
    "status": "待研究",
-   "question": "只用最近 25 個訊號日訓練（約 1 年）：方向較好（每期 0.22%，t 0.43）但證據不足，要不要放進影子預測累積真實前瞻？",
+   "question": "只用最近 25 個訊號日訓練（約 1 年）：方向較好（每期 0.37%，t 0.77）但證據不足，要不要放進影子預測累積真實前瞻？",
    "goal": "G1",
    "goal_text": "G1（P0）提高 20 日 AI 選股的成本後超額報酬",
    "hypothesis": "待驗證假設：只用最近 25 個訊號日訓練（約 1 年）：方向較好（每期 0.45%，t 0.84）但證據不足，要不要放進影子預測累積真實前瞻？",
@@ -64,9 +64,9 @@
    "action": "target",
    "allowed": true,
    "needs_human": false,
-   "last_seen": "2026-12-24",
-   "priority": 1.6,
-   "prior_failed_experiments": 2
+   "last_seen": "2026-12-28",
+   "priority": 1.2,
+   "prior_failed_experiments": 3
   },
   {
    "id": "RT-20261022-004",
@@ -95,7 +95,7 @@
    "key": "nm:lgbm_study:w_100",
    "created": "2026-10-22",
    "status": "待研究",
-   "question": "只用最近 100 個訊號日訓練（約 4 年）：方向較好（每期 0.17%，t 0.62）但證據不足，要不要放進影子預測累積真實前瞻？",
+   "question": "只用最近 100 個訊號日訓練（約 4 年）：方向較好（每期 0.29%，t 1.13）但證據不足，要不要放進影子預測累積真實前瞻？",
    "goal": "G1",
    "goal_text": "G1（P0）提高 20 日 AI 選股的成本後超額報酬",
    "hypothesis": "待驗證假設：只用最近 100 個訊號日訓練（約 4 年）：方向較好（每期 0.12%，t 0.37）但證據不足，要不要放進影子預測累積真實前瞻？",
@@ -108,9 +108,9 @@
    "action": "target",
    "allowed": true,
    "needs_human": false,
-   "last_seen": "2026-12-24",
-   "priority": 1.6,
-   "prior_failed_experiments": 2
+   "last_seen": "2026-12-28",
+   "priority": 1.2,
+   "prior_failed_experiments": 3
   },
   {
    "id": "RT-20261022-006",
@@ -139,7 +139,7 @@
    "key": "nm:lgbm_study:ens_v21",
    "created": "2026-10-22",
    "status": "待研究",
-   "question": "融合：基準 LightGBM 和 V21 的百分位平均：方向較好（每期 0.55%，t 1.1）但證據不足，要不要放進影子預測累積真實前瞻？",
+   "question": "融合：基準 LightGBM 和 V21 的百分位平均：方向較好（每期 0.15%，t 0.32）但證據不足，要不要放進影子預測累積真實前瞻？",
    "goal": "G1",
    "goal_text": "G1（P0）提高 20 日 AI 選股的成本後超額報酬",
    "hypothesis": "待驗證假設：融合：基準 LightGBM 和 V21 的百分位平均：方向較好（每期 0.35%，t 0.74）但證據不足，要不要放進影子預測累積真實前瞻？",
@@ -152,16 +152,16 @@
    "action": "target",
    "allowed": true,
    "needs_human": false,
-   "last_seen": "2026-12-04",
-   "priority": 2.4,
-   "prior_failed_experiments": 1
+   "last_seen": "2026-12-28",
+   "priority": 1.2,
+   "prior_failed_experiments": 3
   },
   {
    "id": "RT-20261022-008",
    "key": "nm:portfolio_study:top5",
    "created": "2026-10-22",
    "status": "待研究",
-   "question": "前 5 名等權重：方向較好（每期 0.18%，t 0.54）但證據不足，要不要放進影子預測累積真實前瞻？",
+   "question": "前 5 名等權重：方向較好（每期 0.57%，t 1.4）但證據不足，要不要放進影子預測累積真實前瞻？",
    "goal": "G1",
    "goal_text": "G1（P0）提高 20 日 AI 選股的成本後超額報酬",
    "hypothesis": "待驗證假設：前 5 名等權重：方向較好（每期 0.44%，t 1.1）但證據不足，要不要放進影子預測累積真實前瞻？",
@@ -174,7 +174,7 @@
    "action": "portfolio_rule",
    "allowed": true,
    "needs_human": false,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 1.6,
    "prior_failed_experiments": 2
   },
@@ -227,7 +227,7 @@
    "key": "nm:portfolio_study:liq_w",
    "created": "2026-10-22",
    "status": "待研究",
-   "question": "前 10 名，成交金額越大權重越高（流動性加權）：方向較好（每期 0.38%，t 0.83）但證據不足，要不要放進影子預測累積真實前瞻？",
+   "question": "前 10 名，成交金額越大權重越高（流動性加權）：方向較好（每期 0.26%，t 0.59）但證據不足，要不要放進影子預測累積真實前瞻？",
    "goal": "G1",
    "goal_text": "G1（P0）提高 20 日 AI 選股的成本後超額報酬",
    "hypothesis": "待驗證假設：前 10 名，成交金額越大權重越高（流動性加權）：方向較好（每期 0.12%，t 0.24）但證據不足，要不要放進影子預測累積真實前瞻？",
@@ -240,7 +240,7 @@
    "action": "portfolio_rule",
    "allowed": true,
    "needs_human": false,
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-28",
    "priority": 1.6,
    "prior_failed_experiments": 2
   },
@@ -293,7 +293,7 @@
    "key": "nm:portfolio_study:buffer",
    "created": "2026-10-22",
    "status": "待研究",
-   "question": "前 10 名，但原本持股只要還在前 30 名就續抱（降低換股）：方向較好（每期 0.52%，t 2.07）但證據不足，要不要放進影子預測累積真實前瞻？",
+   "question": "前 10 名，但原本持股只要還在前 30 名就續抱（降低換股）：方向較好（每期 0.16%，t 0.63）但證據不足，要不要放進影子預測累積真實前瞻？",
    "goal": "G1",
    "goal_text": "G1（P0）提高 20 日 AI 選股的成本後超額報酬",
    "hypothesis": "待驗證假設：前 10 名，但原本持股只要還在前 30 名就續抱（降低換股）：方向較好（每期 0.21%，t 1.05）但證據不足，要不要放進影子預測累積真實前瞻？",
@@ -306,16 +306,16 @@
    "action": "portfolio_rule",
    "allowed": true,
    "needs_human": false,
-   "last_seen": "2026-12-04",
-   "priority": 2.4,
-   "prior_failed_experiments": 1
+   "last_seen": "2026-12-28",
+   "priority": 1.6,
+   "prior_failed_experiments": 2
   },
   {
    "id": "RT-20261022-015",
    "key": "tpl:regime:up_calm",
    "created": "2026-10-22",
    "status": "待研究",
-   "question": "前 10 名在「多頭・平穩」時每期落後 0050 2.26%（t -2.27，24 期）：這種環境要不要減碼或改持 0050？",
+   "question": "前 10 名在「多頭・平穩」時每期落後 0050 1.69%（t -2.17，24 期）：這種環境要不要減碼或改持 0050？",
    "goal": "G8",
    "goal_text": "G8（P1）提升 5 日、60 日預測能力；不同市場環境下更穩定",
    "hypothesis": "待驗證假設：模型只在某種市場環境有效，在其他環境應該降低持股或改用 0050",
@@ -329,7 +329,7 @@
    "allowed": true,
    "needs_human": false,
    "template": "regime",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 2.4,
    "prior_failed_experiments": 0
   },
@@ -338,7 +338,7 @@
    "key": "tpl:big_loss:vol_1y",
    "created": "2026-10-22",
    "status": "待研究",
-   "question": "重大損失的持股一年波動百分位平均 56.2（其他 41.3，t 4.13）：事先排除這類股票能不能降低虧損又不傷報酬？",
+   "question": "重大損失的持股一年波動百分位平均 55.4（其他 40.1，t 4.21）：事先排除這類股票能不能降低虧損又不傷報酬？",
    "goal": "G4",
    "goal_text": "G4（P0）降低重大虧損",
    "hypothesis": "待驗證假設：重大損失的持股有共同特徵，事先排除可以降低尾端虧損又不傷報酬",
@@ -352,7 +352,7 @@
    "allowed": true,
    "needs_human": false,
    "template": "big_loss",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 7.2,
    "prior_failed_experiments": 0
   },
@@ -581,7 +581,7 @@
    "key": "nm:portfolio_study:uncert",
    "created": "2026-11-02",
    "status": "待研究",
-   "question": "前 10 名，模型意見越一致權重越高（不確定性加權）：方向較好（每期 0.02%，t 0.1）但證據不足，要不要放進影子預測累積真實前瞻？",
+   "question": "前 10 名，模型意見越一致權重越高（不確定性加權）：方向較好（每期 0.01%，t 0.03）但證據不足，要不要放進影子預測累積真實前瞻？",
    "goal": "G1",
    "goal_text": "G1（P0）提高 20 日 AI 選股的成本後超額報酬",
    "hypothesis": "待驗證假設：前 10 名，模型意見越一致權重越高（不確定性加權）：方向較好（每期 0.01%，t 0.03）但證據不足，要不要放進影子預測累積真實前瞻？",
@@ -594,7 +594,7 @@
    "action": "portfolio_rule",
    "allowed": true,
    "needs_human": false,
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-28",
    "priority": 1.6,
    "prior_failed_experiments": 2
   },
@@ -660,7 +660,7 @@
    "action": "data",
    "allowed": false,
    "needs_human": true,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 6.0,
    "prior_failed_experiments": 0
   },
@@ -682,7 +682,7 @@
    "action": "data",
    "allowed": false,
    "needs_human": true,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 6.0,
    "prior_failed_experiments": 0
   },
@@ -704,7 +704,7 @@
    "action": "data",
    "allowed": false,
    "needs_human": true,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 6.0,
    "prior_failed_experiments": 0
   },
@@ -726,7 +726,7 @@
    "action": "data",
    "allowed": false,
    "needs_human": true,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 6.0,
    "prior_failed_experiments": 0
   },
@@ -748,7 +748,7 @@
    "action": "data",
    "allowed": false,
    "needs_human": true,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 4.0,
    "prior_failed_experiments": 0
   },
@@ -770,7 +770,7 @@
    "action": "data",
    "allowed": false,
    "needs_human": true,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 4.0,
    "prior_failed_experiments": 0
   },
@@ -792,7 +792,7 @@
    "action": "data",
    "allowed": false,
    "needs_human": true,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 6.0,
    "prior_failed_experiments": 0
   },
@@ -814,7 +814,7 @@
    "action": "data",
    "allowed": false,
    "needs_human": true,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 4.0,
    "prior_failed_experiments": 0
   },
@@ -836,7 +836,7 @@
    "action": "data",
    "allowed": false,
    "needs_human": true,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 4.0,
    "prior_failed_experiments": 0
   },
@@ -858,7 +858,7 @@
    "action": "data",
    "allowed": false,
    "needs_human": true,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 2.8,
    "prior_failed_experiments": 0
   },
@@ -880,7 +880,7 @@
    "action": "data",
    "allowed": false,
    "needs_human": true,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 2.4,
    "prior_failed_experiments": 0
   },
@@ -902,7 +902,7 @@
    "action": "data",
    "allowed": false,
    "needs_human": true,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 2.4,
    "prior_failed_experiments": 0
   },
@@ -924,7 +924,7 @@
    "action": "data",
    "allowed": false,
    "needs_human": true,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 6.0,
    "prior_failed_experiments": 0
   },
@@ -946,7 +946,7 @@
    "action": "data",
    "allowed": false,
    "needs_human": true,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 3.2,
    "prior_failed_experiments": 0
   },
@@ -968,7 +968,7 @@
    "action": "data",
    "allowed": false,
    "needs_human": true,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 2.4,
    "prior_failed_experiments": 0
   },
@@ -990,7 +990,7 @@
    "action": "data",
    "allowed": false,
    "needs_human": true,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 3.6,
    "prior_failed_experiments": 0
   },
@@ -1012,7 +1012,7 @@
    "action": "data",
    "allowed": false,
    "needs_human": true,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 2.4,
    "prior_failed_experiments": 0
   },
@@ -1034,7 +1034,7 @@
    "action": "data",
    "allowed": false,
    "needs_human": true,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 2.4,
    "prior_failed_experiments": 0
   },
@@ -1056,7 +1056,7 @@
    "action": "data",
    "allowed": false,
    "needs_human": true,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 4.0,
    "prior_failed_experiments": 0
   },
@@ -1078,7 +1078,7 @@
    "action": "data",
    "allowed": false,
    "needs_human": true,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 4.0,
    "prior_failed_experiments": 0
   },
@@ -1100,7 +1100,7 @@
    "action": "data",
    "allowed": false,
    "needs_human": true,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 4.0,
    "prior_failed_experiments": 0
   },
@@ -1122,7 +1122,7 @@
    "action": "data",
    "allowed": false,
    "needs_human": true,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 2.4,
    "prior_failed_experiments": 0
   },
@@ -1144,7 +1144,7 @@
    "action": "data",
    "allowed": false,
    "needs_human": true,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 4.0,
    "prior_failed_experiments": 0
   },
@@ -1166,7 +1166,7 @@
    "action": "data",
    "allowed": false,
    "needs_human": true,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 4.0,
    "prior_failed_experiments": 0
   },
@@ -1188,7 +1188,7 @@
    "action": "data",
    "allowed": false,
    "needs_human": true,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 6.0,
    "prior_failed_experiments": 0
   },
@@ -1210,7 +1210,7 @@
    "action": "data",
    "allowed": false,
    "needs_human": true,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 4.0,
    "prior_failed_experiments": 0
   },
@@ -1232,7 +1232,7 @@
    "action": "data",
    "allowed": false,
    "needs_human": true,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 4.0,
    "prior_failed_experiments": 0
   },
@@ -1241,7 +1241,7 @@
    "key": "q:industry:lgbm:電子零組件業",
    "created": "2026-11-27",
    "status": "待研究",
-   "question": "電子零組件業 是 lgbm 前 10 名裡拖累最多的產業（67 筆，平均超額 -14.71%）：下次每週研究比較加不加產業上限",
+   "question": "電子零組件業 是 lgbm 前 10 名裡拖累最多的產業（70 筆，平均超額 -14.84%）：下次每週研究比較加不加產業上限",
    "goal": "G4",
    "goal_text": "G4（P0）降低重大虧損",
    "hypothesis": "待驗證假設：電子零組件業 是 lgbm 前 10 名裡拖累最多的產業（31 筆，平均超額 -23.90%）：下次每週研究比較加不加產業上限",
@@ -1254,7 +1254,7 @@
    "action": "portfolio_rule",
    "allowed": true,
    "needs_human": false,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 8.0,
    "prior_failed_experiments": 0
   },
@@ -1276,7 +1276,7 @@
    "action": "portfolio_rule",
    "allowed": true,
    "needs_human": false,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 8.0,
    "prior_failed_experiments": 0
   },
@@ -1298,7 +1298,7 @@
    "action": "data",
    "allowed": false,
    "needs_human": true,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 4.0,
    "prior_failed_experiments": 0
   },
@@ -1320,7 +1320,7 @@
    "action": "data",
    "allowed": false,
    "needs_human": true,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 4.0,
    "prior_failed_experiments": 0
   },
@@ -1365,7 +1365,7 @@
    "action": "data",
    "allowed": false,
    "needs_human": true,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 4.0,
    "prior_failed_experiments": 0
   },
@@ -1374,7 +1374,7 @@
    "key": "tpl:big_loss:earnings_yield",
    "created": "2026-12-14",
    "status": "待研究",
-   "question": "重大損失的持股盈餘殖利率百分位平均 47.4（其他 57.3，t -2.96）：事先排除這類股票能不能降低虧損又不傷報酬？",
+   "question": "重大損失的持股盈餘殖利率百分位平均 48.4（其他 59.0，t -3.19）：事先排除這類股票能不能降低虧損又不傷報酬？",
    "goal": "G4",
    "goal_text": "G4（P0）降低重大虧損",
    "hypothesis": "待驗證假設：重大損失的持股有共同特徵，事先排除可以降低尾端虧損又不傷報酬",
@@ -1388,7 +1388,7 @@
    "allowed": true,
    "needs_human": false,
    "template": "big_loss",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 7.2,
    "prior_failed_experiments": 0
   },
@@ -1410,7 +1410,7 @@
    "action": "portfolio_rule",
    "allowed": true,
    "needs_human": false,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 5.6,
    "prior_failed_experiments": 0
   },
@@ -1432,12 +1432,12 @@
    "action": "data",
    "allowed": false,
    "needs_human": true,
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-28",
    "priority": 3.6,
    "prior_failed_experiments": 0
   }
  ],
- "updated": "2026-12-24",
+ "updated": "2026-12-28",
  "top": [
   "RT-20261028-020",
   "RT-20261028-017",
