@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T08:59:21",
+ "generated_at": "2026-12-29T23:06:17",
  "summary": {
   "first": "2026-10-16",
-  "last_data": "2026-12-28",
+  "last_data": "2026-12-29",
   "today": "2026-12-29",
-  "expected": 49,
-  "sealed": 44,
-  "on_time": 43,
+  "expected": 50,
+  "sealed": 45,
+  "on_time": 44,
   "missing": [
    "2026-11-09",
    "2026-11-10",
@@ -23,7 +23,7 @@
    "2026-11-13"
   ],
   "unexplained": [],
-  "picks": 44,
+  "picks": 45,
   "pre_open": 10,
   "pre_open_on_time": 10,
   "pre_open_note": "盤前版＝盤前情報：開盤前依隔夜國際市場與收盤後公告更新風險標示，AI 分數沿用前一天收盤後封存的正式預測（還沒有驗證過的事件模型不改分數）。正式前瞻預測是收盤後封存、隔天開盤前就已存在的那一份。",
@@ -42,27 +42,27 @@
    }
   ],
   "matured": {
-   "5": 38,
-   "20": 23,
+   "5": 39,
+   "20": 24,
    "60": 0
   },
   "scorecard": {
-   "generated_at": "2026-12-29T00:27:59",
-   "days": 44,
-   "last": "2026-12-28",
+   "generated_at": "2026-12-29T23:04:09",
+   "days": 45,
+   "last": "2026-12-29",
    "matured": {
-    "5": 37,
-    "20": 22,
+    "5": 38,
+    "20": 23,
     "60": 0
    }
   },
   "next_due": {
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "horizon": "20"
   },
   "matured_on_time": {
-   "5": 37,
-   "20": 22,
+   "5": 38,
+   "20": 23,
    "60": 0
   },
   "scorecard_lag": {},
@@ -887,7 +887,7 @@
     },
     "20": {
      "due": "2026-12-29",
-     "matured": false
+     "matured": true
     },
     "60": {
      "due": "2027-03-04",
@@ -1309,7 +1309,7 @@
    "maturity": {
     "5": {
      "due": "2026-12-29",
-     "matured": false
+     "matured": true
     },
     "20": {
      "due": "2027-01-20",
@@ -1470,10 +1470,15 @@
    "date": "2026-12-29",
    "trading": true,
    "entry": "2026-12-30",
-   "picks": false,
+   "picks": true,
    "pre_open": false,
-   "sealed": false,
-   "reason": "今天的收盤資料還沒更新（完整更新後才會封存）",
+   "sealed": true,
+   "generated_at": "2026-12-29T23:03:27",
+   "on_time": true,
+   "model_version": "2026-12-26-5e269bbcf9",
+   "n": 719,
+   "status": "experimental",
+   "data_ok": true,
    "maturity": {
     "5": {
      "due": "2027-01-07",
