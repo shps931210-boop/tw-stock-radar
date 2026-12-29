@@ -1,0 +1,347 @@
+{
+ "generated_at": "2026-12-29T13:30:14",
+ "db_prices_to": "2026-12-24",
+ "periods": 89,
+ "bench": {
+  "dev_total": 188.5,
+  "holdout_total": 91.1
+ },
+ "results": {
+  "S0 舊前10": {
+   "dev": -0.45,
+   "t": -0.74,
+   "halves": [
+    -1.03,
+    0.12
+   ],
+   "holdout": -3.85,
+   "vs_prior": null,
+   "prior": null,
+   "dev_total": 112.2,
+   "holdout_total": -15.1,
+   "mdd": -38.7,
+   "tsmc_w_holdout": 7.3
+  },
+  "S1 產業權重": {
+   "dev": -0.31,
+   "t": -0.7,
+   "halves": [
+    0.02,
+    -0.63
+   ],
+   "holdout": -1.02,
+   "vs_prior": {
+    "dev": 0.14,
+    "t": 0.25,
+    "halves": [
+     1.04,
+     -0.75
+    ],
+    "holdout": 2.83
+   },
+   "prior": "S0 舊前10",
+   "dev_total": 131.5,
+   "holdout_total": 47.9,
+   "mdd": -37.2,
+   "tsmc_w_holdout": 11.6
+  },
+  "S2 +續抱": {
+   "dev": -0.36,
+   "t": -0.83,
+   "halves": [
+    -0.13,
+    -0.59
+   ],
+   "holdout": -0.47,
+   "vs_prior": {
+    "dev": -0.05,
+    "t": -0.25,
+    "halves": [
+     -0.15,
+     0.04
+    ],
+    "holdout": 0.55
+   },
+   "prior": "S1 產業權重",
+   "dev_total": 123.2,
+   "holdout_total": 68.0,
+   "mdd": -35.3,
+   "tsmc_w_holdout": 11.6
+  },
+  "S3 +剔除增資": {
+   "dev": -0.31,
+   "t": -0.7,
+   "halves": [
+    -0.04,
+    -0.57
+   ],
+   "holdout": -0.34,
+   "vs_prior": {
+    "dev": 0.06,
+    "t": 1.23,
+    "halves": [
+     0.1,
+     0.01
+    ],
+    "holdout": 0.13
+   },
+   "prior": "S2 +續抱",
+   "dev_total": 131.7,
+   "holdout_total": 72.9,
+   "mdd": -31.6,
+   "tsmc_w_holdout": 11.6
+  },
+  "S4 +現金獲利": {
+   "dev": -0.13,
+   "t": -0.31,
+   "halves": [
+    -0.31,
+    0.05
+   ],
+   "holdout": -0.58,
+   "vs_prior": {
+    "dev": 0.18,
+    "t": 0.87,
+    "halves": [
+     -0.27,
+     0.62
+    ],
+    "holdout": -0.24
+   },
+   "prior": "S3 +剔除增資",
+   "dev_total": 166.0,
+   "holdout_total": 62.4,
+   "mdd": -25.7,
+   "tsmc_w_holdout": 11.6
+  },
+  "S5 +EPS驚喜": {
+   "dev": 0.04,
+   "t": 0.09,
+   "halves": [
+    0.36,
+    -0.28
+   ],
+   "holdout": -0.29,
+   "vs_prior": {
+    "dev": 0.16,
+    "t": 0.93,
+    "halves": [
+     0.67,
+     -0.33
+    ],
+    "holdout": 0.29
+   },
+   "prior": "S4 +現金獲利",
+   "dev_total": 196.6,
+   "holdout_total": 74.7,
+   "mdd": -24.3,
+   "tsmc_w_holdout": 11.6
+  },
+  "S6 +負債比(現行)": {
+   "dev": 0.0,
+   "t": 0.01,
+   "halves": [
+    0.38,
+    -0.37
+   ],
+   "holdout": -0.29,
+   "vs_prior": {
+    "dev": -0.03,
+    "t": -0.45,
+    "halves": [
+     0.02,
+     -0.09
+    ],
+    "holdout": 0.0
+   },
+   "prior": "S5 +EPS驚喜",
+   "dev_total": 190.5,
+   "holdout_total": 74.7,
+   "mdd": -24.1,
+   "tsmc_w_holdout": 11.6
+  },
+  "B0 舊前10": {
+   "dev": -0.08,
+   "t": -0.08,
+   "halves": [
+    -0.6,
+    0.43
+   ],
+   "holdout": -2.77,
+   "vs_prior": null,
+   "prior": null,
+   "dev_total": 147.7,
+   "holdout_total": 1.6,
+   "mdd": -43.8,
+   "tsmc_w_holdout": 3.6
+  },
+  "B1 產業權重": {
+   "dev": -0.12,
+   "t": -0.21,
+   "halves": [
+    0.29,
+    -0.52
+   ],
+   "holdout": -0.86,
+   "vs_prior": {
+    "dev": -0.05,
+    "t": -0.05,
+    "halves": [
+     0.88,
+     -0.95
+    ],
+    "holdout": 1.91
+   },
+   "prior": "B0 舊前10",
+   "dev_total": 152.4,
+   "holdout_total": 49.8,
+   "mdd": -43.3,
+   "tsmc_w_holdout": 11.6
+  },
+  "B2 一半穩健(現行)": {
+   "dev": -0.06,
+   "t": -0.13,
+   "halves": [
+    0.34,
+    -0.44
+   ],
+   "holdout": -0.53,
+   "vs_prior": {
+    "dev": 0.07,
+    "t": 0.3,
+    "halves": [
+     0.05,
+     0.08
+    ],
+    "holdout": 0.33
+   },
+   "prior": "B1 產業權重",
+   "dev_total": 174.2,
+   "holdout_total": 65.8,
+   "mdd": -32.9,
+   "tsmc_w_holdout": 11.6
+  },
+  "A0 舊前10": {
+   "dev": 0.95,
+   "t": 0.9,
+   "halves": [
+    0.74,
+    1.16
+   ],
+   "holdout": -2.02,
+   "vs_prior": null,
+   "prior": null,
+   "dev_total": 355.7,
+   "holdout_total": -1.7,
+   "mdd": -57.2,
+   "tsmc_w_holdout": 0.9
+  },
+  "A1 同產業≤2": {
+   "dev": 1.21,
+   "t": 1.15,
+   "halves": [
+    0.82,
+    1.6
+   ],
+   "holdout": -0.79,
+   "vs_prior": {
+    "dev": 0.26,
+    "t": 1.24,
+    "halves": [
+     0.08,
+     0.44
+    ],
+    "holdout": 1.23
+   },
+   "prior": "A0 舊前10",
+   "dev_total": 441.7,
+   "holdout_total": 25.4,
+   "mdd": -54.5,
+   "tsmc_w_holdout": 0.9
+  },
+  "A2 +營收驚喜排序": {
+   "dev": 1.75,
+   "t": 1.56,
+   "halves": [
+    2.49,
+    1.03
+   ],
+   "holdout": -0.78,
+   "vs_prior": {
+    "dev": 0.54,
+    "t": 1.06,
+    "halves": [
+     1.67,
+     -0.56
+    ],
+    "holdout": 0.01
+   },
+   "prior": "A1 同產業≤2",
+   "dev_total": 635.5,
+   "holdout_total": 26.4,
+   "mdd": -50.3,
+   "tsmc_w_holdout": 0.0
+  },
+  "A3 +一半S13": {
+   "dev": 1.75,
+   "t": 1.65,
+   "halves": [
+    2.58,
+    0.93
+   ],
+   "holdout": -0.26,
+   "vs_prior": {
+    "dev": -0.0,
+    "t": -0.01,
+    "halves": [
+     0.09,
+     -0.1
+    ],
+    "holdout": 0.52
+   },
+   "prior": "A2 +營收驚喜排序",
+   "dev_total": 646.4,
+   "holdout_total": 50.6,
+   "mdd": -43.8,
+   "tsmc_w_holdout": 0.0
+  },
+  "A4 +續抱(現行)": {
+   "dev": 1.69,
+   "t": 1.55,
+   "halves": [
+    2.09,
+    1.31
+   ],
+   "holdout": 0.62,
+   "vs_prior": {
+    "dev": -0.05,
+    "t": -0.25,
+    "halves": [
+     -0.49,
+     0.37
+    ],
+    "holdout": 0.89
+   },
+   "prior": "A3 +一半S13",
+   "dev_total": 616.5,
+   "holdout_total": 88.1,
+   "mdd": -34.2,
+   "tsmc_w_holdout": 0.0
+  },
+  "EQ 全市場等權": {
+   "dev": -0.45,
+   "t": -0.82,
+   "halves": [
+    -0.31,
+    -0.59
+   ],
+   "holdout": -2.04,
+   "vs_prior": null,
+   "prior": null,
+   "dev_total": 111.0,
+   "holdout_total": 19.9,
+   "mdd": -28.3,
+   "tsmc_w_holdout": 0.2
+  }
+ }
+}
