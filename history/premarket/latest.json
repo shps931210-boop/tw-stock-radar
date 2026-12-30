@@ -1,8 +1,8 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-29T19:35:23",
+ "generated_at": "2026-12-30T10:46:51",
  "quality": {
-  "checked_at": "2026-12-29T19:35:23",
+  "checked_at": "2026-12-30T10:46:51",
   "sources": {
    "calendar": {
     "label": "休市日曆",
@@ -11,12 +11,12 @@
    "announcements": {
     "label": "公司公告",
     "ok": true,
-    "detail": "上市 169 則、上櫃 53 則"
+    "detail": "上市 140 則、上櫃 53 則"
    },
    "news_at": {
     "label": "公告／新聞最後更新",
     "ok": true,
-    "detail": "2026-12-29T19:35:16"
+    "detail": "2026-12-30T10:46:44"
    },
    "global": {
     "label": "國際市場",
@@ -26,243 +26,59 @@
   },
   "source_ok": "3/4",
   "state": "degraded",
-  "duplicates_removed": 22,
-  "latest_event_at": "2026-12-29T10:30:00"
+  "duplicates_removed": 6,
+  "latest_event_at": "2026-12-29T22:46:00"
  },
  "upcoming_holidays": [
   "2027-01-01",
   "2027-02-04",
   "2027-02-05",
   "2027-02-06",
-  "2027-02-07"
+  "2027-02-07",
+  "2027-02-08"
  ],
- "target_date": "2026-12-30",
- "today": "2026-12-29",
+ "target_date": "2026-12-31",
+ "today": "2026-12-30",
  "today_trading": true,
  "calendar_ok": true,
- "last_close": "2026-12-28",
+ "last_close": "2026-12-29",
  "status": {
   "mode": "collect",
-  "target_date": "2026-12-30",
-  "since": "2026-12-28T13:30:00",
-  "events": 539,
-  "high": 9
+  "target_date": "2026-12-31",
+  "since": "2026-12-29T13:30:00",
+  "events": 130,
+  "high": 7
  },
  "risk": {
-  "level": "中性",
-  "score": 0,
+  "level": "偏高",
+  "score": 2,
   "reasons": [
-   "隔夜市場沒有明顯異常"
+   "費城半導體 -1.94%（2026-12-29）下跌",
+   "台積電 ADR -1.56%（2026-12-29）下跌"
   ],
   "stale": [
    "WTI 原油只到 2026-12-22"
   ],
-  "us_session_expected": "2026-12-28",
+  "us_session_expected": "2026-12-29",
   "method": "規則判讀：費半、台積電 ADR、那斯達克漲跌幅門檻＋匯率、油價、高重要性負面公告數；不是預測"
  },
- "flags": [
-  {
-   "id": "3105",
-   "name": "穩懋",
-   "industry": "半導體業",
-   "lists": [
-    "積極型第 15 名"
-   ],
-   "flag": "風險上升",
-   "reasons": [
-    "收盤後負面媒體報導：【11:31 即時新聞】穩懋(3105)亮燈漲停，違約交割與光通訊題材受關注"
-   ],
-   "event_ids": [
-    "25e5f53632e33371",
-    "022575709328bd56",
-    "5d5249c7cf83569e"
-   ]
-  },
-  {
-   "id": "2603",
-   "name": "長榮",
-   "industry": "航運業",
-   "lists": [
-    "穩健型第 3 名",
-    "均衡型第 7 名",
-    "積極型第 6 名"
-   ],
-   "flag": "重大訊息待確認",
-   "reasons": [
-    "收盤後重大訊息（經營層異動）：公告本公司總經理異動"
-   ],
-   "event_ids": [
-    "af70a864e212944c",
-    "2086dc4ed81a9ce1",
-    "deec20d6de8a3729"
-   ]
-  },
-  {
-   "id": "2059",
-   "name": "川湖",
-   "industry": "電子零組件業",
-   "lists": [
-    "均衡型第 17 名"
-   ],
-   "flag": "有新消息",
-   "reasons": [
-    "收盤後正面消息：【即時新聞】川湖(2059)營收年增174%亮燈，AI動能爆發還能追？（不調整分數）"
-   ],
-   "event_ids": [
-    "4f7d5de0ff1d5644",
-    "3e8937982b77f126",
-    "594bf85f20afc9ca"
-   ]
-  }
- ],
+ "flags": [],
  "events": [
   {
-   "id": "7727f69fcc375aa9",
-   "kind": "announcement",
-   "title": "公告本公司副總經理、代理發言人異動",
-   "source": "公開資訊觀測站（上市重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T14:00:00",
-   "first_seen_at": "2026-12-29T07:34:13",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T14:00:00",
-   "affected_tickers": [
-    "1538"
-   ],
-   "affected_industries": [
-    "電機機械"
-   ],
-   "event_type": "經營層異動",
-   "importance": 3,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": true
-  },
-  {
-   "id": "1f651e6881f5e361",
-   "kind": "announcement",
-   "title": "公告本公司董事長及總經理異動",
-   "source": "公開資訊觀測站（上市重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T14:15:00",
-   "first_seen_at": "2026-12-29T07:34:13",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T14:15:00",
-   "affected_tickers": [
-    "6873"
-   ],
-   "affected_industries": [
-    "綠能環保"
-   ],
-   "event_type": "經營層異動",
-   "importance": 3,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": true
-  },
-  {
-   "id": "47c88aae5988e504",
-   "kind": "announcement",
-   "title": "公告本公司副總經理職務異動",
-   "source": "公開資訊觀測站（上市重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T16:03:00",
-   "first_seen_at": "2026-12-29T07:34:13",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T16:03:00",
-   "affected_tickers": [
-    "1723"
-   ],
-   "affected_industries": [
-    "化學生技醫療"
-   ],
-   "event_type": "經營層異動",
-   "importance": 3,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": true
-  },
-  {
-   "id": "95558716bd8630ee",
-   "kind": "announcement",
-   "title": "代重要子公司台興電子企業股份有限公司公告 副總經理異動",
-   "source": "公開資訊觀測站（上市重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T16:48:00",
-   "first_seen_at": "2026-12-29T07:34:13",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T16:48:00",
-   "affected_tickers": [
-    "7788"
-   ],
-   "affected_industries": [
-    "電子工業"
-   ],
-   "event_type": "經營層異動",
-   "importance": 3,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": true
-  },
-  {
-   "id": "2b4dfda3de679034",
-   "kind": "announcement",
-   "title": "代子公司鏷偉科技(重慶)有限公司公告 現金減資退還股款",
-   "source": "公開資訊觀測站（上市重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T17:11:00",
-   "first_seen_at": "2026-12-29T07:34:13",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T17:11:00",
-   "affected_tickers": [
-    "2236"
-   ],
-   "affected_industries": [
-    "汽車工業"
-   ],
-   "event_type": "減資／私募",
-   "importance": 3,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": true
-  },
-  {
-   "id": "90e239ab03e53d61",
-   "kind": "announcement",
-   "title": "取消本公司115年12月14日董事會決議115年第1次私募 普通股訂價事宜",
-   "source": "公開資訊觀測站（上市重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T17:17:00",
-   "first_seen_at": "2026-12-29T07:34:13",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T17:17:00",
-   "affected_tickers": [
-    "3593"
-   ],
-   "affected_industries": [
-    "電子零組件業"
-   ],
-   "event_type": "減資／私募",
-   "importance": 3,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": true
-  },
-  {
-   "id": "af70a864e212944c",
+   "id": "5b002152c8cce337",
    "kind": "announcement",
    "title": "公告本公司總經理異動",
    "source": "公開資訊觀測站（上市重大訊息）",
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T17:37:00",
-   "first_seen_at": "2026-12-29T07:34:13",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T17:37:00",
+   "published_at": "2026-12-29T14:33:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T14:33:00",
    "affected_tickers": [
-    "2603"
+    "9924"
    ],
    "affected_industries": [
-    "航運業"
+    "居家生活"
    ],
    "event_type": "經營層異動",
    "importance": 3,
@@ -271,42 +87,42 @@
    "novel": false
   },
   {
-   "id": "1ae1159c6e649ebb",
+   "id": "7136abefaef02f1e",
    "kind": "announcement",
-   "title": "代子公司公告違反空氣污染防制法裁處罰鍰新台幣312萬元",
-   "source": "公開資訊觀測站（上櫃重大訊息）",
+   "title": "代子公司同興股份有限公司公告總經理異動",
+   "source": "公開資訊觀測站（上市重大訊息）",
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T17:52:00",
-   "first_seen_at": "2026-12-29T15:03:38",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T17:52:00",
+   "published_at": "2026-12-29T14:34:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T14:34:00",
    "affected_tickers": [
-    "6971"
+    "9924"
    ],
    "affected_industries": [
-    "綠能環保類"
+    "居家生活"
    ],
-   "event_type": "財務危機",
+   "event_type": "經營層異動",
    "importance": 3,
    "direction": "不確定",
    "confidence": "官方公告",
    "novel": true
   },
   {
-   "id": "1e91d242626bb9ea",
+   "id": "5925c1965110343b",
    "kind": "announcement",
-   "title": "公告本公司參與認購燁聯鋼鐵(股)公司私募普通股",
+   "title": "公告本公司註銷收回之限制員工權利新股 辦理減資變更登記完成",
    "source": "公開資訊觀測站（上市重大訊息）",
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T19:56:00",
-   "first_seen_at": "2026-12-29T07:34:13",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T19:56:00",
+   "published_at": "2026-12-29T15:06:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T15:06:00",
    "affected_tickers": [
-    "2023"
+    "3231"
    ],
    "affected_industries": [
-    "鋼鐵工業"
+    "電腦及週邊設備業"
    ],
    "event_type": "減資／私募",
    "importance": 3,
@@ -315,17 +131,105 @@
    "novel": true
   },
   {
-   "id": "17d293113db46122",
+   "id": "b65592e32aa6c7d5",
    "kind": "announcement",
-   "title": "本公司受邀參加凱基證券舉辦之法人說明會。",
+   "title": "公告本公司董事會決議辦理限制員工權利新股收買註銷減資事宜",
    "source": "公開資訊觀測站（上市重大訊息）",
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T13:32:00",
-   "first_seen_at": "2026-12-29T07:34:13",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T13:32:00",
+   "published_at": "2026-12-29T15:48:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T15:48:00",
    "affected_tickers": [
-    "4977"
+    "5288"
+   ],
+   "affected_industries": [
+    "電機機械"
+   ],
+   "event_type": "減資／私募",
+   "importance": 3,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": true
+  },
+  {
+   "id": "52fdafa0877ee865",
+   "kind": "announcement",
+   "title": "本公司董事會決議取得私募有價證券",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-29T16:36:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T16:36:00",
+   "affected_tickers": [
+    "8150"
+   ],
+   "affected_industries": [
+    "電子工業"
+   ],
+   "event_type": "減資／私募",
+   "importance": 3,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": true
+  },
+  {
+   "id": "17a8789ca82a4a16",
+   "kind": "announcement",
+   "title": "公告本公司總經理異動",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-29T16:37:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T16:37:00",
+   "affected_tickers": [
+    "6216"
+   ],
+   "affected_industries": [
+    "電子工業"
+   ],
+   "event_type": "經營層異動",
+   "importance": 3,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": false
+  },
+  {
+   "id": "05055f5c34f59ad0",
+   "kind": "announcement",
+   "title": "公告本公司發言人、執行長、副總經理、營運長、協理異動",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-29T16:38:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T16:38:00",
+   "affected_tickers": [
+    "6216"
+   ],
+   "affected_industries": [
+    "電子工業"
+   ],
+   "event_type": "經營層異動",
+   "importance": 3,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": true
+  },
+  {
+   "id": "c5027ff1347889ff",
+   "kind": "announcement",
+   "title": "本公司召開線上法人說明會",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-29T13:35:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T13:35:00",
+   "affected_tickers": [
+    "2408"
    ],
    "affected_industries": [
     "電子工業"
@@ -337,130 +241,42 @@
    "novel": true
   },
   {
-   "id": "aad4fac6743e110d",
+   "id": "9b78e90fbd265a8e",
    "kind": "announcement",
-   "title": "公告本公司國內第六次有擔保轉換公司債受託人異動",
+   "title": "公告本公司發言人、財務主管、公司治理主管、內部稽核主管異動",
    "source": "公開資訊觀測站（上市重大訊息）",
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T13:45:00",
-   "first_seen_at": "2026-12-29T07:34:13",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T13:45:00",
+   "published_at": "2026-12-29T13:46:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T13:46:00",
    "affected_tickers": [
-    "1316"
+    "9919"
    ],
    "affected_industries": [
-    "建材營造"
+    "其他"
    ],
-   "event_type": "籌資",
+   "event_type": "主管與董事異動",
    "importance": 2,
    "direction": "不確定",
    "confidence": "官方公告",
    "novel": true
   },
   {
-   "id": "ef6696ce75223e71",
+   "id": "bda53ccbbf1dd715",
    "kind": "announcement",
-   "title": "本公司受邀參加福邦證券舉辦之法人說明會",
+   "title": "公告本公司獨立董事逝世解任",
    "source": "公開資訊觀測站（上市重大訊息）",
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T13:46:00",
-   "first_seen_at": "2026-12-29T07:34:13",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T13:46:00",
+   "published_at": "2026-12-29T14:01:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T14:01:00",
    "affected_tickers": [
-    "4414"
+    "8131"
    ],
    "affected_industries": [
-    "紡織纖維"
-   ],
-   "event_type": "法說會",
-   "importance": 2,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": false
-  },
-  {
-   "id": "50ec4d832b419a4c",
-   "kind": "announcement",
-   "title": "代子公司國益控股(蓋曼)有限公司公告 董事會決議盈餘分配",
-   "source": "公開資訊觀測站（上市重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T14:11:00",
-   "first_seen_at": "2026-12-29T07:34:13",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T14:11:00",
-   "affected_tickers": [
-    "2327"
-   ],
-   "affected_industries": [
-    "電子零組件業"
-   ],
-   "event_type": "營運數字",
-   "importance": 2,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": true
-  },
-  {
-   "id": "efec7a71b1c0656d",
-   "kind": "announcement",
-   "title": "本公司受邀參加統一證券舉辦之線上法人說明會",
-   "source": "公開資訊觀測站（上市重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T14:12:00",
-   "first_seen_at": "2026-12-29T07:34:13",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T14:12:00",
-   "affected_tickers": [
-    "2515"
-   ],
-   "affected_industries": [
-    "建材營造"
-   ],
-   "event_type": "法說會",
-   "importance": 2,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": false
-  },
-  {
-   "id": "da8fdc97f63c77e9",
-   "kind": "announcement",
-   "title": "本公司受邀參加德信證券舉辦之法人說明會",
-   "source": "公開資訊觀測站（上櫃重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T14:13:00",
-   "first_seen_at": "2026-12-29T15:03:38",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T14:13:00",
-   "affected_tickers": [
-    "3597"
-   ],
-   "affected_industries": [
-    "電子零組件業"
-   ],
-   "event_type": "法說會",
-   "importance": 2,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": true
-  },
-  {
-   "id": "115a3808b51ebb49",
-   "kind": "announcement",
-   "title": "公告本公司發言人異動",
-   "source": "公開資訊觀測站（上市重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T14:17:00",
-   "first_seen_at": "2026-12-29T07:34:13",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T14:17:00",
-   "affected_tickers": [
-    "6873"
-   ],
-   "affected_industries": [
-    "綠能環保"
+    "電子工業"
    ],
    "event_type": "主管與董事異動",
    "importance": 2,
@@ -469,20 +285,64 @@
    "novel": false
   },
   {
-   "id": "a03a6d38404fa5be",
+   "id": "17a50e564b71d03f",
    "kind": "announcement",
-   "title": "本公司受邀參加富邦證券所舉辦之法說會",
-   "source": "公開資訊觀測站（上櫃重大訊息）",
+   "title": "公告本公司新任獨立董事",
+   "source": "公開資訊觀測站（上市重大訊息）",
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T14:17:00",
-   "first_seen_at": "2026-12-29T15:03:38",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T14:17:00",
+   "published_at": "2026-12-29T14:32:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T14:32:00",
    "affected_tickers": [
-    "6791"
+    "9924"
    ],
    "affected_industries": [
-    "資訊服務業"
+    "居家生活"
+   ],
+   "event_type": "主管與董事異動",
+   "importance": 2,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": true
+  },
+  {
+   "id": "68c9d50f894a6bba",
+   "kind": "announcement",
+   "title": "公告本公司功能性委員會異動",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-29T14:32:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T14:32:00",
+   "affected_tickers": [
+    "9924"
+   ],
+   "affected_industries": [
+    "居家生活"
+   ],
+   "event_type": "主管與董事異動",
+   "importance": 2,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": true
+  },
+  {
+   "id": "f345f5c8d0381acc",
+   "kind": "announcement",
+   "title": "本公司受邀參加永豐金證券舉辦之線上法人說明會",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-29T14:44:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T14:44:00",
+   "affected_tickers": [
+    "6152"
+   ],
+   "affected_industries": [
+    "電子工業"
    ],
    "event_type": "法說會",
    "importance": 2,
@@ -491,482 +351,20 @@
    "novel": true
   },
   {
-   "id": "6bdf6e80871ccfbc",
+   "id": "1f13bf52a1082f19",
    "kind": "announcement",
-   "title": "公告本公司決議買回國內第二次無擔保轉換公司債",
+   "title": "與夏威夷酒店公司房屋租賃合約續約",
    "source": "公開資訊觀測站（上市重大訊息）",
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T14:18:00",
-   "first_seen_at": "2026-12-29T07:34:13",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T14:18:00",
+   "published_at": "2026-12-29T15:14:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T15:14:00",
    "affected_tickers": [
-    "6873"
-   ],
-   "affected_industries": [
-    "綠能環保"
-   ],
-   "event_type": "籌資",
-   "importance": 2,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": true
-  },
-  {
-   "id": "cf8fb1dd68289a5a",
-   "kind": "announcement",
-   "title": "本公司訂定115年現金增資認股基準日等相關事宜(補充公告 每股發行價格)",
-   "source": "公開資訊觀測站（上市重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T14:30:00",
-   "first_seen_at": "2026-12-29T07:34:13",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T14:30:00",
-   "affected_tickers": [
-    "3026"
-   ],
-   "affected_industries": [
-    "電子零組件業"
-   ],
-   "event_type": "籌資",
-   "importance": 2,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": true
-  },
-  {
-   "id": "4f7d5de0ff1d5644",
-   "kind": "announcement",
-   "title": "公告本公司申請展延國內第三次無擔保轉換公司債募集期間",
-   "source": "公開資訊觀測站（上市重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T14:32:00",
-   "first_seen_at": "2026-12-29T07:34:13",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T14:32:00",
-   "affected_tickers": [
-    "2059"
-   ],
-   "affected_industries": [
-    "電子零組件業"
-   ],
-   "event_type": "籌資",
-   "importance": 2,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": true
-  },
-  {
-   "id": "3e8937982b77f126",
-   "kind": "announcement",
-   "title": "公告本公司申請展延國內第四次無擔保轉換公司債募集期間",
-   "source": "公開資訊觀測站（上市重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T14:32:00",
-   "first_seen_at": "2026-12-29T07:34:13",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T14:32:00",
-   "affected_tickers": [
-    "2059"
-   ],
-   "affected_industries": [
-    "電子零組件業"
-   ],
-   "event_type": "籌資",
-   "importance": 2,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": true
-  },
-  {
-   "id": "d64f00f18e4ca1af",
-   "kind": "announcement",
-   "title": "代重要子公司裕民航運(新加坡)私人有限公司公告 發放現金股利事宜",
-   "source": "公開資訊觀測站（上市重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T14:36:00",
-   "first_seen_at": "2026-12-29T07:34:13",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T14:36:00",
-   "affected_tickers": [
-    "2606"
+    "2610"
    ],
    "affected_industries": [
     "航運業"
-   ],
-   "event_type": "股利",
-   "importance": 2,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": true
-  },
-  {
-   "id": "594bf85f20afc9ca",
-   "kind": "announcement",
-   "title": "公告本公司審計委員會、薪資報酬委員會及提名委員會之 委員逝世解任",
-   "source": "公開資訊觀測站（上市重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T14:38:00",
-   "first_seen_at": "2026-12-29T07:34:13",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T14:38:00",
-   "affected_tickers": [
-    "2059"
-   ],
-   "affected_industries": [
-    "電子零組件業"
-   ],
-   "event_type": "主管與董事異動",
-   "importance": 2,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": true
-  },
-  {
-   "id": "327ff32619de7196",
-   "kind": "announcement",
-   "title": "公告本公司受邀參加福邦證券舉辦之線上法人說明會",
-   "source": "公開資訊觀測站（上櫃重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T14:38:00",
-   "first_seen_at": "2026-12-29T15:03:38",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T14:38:00",
-   "affected_tickers": [
-    "3339"
-   ],
-   "affected_industries": [
-    "光電業"
-   ],
-   "event_type": "法說會",
-   "importance": 2,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": true
-  },
-  {
-   "id": "edfa9cb7dba17f88",
-   "kind": "announcement",
-   "title": "本公司受邀參加福邦證券舉辦之線上法人說明會",
-   "source": "公開資訊觀測站（上櫃重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T14:51:00",
-   "first_seen_at": "2026-12-29T15:03:38",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T14:51:00",
-   "affected_tickers": [
-    "3303"
-   ],
-   "affected_industries": [
-    "其他電子類"
-   ],
-   "event_type": "法說會",
-   "importance": 2,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": false
-  },
-  {
-   "id": "223a825ea07814ea",
-   "kind": "announcement",
-   "title": "公告本公司董事會決議買回庫藏股",
-   "source": "公開資訊觀測站（上市重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T14:59:00",
-   "first_seen_at": "2026-12-29T07:34:13",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T14:59:00",
-   "affected_tickers": [
-    "8478"
-   ],
-   "affected_industries": [
-    "運動休閒"
-   ],
-   "event_type": "庫藏股",
-   "importance": 2,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": false
-  },
-  {
-   "id": "0f1d040f15524fb6",
-   "kind": "announcement",
-   "title": "本公司將於115年12月29日召開法人說明會",
-   "source": "公開資訊觀測站（上市重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T15:01:00",
-   "first_seen_at": "2026-12-29T07:34:13",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T15:01:00",
-   "affected_tickers": [
-    "1526"
-   ],
-   "affected_industries": [
-    "電機機械"
-   ],
-   "event_type": "法說會",
-   "importance": 2,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": true
-  },
-  {
-   "id": "fabf2d9b079162ad",
-   "kind": "announcement",
-   "title": "本公司將召開線上法說會說明115年第4季營運成果",
-   "source": "公開資訊觀測站（上市重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T15:02:00",
-   "first_seen_at": "2026-12-29T07:34:13",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T15:02:00",
-   "affected_tickers": [
-    "2412"
-   ],
-   "affected_industries": [
-    "電子工業"
-   ],
-   "event_type": "法說會",
-   "importance": 2,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": true
-  },
-  {
-   "id": "e9c9dcadcc41f47f",
-   "kind": "announcement",
-   "title": "本公司受邀參加福邦證券舉辦之線上法人說明會",
-   "source": "公開資訊觀測站（上櫃重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T15:11:00",
-   "first_seen_at": "2026-12-29T15:03:38",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T15:11:00",
-   "affected_tickers": [
-    "5328"
-   ],
-   "affected_industries": [
-    "電子零組件業"
-   ],
-   "event_type": "法說會",
-   "importance": 2,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": false
-  },
-  {
-   "id": "1a06b67f14352173",
-   "kind": "announcement",
-   "title": "公告本公司召開法人說明會相關資訊",
-   "source": "公開資訊觀測站（上市重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T15:16:00",
-   "first_seen_at": "2026-12-29T07:34:13",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T15:16:00",
-   "affected_tickers": [
-    "5531"
-   ],
-   "affected_industries": [
-    "建材營造"
-   ],
-   "event_type": "法說會",
-   "importance": 2,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": false
-  },
-  {
-   "id": "fd68e5c71e7224ef",
-   "kind": "announcement",
-   "title": "(補充公告)本公司115年現金增資之每股發行價格、 委託代收股款銀行及存儲專戶銀行。",
-   "source": "公開資訊觀測站（上市重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T15:17:00",
-   "first_seen_at": "2026-12-29T07:34:13",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T15:17:00",
-   "affected_tickers": [
-    "4919"
-   ],
-   "affected_industries": [
-    "電子工業"
-   ],
-   "event_type": "籌資",
-   "importance": 2,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": true
-  },
-  {
-   "id": "021579d99c6d886a",
-   "kind": "announcement",
-   "title": "本公司受邀參加德信證券法&#12040;說明會",
-   "source": "公開資訊觀測站（上市重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T15:31:00",
-   "first_seen_at": "2026-12-29T07:34:13",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T15:31:00",
-   "affected_tickers": [
-    "8422"
-   ],
-   "affected_industries": [
-    "綠能環保"
-   ],
-   "event_type": "法說會",
-   "importance": 2,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": true
-  },
-  {
-   "id": "ecefb8ffc4f3bc6e",
-   "kind": "announcement",
-   "title": "補充公告本公司總經理收到臺灣臺北地方法院刑事判決結果",
-   "source": "公開資訊觀測站（上市重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T15:33:00",
-   "first_seen_at": "2026-12-29T07:34:13",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T15:33:00",
-   "affected_tickers": [
-    "3047"
-   ],
-   "affected_industries": [
-    "電子工業"
-   ],
-   "event_type": "訴訟與調查",
-   "importance": 2,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": true
-  },
-  {
-   "id": "89c527090e15ea4a",
-   "kind": "announcement",
-   "title": "公告本公司本次買回庫藏股達新台幣三億元以上",
-   "source": "公開資訊觀測站（上市重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T15:35:00",
-   "first_seen_at": "2026-12-29T07:34:13",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T15:35:00",
-   "affected_tickers": [
-    "2301"
-   ],
-   "affected_industries": [
-    "電腦及週邊設備業"
-   ],
-   "event_type": "庫藏股",
-   "importance": 2,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": true
-  },
-  {
-   "id": "0a30589160f4677e",
-   "kind": "announcement",
-   "title": "本公司受邀參加群益金鼎證券舉辦之線上法人說明會",
-   "source": "公開資訊觀測站（上市重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T15:41:00",
-   "first_seen_at": "2026-12-29T07:34:13",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T15:41:00",
-   "affected_tickers": [
-    "6142"
-   ],
-   "affected_industries": [
-    "通信網路業"
-   ],
-   "event_type": "法說會",
-   "importance": 2,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": false
-  },
-  {
-   "id": "af56c754d8ca62b0",
-   "kind": "announcement",
-   "title": "本公司受邀參加元大證券舉辦之線上法人說明會",
-   "source": "公開資訊觀測站（上櫃重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T15:42:00",
-   "first_seen_at": "2026-12-29T15:03:38",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T15:42:00",
-   "affected_tickers": [
-    "9960"
-   ],
-   "affected_industries": [
-    "運動休閒類"
-   ],
-   "event_type": "法說會",
-   "importance": 2,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": false
-  },
-  {
-   "id": "cd6c8097d17f91d3",
-   "kind": "announcement",
-   "title": "公告本公司法人董事代表人異動",
-   "source": "公開資訊觀測站（上市重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T15:47:00",
-   "first_seen_at": "2026-12-29T07:34:13",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T15:47:00",
-   "affected_tickers": [
-    "7689"
-   ],
-   "affected_industries": [
-    "電子工業"
-   ],
-   "event_type": "主管與董事異動",
-   "importance": 2,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": true
-  },
-  {
-   "id": "fbebc406ec47ab9b",
-   "kind": "announcement",
-   "title": "本公司受邀參加元大證券舉辦之線上法人說明會",
-   "source": "公開資訊觀測站（上市重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T15:49:00",
-   "first_seen_at": "2026-12-29T07:34:13",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T15:49:00",
-   "affected_tickers": [
-    "1530"
-   ],
-   "affected_industries": [
-    "電機機械"
-   ],
-   "event_type": "法說會",
-   "importance": 2,
-   "direction": "不確定",
-   "confidence": "官方公告",
-   "novel": false
-  },
-  {
-   "id": "98f9ae2925600d4b",
-   "kind": "announcement",
-   "title": "中裕新藥公布TMB-365/TMB-380臨床2b期中觀察結果，持 續推進長效HIV維持療法。初步療效結果為 >=95% 無病毒學 失敗，持續追蹤病毒抑制、安全性及治療耐受性",
-   "source": "公開資訊觀測站（上櫃重大訊息）",
-   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T15:55:00",
-   "first_seen_at": "2026-12-29T15:03:38",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T15:55:00",
-   "affected_tickers": [
-    "4147"
-   ],
-   "affected_industries": [
-    "生技醫療業"
    ],
    "event_type": "新藥與合約",
    "importance": 2,
@@ -975,29 +373,579 @@
    "novel": true
   },
   {
-   "id": "4fef4e5c343b77ef",
+   "id": "a2b689d9da209794",
    "kind": "announcement",
-   "title": "本公司受邀參加由富邦證券舉辦之法人說明會。",
+   "title": "本公司受邀參加福邦證券舉辦之法人說明會",
    "source": "公開資訊觀測站（上市重大訊息）",
    "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
-   "published_at": "2026-12-28T16:00:00",
-   "first_seen_at": "2026-12-29T07:34:13",
-   "fetched_at": "2026-12-29T19:35:24",
-   "data_asof": "2026-12-28T16:00:00",
+   "published_at": "2026-12-29T15:19:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T15:19:00",
    "affected_tickers": [
-    "5608"
+    "3011"
    ],
    "affected_industries": [
-    "航運業"
+    "電子零組件業"
+   ],
+   "event_type": "法說會",
+   "importance": 2,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": false
+  },
+  {
+   "id": "0517a36c36dd79cd",
+   "kind": "announcement",
+   "title": "公告本公司115年第二次股東臨時會通過解除本公司新任董事 及其代表人競業禁止之限制",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-29T15:24:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T15:24:00",
+   "affected_tickers": [
+    "7823"
+   ],
+   "affected_industries": [
+    "數位雲端"
+   ],
+   "event_type": "主管與董事異動",
+   "importance": 2,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": true
+  },
+  {
+   "id": "c1dc96ac51a2a388",
+   "kind": "announcement",
+   "title": "公告本公司董事長訂定民國115年第三季除息基準日等相關事宜",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-29T15:25:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T15:25:00",
+   "affected_tickers": [
+    "6931"
+   ],
+   "affected_industries": [
+    "生技醫療業"
+   ],
+   "event_type": "股利",
+   "importance": 2,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": true
+  },
+  {
+   "id": "98f6a3c5fb344768",
+   "kind": "announcement",
+   "title": "代子公司中租迪和(股)公司公告其董事會決議通過與 兆豐票券金融股份有限公司等聯合承銷公司團簽訂 聯合承銷合約案",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-29T15:55:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T15:55:00",
+   "affected_tickers": [
+    "5871"
+   ],
+   "affected_industries": [
+    "其他"
+   ],
+   "event_type": "新藥與合約",
+   "importance": 2,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": true
+  },
+  {
+   "id": "176fcfe968f02192",
+   "kind": "announcement",
+   "title": "本公司受邀參加康和證券舉辦之線上法人說明會",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-29T15:56:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T15:56:00",
+   "affected_tickers": [
+    "2012"
+   ],
+   "affected_industries": [
+    "鋼鐵工業"
    ],
    "event_type": "法說會",
    "importance": 2,
    "direction": "不確定",
    "confidence": "官方公告",
    "novel": true
+  },
+  {
+   "id": "e33c789dc8ec8727",
+   "kind": "announcement",
+   "title": "本公司115年第一次股東臨時會通過解除新任董事 及其代表人競業禁止之限制案。",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-29T15:56:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T15:56:00",
+   "affected_tickers": [
+    "2491"
+   ],
+   "affected_industries": [
+    "電子工業"
+   ],
+   "event_type": "主管與董事異動",
+   "importance": 2,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": true
+  },
+  {
+   "id": "bc9783b6591ffaa9",
+   "kind": "announcement",
+   "title": "公告本公司董事會決議通過與聯貸銀行團簽訂聯合授信 合約",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-29T16:04:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T16:04:00",
+   "affected_tickers": [
+    "8150"
+   ],
+   "affected_industries": [
+    "電子工業"
+   ],
+   "event_type": "新藥與合約",
+   "importance": 2,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": true
+  },
+  {
+   "id": "895f7c33f59dcbdb",
+   "kind": "announcement",
+   "title": "代子公司 Quantum Investment Limited公告 董事會決議現金增資",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-29T16:11:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T16:11:00",
+   "affected_tickers": [
+    "5531"
+   ],
+   "affected_industries": [
+    "建材營造"
+   ],
+   "event_type": "籌資",
+   "importance": 2,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": true
+  },
+  {
+   "id": "8ac9feb46d5248a5",
+   "kind": "announcement",
+   "title": "代子公司 Billion Capital Holding Co.,Ltd公告 董事會決議現金增資",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-29T16:12:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T16:12:00",
+   "affected_tickers": [
+    "5531"
+   ],
+   "affected_industries": [
+    "建材營造"
+   ],
+   "event_type": "籌資",
+   "importance": 2,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": true
+  },
+  {
+   "id": "9e927f421d89e694",
+   "kind": "announcement",
+   "title": "召開法人說明會公告",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-29T16:22:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T16:22:00",
+   "affected_tickers": [
+    "1776"
+   ],
+   "affected_industries": [
+    "化學生技醫療"
+   ],
+   "event_type": "法說會",
+   "importance": 2,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": true
+  },
+  {
+   "id": "aa5a6ed28e8216c5",
+   "kind": "announcement",
+   "title": "擬變更2026年11月10日董事會決議第五案之部分內容，變 更為由子公司Sports Gear Co., Ltd. (Samoa)與非關係人英屬 維京群島商元嘉有限公司合資新設合資公司，並採聯合控制。",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-29T16:46:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T16:46:00",
+   "affected_tickers": [
+    "6768"
+   ],
+   "affected_industries": [
+    "運動休閒"
+   ],
+   "event_type": "主管與董事異動",
+   "importance": 2,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": true
+  },
+  {
+   "id": "d3ea0501a4c762e2",
+   "kind": "announcement",
+   "title": "擬變更2026年8月18日董事會決議第四案之部分內容，變更 由子公司Sports Gear Co., Ltd. (Samoa)與非關係人協成發實 業股份有限公司(UPC集團)合資新設香港公司，並採聯合控制。",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-29T16:46:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T16:46:00",
+   "affected_tickers": [
+    "6768"
+   ],
+   "affected_industries": [
+    "運動休閒"
+   ],
+   "event_type": "主管與董事異動",
+   "importance": 2,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": true
+  },
+  {
+   "id": "64c04419b72cbc17",
+   "kind": "announcement",
+   "title": "本公司受邀參加元大證券舉辦之線上法人說明會",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-29T16:59:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T16:59:00",
+   "affected_tickers": [
+    "9946"
+   ],
+   "affected_industries": [
+    "建材營造"
+   ],
+   "event_type": "法說會",
+   "importance": 2,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": false
+  },
+  {
+   "id": "172b183184e2bf54",
+   "kind": "announcement",
+   "title": "公告本公司發言人及代理發言人異動事宜",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-29T16:59:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T16:59:00",
+   "affected_tickers": [
+    "4720"
+   ],
+   "affected_industries": [
+    "化學工業"
+   ],
+   "event_type": "主管與董事異動",
+   "importance": 2,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": true
+  },
+  {
+   "id": "9da825256b23e117",
+   "kind": "announcement",
+   "title": "公告本公司董事會決議買回庫藏股",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-29T17:06:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T17:06:00",
+   "affected_tickers": [
+    "8021"
+   ],
+   "affected_industries": [
+    "電子工業"
+   ],
+   "event_type": "庫藏股",
+   "importance": 2,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": false
+  },
+  {
+   "id": "dceaffbc4f55ab20",
+   "kind": "announcement",
+   "title": "代子公司格星股份有限公司公告董事會決議參與 台星科股份有限公司現金增資",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-29T17:14:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T17:14:00",
+   "affected_tickers": [
+    "6257"
+   ],
+   "affected_industries": [
+    "電子工業"
+   ],
+   "event_type": "籌資",
+   "importance": 2,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": true
+  },
+  {
+   "id": "77dd5ac4ed081a5c",
+   "kind": "announcement",
+   "title": "公告本公司董事會決議買回庫藏股事宜",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-29T17:17:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T17:17:00",
+   "affected_tickers": [
+    "2514"
+   ],
+   "affected_industries": [
+    "其他"
+   ],
+   "event_type": "庫藏股",
+   "importance": 2,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": true
+  },
+  {
+   "id": "d3579117c99bd561",
+   "kind": "announcement",
+   "title": "公告本公司會計主管及代理發言人異動",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-29T17:20:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T17:20:00",
+   "affected_tickers": [
+    "4571"
+   ],
+   "affected_industries": [
+    "電機機械"
+   ],
+   "event_type": "主管與董事異動",
+   "importance": 2,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": true
+  },
+  {
+   "id": "a12b6300cb80d6ac",
+   "kind": "announcement",
+   "title": "公告本公司內部稽核主管異動",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-29T17:21:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T17:21:00",
+   "affected_tickers": [
+    "4571"
+   ],
+   "affected_industries": [
+    "電機機械"
+   ],
+   "event_type": "主管與董事異動",
+   "importance": 2,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": false
+  },
+  {
+   "id": "575aa4d14d33ffe6",
+   "kind": "announcement",
+   "title": "代重要子公司中投有線電視股份有限公司公告發言人異動",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-29T17:33:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T17:33:00",
+   "affected_tickers": [
+    "6464"
+   ],
+   "affected_industries": [
+    "其他"
+   ],
+   "event_type": "主管與董事異動",
+   "importance": 2,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": true
+  },
+  {
+   "id": "2cbabb1c0299c52d",
+   "kind": "announcement",
+   "title": "本公司受邀參加永豐金證券舉辦之線上法人說明會",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-29T17:45:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T17:45:00",
+   "affected_tickers": [
+    "2911"
+   ],
+   "affected_industries": [
+    "貿易百貨"
+   ],
+   "event_type": "法說會",
+   "importance": 2,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": true
+  },
+  {
+   "id": "1b92c4e754383aba",
+   "kind": "announcement",
+   "title": "公告本公司董事會決議向金融監督管理委員會申請 同意廢止現金增資發行新股案",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-29T18:00:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T18:00:00",
+   "affected_tickers": [
+    "2883"
+   ],
+   "affected_industries": [
+    "金融保險"
+   ],
+   "event_type": "籌資",
+   "importance": 2,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": true
+  },
+  {
+   "id": "f23a2d37fd7604cc",
+   "kind": "announcement",
+   "title": "公告本公司會計主管異動",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-29T18:35:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T18:35:00",
+   "affected_tickers": [
+    "8249"
+   ],
+   "affected_industries": [
+    "電子零組件業"
+   ],
+   "event_type": "主管與董事異動",
+   "importance": 2,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": false
+  },
+  {
+   "id": "596933ca12dbe48a",
+   "kind": "announcement",
+   "title": "公告本公司稽核主管異動",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-29T18:36:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T18:36:00",
+   "affected_tickers": [
+    "8249"
+   ],
+   "affected_industries": [
+    "電子零組件業"
+   ],
+   "event_type": "主管與董事異動",
+   "importance": 2,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": true
+  },
+  {
+   "id": "d8181bc639fe0453",
+   "kind": "announcement",
+   "title": "公告本公司財務主管異動",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-29T18:37:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T18:37:00",
+   "affected_tickers": [
+    "8249"
+   ],
+   "affected_industries": [
+    "電子零組件業"
+   ],
+   "event_type": "主管與董事異動",
+   "importance": 2,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": false
+  },
+  {
+   "id": "70ca368979afef8c",
+   "kind": "announcement",
+   "title": "公告本公司董事會決議115年上半年度不分派股利",
+   "source": "公開資訊觀測站（上市重大訊息）",
+   "link": "https://mops.twse.com.tw/mops/#/web/t05sr01_1",
+   "published_at": "2026-12-29T18:45:00",
+   "first_seen_at": "2026-12-30T06:26:24",
+   "fetched_at": "2026-12-30T10:46:51",
+   "data_asof": "2026-12-29T18:45:00",
+   "affected_tickers": [
+    "4763"
+   ],
+   "affected_industries": [
+    "化學工業"
+   ],
+   "event_type": "股利",
+   "importance": 2,
+   "direction": "不確定",
+   "confidence": "官方公告",
+   "novel": true
   }
  ],
- "event_count": 539,
+ "event_count": 130,
  "global": {
   "schema_version": 1,
   "oil": {
@@ -1006,24 +954,20 @@
    "price": 86.64,
    "chg_pct": 2.57
   },
-  "generated_at": "2026-12-29T19:35:23+08:00",
+  "generated_at": "2026-12-30T10:46:50+08:00",
   "source": "FinMind（USStockPrice、TaiwanExchangeRate、CrudeOilPrices）",
   "note": "美股日期是美國當地交易日；美國前一晚的收盤通常影響隔天台股開盤。這是外部市場資料，股栗子沒有另外驗證。",
   "markets": [
    {
     "symbol": "^SOX",
     "name": "費城半導體指數",
-    "date": "2026-12-28",
-    "close": 9825.07,
-    "prev_close": 9743.25,
-    "chg_pct": 0.84,
-    "streak": 1,
-    "ret_5d": -3.62,
+    "date": "2026-12-29",
+    "close": 9634.8,
+    "prev_close": 9825.07,
+    "chg_pct": -1.94,
+    "streak": -1,
+    "ret_5d": -4.85,
     "recent": [
-     [
-      "2026-12-18",
-      10194.41
-     ],
      [
       "2026-12-21",
       10125.62
@@ -1043,23 +987,23 @@
      [
       "2026-12-28",
       9825.07
+     ],
+     [
+      "2026-12-29",
+      9634.8
      ]
     ]
    },
    {
     "symbol": "^IXIC",
     "name": "那斯達克綜合指數",
-    "date": "2026-12-28",
-    "close": 25090.63,
-    "prev_close": 25187.15,
-    "chg_pct": -0.38,
-    "streak": -1,
-    "ret_5d": 0.81,
+    "date": "2026-12-29",
+    "close": 24936.33,
+    "prev_close": 25090.63,
+    "chg_pct": -0.61,
+    "streak": -2,
+    "ret_5d": -0.32,
     "recent": [
-     [
-      "2026-12-18",
-      24888.18
-     ],
      [
       "2026-12-21",
       25017.28
@@ -1079,23 +1023,23 @@
      [
       "2026-12-28",
       25090.63
+     ],
+     [
+      "2026-12-29",
+      24936.33
      ]
     ]
    },
    {
     "symbol": "^GSPC",
     "name": "S&P 500 指數",
-    "date": "2026-12-28",
-    "close": 7418.97,
-    "prev_close": 7430.93,
-    "chg_pct": -0.16,
-    "streak": -1,
-    "ret_5d": 1.61,
+    "date": "2026-12-29",
+    "close": 7393.4,
+    "prev_close": 7418.97,
+    "chg_pct": -0.34,
+    "streak": -2,
+    "ret_5d": 0.6,
     "recent": [
-     [
-      "2026-12-18",
-      7301.33
-     ],
      [
       "2026-12-21",
       7349.16
@@ -1115,23 +1059,23 @@
      [
       "2026-12-28",
       7418.97
+     ],
+     [
+      "2026-12-29",
+      7393.4
      ]
     ]
    },
    {
     "symbol": "^DJI",
     "name": "道瓊工業指數",
-    "date": "2026-12-28",
-    "close": 50481.92,
-    "prev_close": 50539.15,
-    "chg_pct": -0.11,
-    "streak": -1,
-    "ret_5d": 1.83,
+    "date": "2026-12-29",
+    "close": 50455.94,
+    "prev_close": 50481.92,
+    "chg_pct": -0.05,
+    "streak": -2,
+    "ret_5d": 1.32,
     "recent": [
-     [
-      "2026-12-18",
-      49574.63
-     ],
      [
       "2026-12-21",
       49799.83
@@ -1151,23 +1095,23 @@
      [
       "2026-12-28",
       50481.92
+     ],
+     [
+      "2026-12-29",
+      50455.94
      ]
     ]
    },
    {
     "symbol": "TSM",
     "name": "台積電 ADR（美股）",
-    "date": "2026-12-28",
-    "close": 348.03,
-    "prev_close": 348.11,
-    "chg_pct": -0.02,
-    "streak": -2,
-    "ret_5d": -1.98,
+    "date": "2026-12-29",
+    "close": 342.59,
+    "prev_close": 348.03,
+    "chg_pct": -1.56,
+    "streak": -3,
+    "ret_5d": -4.32,
     "recent": [
-     [
-      "2026-12-18",
-      355.06
-     ],
      [
       "2026-12-21",
       358.04
@@ -1187,6 +1131,10 @@
      [
       "2026-12-28",
       348.03
+     ],
+     [
+      "2026-12-29",
+      342.59
      ]
     ]
    }
