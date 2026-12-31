@@ -58,7 +58,8 @@ def run(log=print) -> dict:
         X = X[X.notna().sum(axis=1) >= 6]
         m, sd = X.mean(axis=1), X.std(axis=1)
         cv = (sd / m.abs()).where(m > 0, np.inf)
-        return set(cv[cv >= cv.quantile(0.8)].index) if len(cv) else set()
+        r = cv.rank(pct=True, method="max")  # 修正：含 inf 時 quantile 會變 NaN（2027-01-01 首跑全空）
+        return set(r[r > 0.8].index) if len(cv) else set()
 
     WS, WE, prev, preve, nex = [], [], set(), set(), []
     for p in P:
