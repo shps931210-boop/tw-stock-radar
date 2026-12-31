@@ -1,114 +1,114 @@
 {
- "generated_at": "2026-12-30T22:18:51",
- "days": 46,
- "on_time": 45,
+ "generated_at": "2026-12-31T22:31:26",
+ "days": 47,
+ "on_time": 46,
  "definitions": {
   "top_excess": "前 20 名平均相對 0050 超額，未扣成本（研究排序能力）",
   "top10_net_excess": "前 10 名平均相對 0050 超額，扣成本 0.585%（和到期對帳明細同一口徑）"
  },
  "first": "2026-10-16",
- "last": "2026-12-30",
+ "last": "2026-12-31",
  "horizons": {
   "5": {
-   "matured": 39,
+   "matured": 40,
    "v21": {
-    "ic": -0.014,
-    "ic_pos": 41.0,
-    "top_excess": -0.11,
+    "ic": -0.015,
+    "ic_pos": 40.0,
+    "top_excess": -0.12,
     "top_n": 20,
     "top_basis": "未扣成本",
-    "top10_net_excess": -0.49,
-    "n": 39
+    "top10_net_excess": -0.53,
+    "n": 40
    },
    "ridge": {
-    "ic": 0.021,
-    "ic_pos": 46.2,
-    "top_excess": 0.32,
+    "ic": 0.02,
+    "ic_pos": 45.0,
+    "top_excess": 0.26,
     "top_n": 20,
     "top_basis": "未扣成本",
-    "top10_net_excess": -0.12,
-    "n": 39
+    "top10_net_excess": -0.19,
+    "n": 40
    },
    "lgbm": {
     "ic": 0.012,
-    "ic_pos": 41.0,
-    "top_excess": -0.77,
+    "ic_pos": 42.5,
+    "top_excess": -0.84,
     "top_n": 20,
     "top_basis": "未扣成本",
-    "top10_net_excess": -1.63,
-    "n": 39
+    "top10_net_excess": -1.7,
+    "n": 40
    },
    "ens": {
-    "ic": -0.003,
-    "ic_pos": 42.1,
-    "top_excess": -0.44,
+    "ic": -0.004,
+    "ic_pos": 41.0,
+    "top_excess": -0.47,
     "top_n": 20,
     "top_basis": "未扣成本",
     "top10_net_excess": -1.62,
-    "n": 38
+    "n": 39
    },
    "logit": {
     "ic": -0.043,
-    "ic_pos": 41.0,
-    "top_excess": -0.69,
+    "ic_pos": 40.0,
+    "top_excess": -0.72,
     "top_n": 20,
     "top_basis": "未扣成本",
-    "top10_net_excess": -1.11,
-    "n": 39,
-    "hit": 51.3,
-    "brier": 0.2507,
+    "top10_net_excess": -1.19,
+    "n": 40,
+    "hit": 51.6,
+    "brier": 0.2505,
     "brier_base": 0.2233
    }
   },
   "20": {
-   "matured": 24,
+   "matured": 25,
    "v21": {
-    "ic": -0.048,
-    "ic_pos": 25.0,
-    "top_excess": -5.4,
+    "ic": -0.055,
+    "ic_pos": 24.0,
+    "top_excess": -5.14,
     "top_n": 20,
     "top_basis": "未扣成本",
-    "top10_net_excess": -3.88,
-    "n": 24
+    "top10_net_excess": -3.63,
+    "n": 25
    },
    "ridge": {
-    "ic": 0.077,
-    "ic_pos": 62.5,
-    "top_excess": 0.7,
+    "ic": 0.069,
+    "ic_pos": 60.0,
+    "top_excess": 0.6,
     "top_n": 20,
     "top_basis": "未扣成本",
-    "top10_net_excess": -0.49,
-    "n": 24
+    "top10_net_excess": -0.5,
+    "n": 25
    },
    "lgbm": {
-    "ic": 0.073,
-    "ic_pos": 70.8,
-    "top_excess": -4.94,
+    "ic": 0.067,
+    "ic_pos": 68.0,
+    "top_excess": -4.77,
     "top_n": 20,
     "top_basis": "未扣成本",
-    "top10_net_excess": -8.17,
-    "n": 24
+    "top10_net_excess": -8.07,
+    "n": 25
    },
    "ens": {
-    "ic": 0.023,
-    "ic_pos": 60.9,
-    "top_excess": -5.79,
+    "ic": 0.015,
+    "ic_pos": 58.3,
+    "top_excess": -5.85,
     "top_n": 20,
     "top_basis": "未扣成本",
-    "top10_net_excess": -6.52,
-    "n": 23
+    "top10_net_excess": -6.58,
+    "n": 24
    },
    "logit": {
-    "ic": -0.114,
-    "ic_pos": 20.8,
-    "top_excess": -6.16,
+    "ic": -0.123,
+    "ic_pos": 20.0,
+    "top_excess": -6.21,
     "top_n": 20,
     "top_basis": "未扣成本",
-    "top10_net_excess": -6.82,
-    "n": 24,
-    "hit": 55.1,
-    "brier": 0.2543,
-    "brier_base": 0.2106
+    "top10_net_excess": -6.89,
+    "n": 25,
+    "hit": 54.1,
+    "brier": 0.2565,
+    "brier_base": 0.2108
    }
   },
   "60": {
@@ -1385,6 +1385,32 @@
    }
   },
   {
+   "sig": "2026-12-01",
+   "h": "20",
+   "ver": "2026-12-01-8e34e07348",
+   "ic": {
+    "v21": -0.2065,
+    "ridge": -0.1116,
+    "lgbm": -0.0658,
+    "ens": -0.1761,
+    "logit": -0.3365
+   },
+   "top": {
+    "v21": 0.01144,
+    "ridge": -0.01724,
+    "lgbm": -0.00662,
+    "ens": -0.07248,
+    "logit": -0.07549
+   },
+   "top10": {
+    "v21": 0.02534,
+    "ridge": -0.00926,
+    "lgbm": -0.05836,
+    "ens": -0.08115,
+    "logit": -0.08595
+   }
+  },
+  {
    "sig": "2026-12-02",
    "h": "5",
    "ver": "2026-12-01-8e34e07348",
@@ -1746,6 +1772,32 @@
     "lgbm": -0.01964,
     "ens": -0.01679,
     "logit": -0.03362
+   }
+  },
+  {
+   "sig": "2026-12-22",
+   "h": "5",
+   "ver": "2026-12-22-8d39cb7251",
+   "ic": {
+    "v21": -0.0576,
+    "ridge": -0.009,
+    "lgbm": 0.0179,
+    "ens": -0.0286,
+    "logit": -0.0315
+   },
+   "top": {
+    "v21": -0.00755,
+    "ridge": -0.02173,
+    "lgbm": -0.03329,
+    "ens": -0.01898,
+    "logit": -0.01797
+   },
+   "top10": {
+    "v21": -0.01877,
+    "ridge": -0.03121,
+    "lgbm": -0.04122,
+    "ens": -0.01606,
+    "logit": -0.04469
    }
   }
  ],
