@@ -1,16 +1,16 @@
 {
  "schema_version": 1,
  "study_version": "2026-10-25",
- "generated_at": "2026-12-26T19:04:07",
+ "generated_at": "2027-01-02T18:08:35",
  "horizon": 20,
  "top": 10,
  "t_need": 2.69,
  "mdd_gap": 5.0,
- "tests": 168,
+ "tests": 169,
  "first_test": "2019-12-26",
- "last_test": "2026-11-13",
- "holdout_from": "2024-10-22",
- "independent_periods": 84,
+ "last_test": "2026-11-27",
+ "holdout_from": "2024-11-06",
+ "independent_periods": 85,
  "names": {
   "base": "基準：預測 20 日超額報酬的當日排名，用全部過去資料",
   "t_excess": "目標一：直接預測 20 日超額報酬（每天截掉頭尾 1%）",
@@ -26,29 +26,29 @@
   "v21": {
    "name": "V21 固定權重（正式）",
    "ic": {
-    "ic": 0.0262,
-    "t": 2.4,
-    "pos": 61.3,
-    "dates": 168
+    "ic": 0.0252,
+    "t": 2.3,
+    "pos": 60.9,
+    "dates": 169
    },
    "ic_holdout": {
-    "ic": 0.0301,
-    "t": 1.83,
+    "ic": 0.0275,
+    "t": 1.59,
     "pos": 64.7,
     "dates": 51
    },
    "portfolio": {
-    "periods": 84,
-    "trades": 363,
-    "net_excess": -1.03,
-    "t": -1.16,
-    "beat_0050": 38.1,
-    "hit": 40.7,
-    "big_loss": 23.6,
-    "total": 89.72,
-    "bench_total": 376.98,
-    "taiex_total": 227.54,
-    "vs_taiex": -0.53,
+    "periods": 85,
+    "trades": 370,
+    "net_excess": -0.98,
+    "t": -1.11,
+    "beat_0050": 38.8,
+    "hit": 41.2,
+    "big_loss": 23.4,
+    "total": 86.33,
+    "bench_total": 351.97,
+    "taiex_total": 215.56,
+    "vs_taiex": -0.51,
     "mdd": -37.65,
     "series": [
      2.63,
@@ -134,22 +134,23 @@
      13.75,
      -12.07,
      -0.08,
-     -9.26
+     -9.26,
+     3.46
     ]
    },
    "holdout": {
-    "periods": 25,
-    "trades": 132,
-    "net_excess": -3.2,
-    "t": -2.23,
-    "beat_0050": 24.0,
-    "hit": 36.4,
-    "big_loss": 31.6,
-    "total": -9.13,
-    "bench_total": 102.4,
-    "taiex_total": 69.3,
-    "vs_taiex": -2.46,
-    "mdd": -28.04,
+    "periods": 26,
+    "trades": 139,
+    "net_excess": -2.95,
+    "t": -2.1,
+    "beat_0050": 26.9,
+    "hit": 38.1,
+    "big_loss": 30.8,
+    "total": -10.75,
+    "bench_total": 91.78,
+    "taiex_total": 63.11,
+    "vs_taiex": -2.29,
+    "mdd": -29.33,
     "series": [
      7.38,
      -5.47,
@@ -175,7 +176,8 @@
      13.75,
      -12.07,
      -0.08,
-     -9.26
+     -9.26,
+     3.46
     ]
    },
    "offset1": {
@@ -185,49 +187,49 @@
    },
    "industries": [
     {
-     "industry": "電機機械",
-     "dates": 96,
-     "ic": -0.002
-    },
-    {
      "industry": "其他",
      "dates": 21,
      "ic": -0.0011
     },
     {
+     "industry": "電機機械",
+     "dates": 97,
+     "ic": -0.0011
+    },
+    {
      "industry": "電腦及週邊設備業",
-     "dates": 168,
-     "ic": 0.0083
+     "dates": 169,
+     "ic": 0.0065
     }
    ]
   },
   "base": {
    "name": "基準：預測 20 日超額報酬的當日排名，用全部過去資料",
    "ic": {
-    "ic": 0.0978,
-    "t": 9.62,
-    "pos": 82.1,
-    "dates": 168
+    "ic": 0.0969,
+    "t": 9.49,
+    "pos": 81.7,
+    "dates": 169
    },
    "ic_holdout": {
-    "ic": 0.1102,
-    "t": 4.94,
-    "pos": 78.4,
+    "ic": 0.1041,
+    "t": 4.58,
+    "pos": 76.5,
     "dates": 51
    },
    "portfolio": {
-    "periods": 84,
-    "trades": 678,
-    "net_excess": -0.52,
-    "t": -0.75,
-    "beat_0050": 47.6,
-    "hit": 46.7,
-    "big_loss": 15.0,
-    "total": 187.86,
-    "bench_total": 376.98,
-    "taiex_total": 227.54,
-    "vs_taiex": -0.02,
-    "mdd": -28.36,
+    "periods": 85,
+    "trades": 684,
+    "net_excess": -0.62,
+    "t": -0.9,
+    "beat_0050": 47.1,
+    "hit": 46.5,
+    "big_loss": 15.4,
+    "total": 146.26,
+    "bench_total": 351.97,
+    "taiex_total": 215.56,
+    "vs_taiex": -0.15,
+    "mdd": -36.67,
     "series": [
      1.06,
      1.44,
@@ -312,22 +314,23 @@
      10.65,
      -1.09,
      8.14,
-     -18.18
+     -18.18,
+     -9.21
     ]
    },
    "holdout": {
-    "periods": 25,
-    "trades": 200,
-    "net_excess": -1.06,
-    "t": -0.66,
-    "beat_0050": 32.0,
-    "hit": 40.8,
-    "big_loss": 18.4,
-    "total": 46.38,
-    "bench_total": 102.4,
-    "taiex_total": 69.3,
-    "vs_taiex": -0.31,
-    "mdd": -25.97,
+    "periods": 26,
+    "trades": 206,
+    "net_excess": -1.37,
+    "t": -0.87,
+    "beat_0050": 30.8,
+    "hit": 40.4,
+    "big_loss": 19.6,
+    "total": 25.22,
+    "bench_total": 91.78,
+    "taiex_total": 63.11,
+    "vs_taiex": -0.72,
+    "mdd": -36.67,
     "series": [
      -4.0,
      -1.84,
@@ -353,7 +356,8 @@
      10.65,
      -1.09,
      8.14,
-     -18.18
+     -18.18,
+     -9.21
     ]
    },
    "offset1": {
@@ -364,48 +368,48 @@
    "industries": [
     {
      "industry": "半導體業",
-     "dates": 168,
-     "ic": 0.0824
+     "dates": 169,
+     "ic": 0.0758
     },
     {
      "industry": "電子工業",
-     "dates": 168,
-     "ic": 0.0832
+     "dates": 169,
+     "ic": 0.0787
     },
     {
      "industry": "電腦及週邊設備業",
-     "dates": 168,
-     "ic": 0.0854
+     "dates": 169,
+     "ic": 0.0877
     }
    ]
   },
   "t_excess": {
    "name": "目標一：直接預測 20 日超額報酬（每天截掉頭尾 1%）",
    "ic": {
-    "ic": 0.0321,
-    "t": 3.35,
-    "pos": 66.1,
-    "dates": 168
+    "ic": 0.0309,
+    "t": 3.16,
+    "pos": 65.7,
+    "dates": 169
    },
    "ic_holdout": {
-    "ic": 0.0208,
-    "t": 0.94,
+    "ic": 0.0181,
+    "t": 0.78,
     "pos": 62.7,
     "dates": 51
    },
    "portfolio": {
-    "periods": 84,
-    "trades": 678,
-    "net_excess": 0.78,
-    "t": 0.75,
-    "beat_0050": 52.4,
-    "hit": 47.3,
-    "big_loss": 24.3,
-    "total": 508.14,
-    "bench_total": 376.98,
-    "taiex_total": 227.54,
-    "vs_taiex": 1.28,
-    "mdd": -46.33,
+    "periods": 85,
+    "trades": 685,
+    "net_excess": 0.67,
+    "t": 0.65,
+    "beat_0050": 51.8,
+    "hit": 47.1,
+    "big_loss": 24.6,
+    "total": 422.83,
+    "bench_total": 351.97,
+    "taiex_total": 215.56,
+    "vs_taiex": 1.14,
+    "mdd": -53.86,
     "series": [
      -4.64,
      1.66,
@@ -490,22 +494,23 @@
      24.21,
      1.45,
      -6.2,
-     -23.41
+     -23.41,
+     -8.78
     ]
    },
    "holdout": {
-    "periods": 25,
-    "trades": 207,
-    "net_excess": 0.12,
-    "t": 0.05,
-    "beat_0050": 40.0,
-    "hit": 42.0,
-    "big_loss": 32.8,
-    "total": 55.5,
-    "bench_total": 102.4,
-    "taiex_total": 69.3,
-    "vs_taiex": 0.87,
-    "mdd": -46.33,
+    "periods": 26,
+    "trades": 214,
+    "net_excess": -0.22,
+    "t": -0.08,
+    "beat_0050": 38.5,
+    "hit": 41.5,
+    "big_loss": 33.5,
+    "total": 33.69,
+    "bench_total": 91.78,
+    "taiex_total": 63.11,
+    "vs_taiex": 0.43,
+    "mdd": -53.86,
     "series": [
      6.76,
      -2.91,
@@ -531,7 +536,8 @@
      24.21,
      1.45,
      -6.2,
-     -23.41
+     -23.41,
+     -8.78
     ]
    },
    "offset1": {
@@ -542,8 +548,8 @@
    "industries": [
     {
      "industry": "電機機械",
-     "dates": 96,
-     "ic": 0.0022
+     "dates": 97,
+     "ic": 0.0047
     },
     {
      "industry": "其他",
@@ -551,20 +557,20 @@
      "ic": 0.0169
     },
     {
-     "industry": "生技醫療業",
-     "dates": 117,
-     "ic": 0.0227
+     "industry": "電子工業",
+     "dates": 169,
+     "ic": 0.0281
     }
    ],
    "vs_base": {
-    "diff": 1.3,
+    "diff": 1.29,
     "t": 1.61,
-    "n": 84
+    "n": 85
    },
    "vs_base_holdout": {
-    "diff": 1.18,
-    "t": 0.53,
-    "n": 25
+    "diff": 1.15,
+    "t": 0.54,
+    "n": 26
    },
    "verdict": {
     "passed": false,
@@ -579,29 +585,29 @@
   "t_riskadj": {
    "name": "目標三：超額報酬 ÷ 已知的一年波動率（風險調整）",
    "ic": {
-    "ic": 0.0193,
-    "t": 1.62,
-    "pos": 60.7,
-    "dates": 168
+    "ic": 0.0183,
+    "t": 1.52,
+    "pos": 60.4,
+    "dates": 169
    },
    "ic_holdout": {
-    "ic": 0.0021,
-    "t": 0.07,
+    "ic": -0.0005,
+    "t": -0.02,
     "pos": 56.9,
     "dates": 51
    },
    "portfolio": {
-    "periods": 84,
-    "trades": 739,
-    "net_excess": -0.25,
-    "t": -0.28,
-    "beat_0050": 51.2,
-    "hit": 43.7,
-    "big_loss": 22.5,
-    "total": 241.26,
-    "bench_total": 376.98,
-    "taiex_total": 227.54,
-    "vs_taiex": 0.25,
+    "periods": 85,
+    "trades": 748,
+    "net_excess": -0.0,
+    "t": -0.0,
+    "beat_0050": 51.8,
+    "hit": 44.2,
+    "big_loss": 22.2,
+    "total": 294.47,
+    "bench_total": 351.97,
+    "taiex_total": 215.56,
+    "vs_taiex": 0.47,
     "mdd": -35.8,
     "series": [
      -8.51,
@@ -687,21 +693,22 @@
      -3.47,
      1.33,
      3.97,
-     -11.7
+     -11.7,
+     20.84
     ]
    },
    "holdout": {
-    "periods": 25,
-    "trades": 221,
-    "net_excess": -2.35,
-    "t": -1.57,
-    "beat_0050": 40.0,
-    "hit": 35.2,
-    "big_loss": 27.6,
-    "total": 8.93,
-    "bench_total": 102.4,
-    "taiex_total": 69.3,
-    "vs_taiex": -1.61,
+    "periods": 26,
+    "trades": 230,
+    "net_excess": -1.46,
+    "t": -0.86,
+    "beat_0050": 42.3,
+    "hit": 37.3,
+    "big_loss": 26.5,
+    "total": 25.92,
+    "bench_total": 91.78,
+    "taiex_total": 63.11,
+    "vs_taiex": -0.81,
     "mdd": -35.8,
     "series": [
      -1.2,
@@ -728,7 +735,8 @@
      -3.47,
      1.33,
      3.97,
-     -11.7
+     -11.7,
+     20.84
     ]
    },
    "offset1": {
@@ -743,32 +751,32 @@
      "ic": -0.0449
     },
     {
-     "industry": "生技醫療業",
-     "dates": 117,
-     "ic": -0.0212
+     "industry": "電機機械",
+     "dates": 97,
+     "ic": -0.0053
     },
     {
-     "industry": "電機機械",
-     "dates": 96,
-     "ic": -0.0084
+     "industry": "生技醫療業",
+     "dates": 97,
+     "ic": -0.0047
     }
    ],
    "vs_base": {
-    "diff": 0.27,
-    "t": 0.36,
-    "n": 84
+    "diff": 0.62,
+    "t": 0.75,
+    "n": 85
    },
    "vs_base_holdout": {
-    "diff": -1.29,
-    "t": -0.84,
-    "n": 25
+    "diff": -0.09,
+    "t": -0.05,
+    "n": 26
    },
    "verdict": {
     "passed": false,
     "checks": {
      "t": false,
      "holdout": false,
-     "mdd": false
+     "mdd": true
     },
     "label": "方向較好但證據不足"
    }
@@ -776,30 +784,30 @@
   "w_25": {
    "name": "只用最近 25 個訊號日訓練（約 1 年）",
    "ic": {
-    "ic": 0.0803,
-    "t": 7.4,
-    "pos": 81.0,
-    "dates": 168
+    "ic": 0.0781,
+    "t": 6.91,
+    "pos": 79.9,
+    "dates": 169
    },
    "ic_holdout": {
-    "ic": 0.0674,
-    "t": 3.11,
-    "pos": 76.5,
+    "ic": 0.0588,
+    "t": 2.45,
+    "pos": 72.5,
     "dates": 51
    },
    "portfolio": {
-    "periods": 84,
-    "trades": 639,
-    "net_excess": -0.15,
-    "t": -0.2,
-    "beat_0050": 53.6,
-    "hit": 47.0,
-    "big_loss": 15.8,
-    "total": 270.02,
-    "bench_total": 376.98,
-    "taiex_total": 227.54,
-    "vs_taiex": 0.35,
-    "mdd": -37.46,
+    "periods": 85,
+    "trades": 650,
+    "net_excess": -0.23,
+    "t": -0.32,
+    "beat_0050": 52.9,
+    "hit": 46.8,
+    "big_loss": 15.9,
+    "total": 218.81,
+    "bench_total": 351.97,
+    "taiex_total": 215.56,
+    "vs_taiex": 0.24,
+    "mdd": -48.15,
     "series": [
      1.06,
      1.44,
@@ -849,10 +857,10 @@
      1.99,
      0.36,
      2.61,
-     0.25,
-     7.06,
-     -2.78,
-     -1.89,
+     0.72,
+     7.75,
+     -0.34,
+     -1.83,
      -2.34,
      -4.19,
      -10.81,
@@ -865,7 +873,7 @@
      -1.08,
      5.9,
      -3.98,
-     2.9,
+     3.55,
      -6.91,
      -4.23,
      4.4,
@@ -884,29 +892,30 @@
      5.83,
      2.95,
      -2.23,
-     -17.46
+     -17.46,
+     -11.84
     ]
    },
    "holdout": {
-    "periods": 25,
-    "trades": 163,
-    "net_excess": -0.6,
-    "t": -0.34,
-    "beat_0050": 44.0,
-    "hit": 43.6,
-    "big_loss": 22.0,
-    "total": 53.91,
-    "bench_total": 102.4,
-    "taiex_total": 69.3,
-    "vs_taiex": 0.14,
-    "mdd": -37.46,
+    "periods": 26,
+    "trades": 172,
+    "net_excess": -1.01,
+    "t": -0.57,
+    "beat_0050": 42.3,
+    "hit": 42.3,
+    "big_loss": 22.3,
+    "total": 28.34,
+    "bench_total": 91.78,
+    "taiex_total": 63.11,
+    "vs_taiex": -0.36,
+    "mdd": -48.15,
     "series": [
      -6.84,
      -6.09,
      -1.08,
      5.9,
      -3.98,
-     2.9,
+     3.55,
      -6.91,
      -4.23,
      4.4,
@@ -925,40 +934,41 @@
      5.83,
      2.95,
      -2.23,
-     -17.46
+     -17.46,
+     -11.84
     ]
    },
    "offset1": {
-    "net_excess": 0.13,
-    "t": 0.18,
+    "net_excess": 0.14,
+    "t": 0.19,
     "mdd": -41.87
    },
    "industries": [
     {
      "industry": "半導體業",
-     "dates": 168,
-     "ic": 0.064
+     "dates": 169,
+     "ic": 0.0641
     },
     {
      "industry": "電機機械",
-     "dates": 96,
-     "ic": 0.067
+     "dates": 97,
+     "ic": 0.0658
     },
     {
-     "industry": "電子零組件業",
-     "dates": 168,
-     "ic": 0.0671
+     "industry": "電子工業",
+     "dates": 169,
+     "ic": 0.0697
     }
    ],
    "vs_base": {
-    "diff": 0.37,
-    "t": 0.77,
-    "n": 84
+    "diff": 0.39,
+    "t": 0.81,
+    "n": 85
    },
    "vs_base_holdout": {
-    "diff": 0.45,
-    "t": 0.34,
-    "n": 25
+    "diff": 0.36,
+    "t": 0.28,
+    "n": 26
    },
    "verdict": {
     "passed": false,
@@ -973,30 +983,30 @@
   "w_50": {
    "name": "只用最近 50 個訊號日訓練（約 2 年）",
    "ic": {
-    "ic": 0.0867,
-    "t": 8.41,
-    "pos": 78.6,
-    "dates": 168
+    "ic": 0.0852,
+    "t": 8.13,
+    "pos": 78.1,
+    "dates": 169
    },
    "ic_holdout": {
-    "ic": 0.0832,
-    "t": 4.38,
-    "pos": 72.5,
+    "ic": 0.0763,
+    "t": 3.79,
+    "pos": 70.6,
     "dates": 51
    },
    "portfolio": {
-    "periods": 84,
-    "trades": 673,
-    "net_excess": -0.74,
-    "t": -0.99,
-    "beat_0050": 42.9,
-    "hit": 46.4,
-    "big_loss": 16.4,
-    "total": 135.76,
-    "bench_total": 376.98,
-    "taiex_total": 227.54,
-    "vs_taiex": -0.25,
-    "mdd": -31.0,
+    "periods": 85,
+    "trades": 677,
+    "net_excess": -0.87,
+    "t": -1.16,
+    "beat_0050": 41.2,
+    "hit": 45.9,
+    "big_loss": 16.9,
+    "total": 95.47,
+    "bench_total": 351.97,
+    "taiex_total": 215.56,
+    "vs_taiex": -0.4,
+    "mdd": -41.22,
     "series": [
      1.06,
      1.44,
@@ -1050,14 +1060,14 @@
      -6.24,
      -9.78,
      -0.16,
-     0.65,
+     -3.19,
      -5.0,
      -9.06,
      6.98,
      8.52,
      -10.37,
-     -9.41,
-     -3.29,
+     -7.2,
+     -3.35,
      -1.43,
      -3.34,
      7.36,
@@ -1074,29 +1084,30 @@
      -10.33,
      4.98,
      25.67,
-     5.94,
-     -9.88,
+     6.89,
+     -9.94,
      2.86,
      -4.03,
      7.39,
      -7.89,
      -3.85,
-     -11.38
+     -11.38,
+     -11.05
     ]
    },
    "holdout": {
-    "periods": 25,
-    "trades": 183,
-    "net_excess": -0.54,
-    "t": -0.33,
-    "beat_0050": 40.0,
-    "hit": 44.0,
-    "big_loss": 22.0,
-    "total": 62.78,
-    "bench_total": 102.4,
-    "taiex_total": 69.3,
-    "vs_taiex": 0.2,
-    "mdd": -29.78,
+    "periods": 26,
+    "trades": 188,
+    "net_excess": -0.91,
+    "t": -0.55,
+    "beat_0050": 38.5,
+    "hit": 43.5,
+    "big_loss": 23.5,
+    "total": 37.17,
+    "bench_total": 91.78,
+    "taiex_total": 63.11,
+    "vs_taiex": -0.26,
+    "mdd": -41.22,
     "series": [
      -3.47,
      -1.43,
@@ -1115,47 +1126,48 @@
      -10.33,
      4.98,
      25.67,
-     5.94,
-     -9.88,
+     6.89,
+     -9.94,
      2.86,
      -4.03,
      7.39,
      -7.89,
      -3.85,
-     -11.38
+     -11.38,
+     -11.05
     ]
    },
    "offset1": {
-    "net_excess": -0.3,
-    "t": -0.39,
-    "mdd": -41.82
+    "net_excess": -0.35,
+    "t": -0.45,
+    "mdd": -41.78
    },
    "industries": [
     {
-     "industry": "其他",
-     "dates": 21,
-     "ic": 0.0686
+     "industry": "電子工業",
+     "dates": 169,
+     "ic": 0.0666
     },
     {
      "industry": "半導體業",
-     "dates": 168,
-     "ic": 0.0726
+     "dates": 169,
+     "ic": 0.0679
     },
     {
-     "industry": "電子工業",
-     "dates": 168,
-     "ic": 0.074
+     "industry": "其他",
+     "dates": 21,
+     "ic": 0.0691
     }
    ],
    "vs_base": {
-    "diff": -0.22,
-    "t": -0.53,
-    "n": 84
+    "diff": -0.25,
+    "t": -0.61,
+    "n": 85
    },
    "vs_base_holdout": {
-    "diff": 0.51,
-    "t": 0.46,
-    "n": 25
+    "diff": 0.46,
+    "t": 0.42,
+    "n": 26
    },
    "verdict": {
     "passed": false,
@@ -1170,30 +1182,30 @@
   "w_100": {
    "name": "只用最近 100 個訊號日訓練（約 4 年）",
    "ic": {
-    "ic": 0.0934,
-    "t": 9.13,
-    "pos": 81.0,
-    "dates": 168
+    "ic": 0.0925,
+    "t": 9.01,
+    "pos": 80.5,
+    "dates": 169
    },
    "ic_holdout": {
-    "ic": 0.0976,
-    "t": 4.31,
-    "pos": 76.5,
+    "ic": 0.0921,
+    "t": 4.01,
+    "pos": 74.5,
     "dates": 51
    },
    "portfolio": {
-    "periods": 84,
-    "trades": 675,
-    "net_excess": -0.23,
-    "t": -0.32,
-    "beat_0050": 51.2,
-    "hit": 46.9,
-    "big_loss": 14.2,
-    "total": 243.82,
-    "bench_total": 376.98,
-    "taiex_total": 227.54,
-    "vs_taiex": 0.26,
-    "mdd": -32.8,
+    "periods": 85,
+    "trades": 684,
+    "net_excess": -0.39,
+    "t": -0.52,
+    "beat_0050": 50.6,
+    "hit": 46.6,
+    "big_loss": 14.8,
+    "total": 180.82,
+    "bench_total": 351.97,
+    "taiex_total": 215.56,
+    "vs_taiex": 0.08,
+    "mdd": -46.93,
     "series": [
      1.06,
      1.44,
@@ -1260,8 +1272,8 @@
      10.47,
      -0.25,
      5.9,
-     -5.18,
-     -4.36,
+     -5.79,
+     -4.42,
      -4.44,
      0.24,
      -7.12,
@@ -1274,26 +1286,27 @@
      18.03,
      -1.53,
      4.45,
-     -5.27,
-     10.41,
+     -0.49,
+     9.19,
      -1.78,
-     4.48,
-     -22.5
+     1.2,
+     -22.5,
+     -12.99
     ]
    },
    "holdout": {
-    "periods": 25,
-    "trades": 198,
-    "net_excess": -0.14,
-    "t": -0.08,
-    "beat_0050": 40.0,
-    "hit": 41.2,
-    "big_loss": 18.0,
-    "total": 74.35,
-    "bench_total": 102.4,
-    "taiex_total": 69.3,
-    "vs_taiex": 0.6,
-    "mdd": -32.8,
+    "periods": 26,
+    "trades": 207,
+    "net_excess": -0.65,
+    "t": -0.36,
+    "beat_0050": 38.5,
+    "hit": 40.4,
+    "big_loss": 20.0,
+    "total": 42.4,
+    "bench_total": 91.78,
+    "taiex_total": 63.11,
+    "vs_taiex": 0.0,
+    "mdd": -46.93,
     "series": [
      -1.61,
      -5.16,
@@ -1301,8 +1314,8 @@
      10.47,
      -0.25,
      5.9,
-     -5.18,
-     -4.36,
+     -5.79,
+     -4.42,
      -4.44,
      0.24,
      -7.12,
@@ -1315,51 +1328,52 @@
      18.03,
      -1.53,
      4.45,
-     -5.27,
-     10.41,
+     -0.49,
+     9.19,
      -1.78,
-     4.48,
-     -22.5
+     1.2,
+     -22.5,
+     -12.99
     ]
    },
    "offset1": {
-    "net_excess": -0.17,
-    "t": -0.26,
+    "net_excess": -0.19,
+    "t": -0.29,
     "mdd": -39.42
    },
    "industries": [
     {
      "industry": "半導體業",
-     "dates": 168,
-     "ic": 0.0755
+     "dates": 169,
+     "ic": 0.0726
     },
     {
      "industry": "電子工業",
-     "dates": 168,
-     "ic": 0.0808
+     "dates": 169,
+     "ic": 0.0732
     },
     {
      "industry": "電腦及週邊設備業",
-     "dates": 168,
-     "ic": 0.0821
+     "dates": 169,
+     "ic": 0.086
     }
    ],
    "vs_base": {
-    "diff": 0.29,
-    "t": 1.13,
-    "n": 84
+    "diff": 0.23,
+    "t": 0.83,
+    "n": 85
    },
    "vs_base_holdout": {
-    "diff": 0.92,
-    "t": 1.27,
-    "n": 25
+    "diff": 0.72,
+    "t": 0.89,
+    "n": 26
    },
    "verdict": {
     "passed": false,
     "checks": {
      "t": false,
      "holdout": true,
-     "mdd": true
+     "mdd": false
     },
     "label": "方向較好但證據不足"
    }
@@ -1367,30 +1381,30 @@
   "fuse_targets": {
    "name": "融合：三種目標預測的百分位平均",
    "ic": {
-    "ic": 0.0589,
-    "t": 6.27,
-    "pos": 73.2,
-    "dates": 168
+    "ic": 0.0577,
+    "t": 6.0,
+    "pos": 72.8,
+    "dates": 169
    },
    "ic_holdout": {
-    "ic": 0.0543,
-    "t": 2.78,
-    "pos": 74.5,
+    "ic": 0.0499,
+    "t": 2.38,
+    "pos": 72.5,
     "dates": 51
    },
    "portfolio": {
-    "periods": 84,
-    "trades": 723,
-    "net_excess": -0.73,
-    "t": -0.93,
-    "beat_0050": 42.9,
-    "hit": 44.3,
-    "big_loss": 18.2,
-    "total": 128.4,
-    "bench_total": 376.98,
-    "taiex_total": 227.54,
-    "vs_taiex": -0.23,
-    "mdd": -39.77,
+    "periods": 85,
+    "trades": 731,
+    "net_excess": -0.87,
+    "t": -1.11,
+    "beat_0050": 42.4,
+    "hit": 44.0,
+    "big_loss": 18.7,
+    "total": 86.57,
+    "bench_total": 351.97,
+    "taiex_total": 215.56,
+    "vs_taiex": -0.4,
+    "mdd": -50.8,
     "series": [
      -6.2,
      -1.05,
@@ -1475,22 +1489,23 @@
      4.49,
      -1.38,
      0.1,
-     -22.94
+     -22.94,
+     -13.07
     ]
    },
    "holdout": {
-    "periods": 25,
-    "trades": 208,
-    "net_excess": -3.25,
-    "t": -2.14,
-    "beat_0050": 28.0,
-    "hit": 34.8,
-    "big_loss": 26.4,
-    "total": -16.18,
-    "bench_total": 102.4,
-    "taiex_total": 69.3,
-    "vs_taiex": -2.51,
-    "mdd": -39.77,
+    "periods": 26,
+    "trades": 216,
+    "net_excess": -3.63,
+    "t": -2.41,
+    "beat_0050": 26.9,
+    "hit": 34.2,
+    "big_loss": 27.7,
+    "total": -31.53,
+    "bench_total": 91.78,
+    "taiex_total": 63.11,
+    "vs_taiex": -2.97,
+    "mdd": -50.8,
     "series": [
      -7.07,
      -5.45,
@@ -1516,7 +1531,8 @@
      4.49,
      -1.38,
      0.1,
-     -22.94
+     -22.94,
+     -13.07
     ]
    },
    "offset1": {
@@ -1531,25 +1547,25 @@
      "ic": 0.0246
     },
     {
-     "industry": "生技醫療業",
-     "dates": 117,
-     "ic": 0.0272
+     "industry": "電機機械",
+     "dates": 97,
+     "ic": 0.0433
     },
     {
-     "industry": "電機機械",
-     "dates": 96,
-     "ic": 0.0413
+     "industry": "生技醫療業",
+     "dates": 97,
+     "ic": 0.044
     }
    ],
    "vs_base": {
-    "diff": -0.21,
-    "t": -0.41,
-    "n": 84
+    "diff": -0.25,
+    "t": -0.5,
+    "n": 85
    },
    "vs_base_holdout": {
-    "diff": -2.19,
-    "t": -2.31,
-    "n": 25
+    "diff": -2.26,
+    "t": -2.47,
+    "n": 26
    },
    "verdict": {
     "passed": false,
@@ -1564,29 +1580,29 @@
   "ens_v21": {
    "name": "融合：基準 LightGBM 和 V21 的百分位平均",
    "ic": {
-    "ic": 0.0793,
-    "t": 8.08,
-    "pos": 79.2,
-    "dates": 168
+    "ic": 0.078,
+    "t": 7.85,
+    "pos": 78.7,
+    "dates": 169
    },
    "ic_holdout": {
-    "ic": 0.0893,
-    "t": 5.78,
-    "pos": 84.3,
+    "ic": 0.0836,
+    "t": 5.0,
+    "pos": 82.4,
     "dates": 51
    },
    "portfolio": {
-    "periods": 84,
-    "trades": 582,
-    "net_excess": -0.37,
-    "t": -0.52,
-    "beat_0050": 48.8,
-    "hit": 45.7,
-    "big_loss": 16.2,
-    "total": 229.18,
-    "bench_total": 376.98,
-    "taiex_total": 227.54,
-    "vs_taiex": 0.12,
+    "periods": 85,
+    "trades": 589,
+    "net_excess": -0.44,
+    "t": -0.62,
+    "beat_0050": 48.2,
+    "hit": 45.6,
+    "big_loss": 16.5,
+    "total": 191.39,
+    "bench_total": 351.97,
+    "taiex_total": 215.56,
+    "vs_taiex": 0.03,
     "mdd": -50.97,
     "series": [
      5.67,
@@ -1672,22 +1688,23 @@
      14.7,
      -6.42,
      1.65,
-     -18.5
+     -18.5,
+     -6.24
     ]
    },
    "holdout": {
-    "periods": 25,
-    "trades": 161,
-    "net_excess": -1.55,
-    "t": -1.09,
-    "beat_0050": 36.0,
+    "periods": 26,
+    "trades": 168,
+    "net_excess": -1.73,
+    "t": -1.26,
+    "beat_0050": 34.6,
     "hit": 39.2,
-    "big_loss": 19.6,
-    "total": 32.43,
-    "bench_total": 102.4,
-    "taiex_total": 69.3,
-    "vs_taiex": -0.8,
-    "mdd": -31.04,
+    "big_loss": 20.4,
+    "total": 17.23,
+    "bench_total": 91.78,
+    "taiex_total": 63.11,
+    "vs_taiex": -1.07,
+    "mdd": -38.95,
     "series": [
      1.83,
      -0.39,
@@ -1713,7 +1730,8 @@
      14.7,
      -6.42,
      1.65,
-     -18.5
+     -18.5,
+     -6.24
     ]
    },
    "offset1": {
@@ -1724,29 +1742,29 @@
    "industries": [
     {
      "industry": "電腦及週邊設備業",
-     "dates": 168,
-     "ic": 0.0601
-    },
-    {
-     "industry": "電機機械",
-     "dates": 96,
-     "ic": 0.0616
+     "dates": 169,
+     "ic": 0.0608
     },
     {
      "industry": "其他",
      "dates": 21,
      "ic": 0.0623
+    },
+    {
+     "industry": "電機機械",
+     "dates": 97,
+     "ic": 0.0623
     }
    ],
    "vs_base": {
-    "diff": 0.15,
-    "t": 0.32,
-    "n": 84
+    "diff": 0.18,
+    "t": 0.4,
+    "n": 85
    },
    "vs_base_holdout": {
-    "diff": -0.49,
-    "t": -0.61,
-    "n": 25
+    "diff": -0.35,
+    "t": -0.46,
+    "n": 26
    },
    "verdict": {
     "passed": false,
@@ -1762,197 +1780,197 @@
  "size": {
   "small": {
    "v21": {
-    "ic": 0.0209,
-    "ic_t": 2.03,
-    "net_excess": -0.82,
-    "t": -0.87,
-    "periods": 84
+    "ic": 0.02,
+    "ic_t": 1.94,
+    "net_excess": -0.77,
+    "t": -0.82,
+    "periods": 85
    },
    "base": {
-    "ic": 0.1091,
-    "ic_t": 10.85,
-    "net_excess": -0.6,
-    "t": -0.77,
-    "periods": 84
+    "ic": 0.1093,
+    "ic_t": 10.92,
+    "net_excess": -0.54,
+    "t": -0.7,
+    "periods": 85
    },
    "t_excess": {
-    "ic": 0.0366,
-    "ic_t": 4.31,
-    "net_excess": 0.36,
-    "t": 0.35,
-    "periods": 84
+    "ic": 0.036,
+    "ic_t": 4.23,
+    "net_excess": 0.37,
+    "t": 0.37,
+    "periods": 85
    },
    "t_riskadj": {
-    "ic": 0.0226,
-    "ic_t": 2.37,
-    "net_excess": 0.45,
-    "t": 0.45,
-    "periods": 84
+    "ic": 0.0221,
+    "ic_t": 2.32,
+    "net_excess": 0.69,
+    "t": 0.67,
+    "periods": 85
    },
    "w_25": {
-    "ic": 0.0926,
-    "ic_t": 9.74,
-    "net_excess": -0.28,
-    "t": -0.32,
-    "periods": 84
+    "ic": 0.0917,
+    "ic_t": 9.56,
+    "net_excess": -0.29,
+    "t": -0.33,
+    "periods": 85
    },
    "w_50": {
     "ic": 0.1001,
-    "ic_t": 10.26,
-    "net_excess": -1.01,
-    "t": -1.28,
-    "periods": 84
+    "ic_t": 10.39,
+    "net_excess": -1.0,
+    "t": -1.26,
+    "periods": 85
    },
    "w_100": {
-    "ic": 0.1076,
-    "ic_t": 10.53,
-    "net_excess": -0.63,
-    "t": -0.79,
-    "periods": 84
+    "ic": 0.1079,
+    "ic_t": 10.6,
+    "net_excess": -0.55,
+    "t": -0.68,
+    "periods": 85
    },
    "fuse_targets": {
-    "ic": 0.0645,
-    "ic_t": 7.87,
-    "net_excess": 0.02,
-    "t": 0.02,
-    "periods": 84
+    "ic": 0.0642,
+    "ic_t": 7.85,
+    "net_excess": 0.13,
+    "t": 0.16,
+    "periods": 85
    },
    "ens_v21": {
-    "ic": 0.0798,
-    "ic_t": 8.15,
-    "net_excess": -0.23,
-    "t": -0.28,
-    "periods": 84
+    "ic": 0.0793,
+    "ic_t": 8.14,
+    "net_excess": -0.15,
+    "t": -0.19,
+    "periods": 85
    }
   },
   "mid": {
    "v21": {
-    "ic": 0.0168,
-    "ic_t": 1.36,
+    "ic": 0.0157,
+    "ic_t": 1.27,
     "net_excess": -1.58,
-    "t": -1.91,
-    "periods": 84
+    "t": -1.93,
+    "periods": 85
    },
    "base": {
-    "ic": 0.0995,
-    "ic_t": 7.41,
-    "net_excess": -0.86,
+    "ic": 0.0988,
+    "ic_t": 7.37,
+    "net_excess": -0.84,
     "t": -1.19,
-    "periods": 84
+    "periods": 85
    },
    "t_excess": {
-    "ic": 0.0363,
-    "ic_t": 2.98,
-    "net_excess": -1.15,
-    "t": -1.36,
-    "periods": 84
+    "ic": 0.0356,
+    "ic_t": 2.89,
+    "net_excess": -1.21,
+    "t": -1.44,
+    "periods": 85
    },
    "t_riskadj": {
-    "ic": 0.0234,
-    "ic_t": 1.61,
+    "ic": 0.0224,
+    "ic_t": 1.54,
     "net_excess": -0.49,
     "t": -0.65,
-    "periods": 84
+    "periods": 85
    },
    "w_25": {
-    "ic": 0.0801,
-    "ic_t": 5.87,
-    "net_excess": -0.99,
-    "t": -1.25,
-    "periods": 84
+    "ic": 0.0778,
+    "ic_t": 5.56,
+    "net_excess": -1.03,
+    "t": -1.3,
+    "periods": 85
    },
    "w_50": {
-    "ic": 0.0858,
-    "ic_t": 6.51,
-    "net_excess": -1.23,
-    "t": -1.68,
-    "periods": 84
+    "ic": 0.0844,
+    "ic_t": 6.37,
+    "net_excess": -1.11,
+    "t": -1.59,
+    "periods": 85
    },
    "w_100": {
-    "ic": 0.0922,
-    "ic_t": 6.84,
-    "net_excess": -0.91,
-    "t": -1.26,
-    "periods": 84
+    "ic": 0.0917,
+    "ic_t": 6.83,
+    "net_excess": -0.87,
+    "t": -1.21,
+    "periods": 85
    },
    "fuse_targets": {
-    "ic": 0.0625,
-    "ic_t": 5.13,
-    "net_excess": -1.09,
-    "t": -1.5,
-    "periods": 84
+    "ic": 0.0616,
+    "ic_t": 5.01,
+    "net_excess": -1.03,
+    "t": -1.42,
+    "periods": 85
    },
    "ens_v21": {
-    "ic": 0.0733,
-    "ic_t": 5.69,
-    "net_excess": -0.44,
+    "ic": 0.0721,
+    "ic_t": 5.59,
+    "net_excess": -0.43,
     "t": -0.56,
-    "periods": 84
+    "periods": 85
    }
   },
   "large": {
    "v21": {
-    "ic": 0.0371,
-    "ic_t": 2.16,
+    "ic": 0.0363,
+    "ic_t": 2.11,
     "net_excess": 0.48,
     "t": 0.59,
-    "periods": 84
+    "periods": 85
    },
    "base": {
-    "ic": 0.0683,
-    "ic_t": 5.79,
-    "net_excess": -0.51,
-    "t": -0.72,
-    "periods": 84
+    "ic": 0.0665,
+    "ic_t": 5.49,
+    "net_excess": -0.61,
+    "t": -0.87,
+    "periods": 85
    },
    "t_excess": {
-    "ic": 0.0228,
-    "ic_t": 1.73,
-    "net_excess": -0.44,
-    "t": -0.46,
-    "periods": 84
+    "ic": 0.0209,
+    "ic_t": 1.54,
+    "net_excess": -0.53,
+    "t": -0.55,
+    "periods": 85
    },
    "t_riskadj": {
-    "ic": 0.0207,
-    "ic_t": 1.33,
+    "ic": 0.0193,
+    "ic_t": 1.22,
     "net_excess": 0.16,
-    "t": 0.25,
-    "periods": 84
+    "t": 0.24,
+    "periods": 85
    },
    "w_25": {
-    "ic": 0.0538,
-    "ic_t": 4.0,
-    "net_excess": -0.17,
-    "t": -0.25,
-    "periods": 84
+    "ic": 0.0509,
+    "ic_t": 3.61,
+    "net_excess": -0.32,
+    "t": -0.48,
+    "periods": 85
    },
    "w_50": {
-    "ic": 0.0594,
-    "ic_t": 4.81,
-    "net_excess": -0.35,
-    "t": -0.56,
-    "periods": 84
+    "ic": 0.0569,
+    "ic_t": 4.43,
+    "net_excess": -0.45,
+    "t": -0.71,
+    "periods": 85
    },
    "w_100": {
-    "ic": 0.0647,
-    "ic_t": 5.36,
-    "net_excess": -0.12,
-    "t": -0.17,
-    "periods": 84
+    "ic": 0.063,
+    "ic_t": 5.11,
+    "net_excess": -0.18,
+    "t": -0.25,
+    "periods": 85
    },
    "fuse_targets": {
-    "ic": 0.0442,
-    "ic_t": 3.41,
-    "net_excess": -0.73,
-    "t": -1.06,
-    "periods": 84
+    "ic": 0.0424,
+    "ic_t": 3.17,
+    "net_excess": -0.86,
+    "t": -1.24,
+    "periods": 85
    },
    "ens_v21": {
-    "ic": 0.068,
-    "ic_t": 5.2,
-    "net_excess": -0.43,
-    "t": -0.58,
-    "periods": 84
+    "ic": 0.0663,
+    "ic_t": 4.97,
+    "net_excess": -0.52,
+    "t": -0.71,
+    "periods": 85
    }
   }
  },
@@ -1980,13 +1998,13 @@
    },
    "w_25": {
     "dates": 45,
-    "ic": 0.0965,
-    "top_net_excess": 0.11
+    "ic": 0.0962,
+    "top_net_excess": 0.2
    },
    "w_50": {
     "dates": 45,
-    "ic": 0.1026,
-    "top_net_excess": -1.61
+    "ic": 0.1025,
+    "top_net_excess": -1.7
    },
    "w_100": {
     "dates": 45,
@@ -2032,13 +2050,13 @@
    },
    "w_50": {
     "dates": 79,
-    "ic": 0.0893,
-    "top_net_excess": -0.24
+    "ic": 0.0894,
+    "top_net_excess": -0.23
    },
    "w_100": {
     "dates": 79,
-    "ic": 0.095,
-    "top_net_excess": 0.37
+    "ic": 0.0951,
+    "top_net_excess": 0.36
    },
    "fuse_targets": {
     "dates": 79,
@@ -2074,8 +2092,8 @@
    },
    "w_25": {
     "dates": 2,
-    "ic": 0.0538,
-    "top_net_excess": -2.47
+    "ic": 0.0504,
+    "top_net_excess": -2.21
    },
    "w_50": {
     "dates": 2,
@@ -2100,54 +2118,54 @@
   },
   "down_wild": {
    "v21": {
-    "dates": 42,
-    "ic": 0.0053,
-    "top_net_excess": -0.9
+    "dates": 43,
+    "ic": 0.0017,
+    "top_net_excess": -0.8
    },
    "base": {
-    "dates": 42,
-    "ic": 0.0751,
-    "top_net_excess": -0.26
+    "dates": 43,
+    "ic": 0.0717,
+    "top_net_excess": -0.48
    },
    "t_excess": {
-    "dates": 42,
-    "ic": 0.0154,
-    "top_net_excess": 0.76
+    "dates": 43,
+    "ic": 0.0112,
+    "top_net_excess": 0.53
    },
    "t_riskadj": {
-    "dates": 42,
-    "ic": 0.006,
-    "top_net_excess": 0.84
+    "dates": 43,
+    "ic": 0.0025,
+    "top_net_excess": 1.31
    },
    "w_25": {
-    "dates": 42,
-    "ic": 0.0679,
-    "top_net_excess": -0.71
+    "dates": 43,
+    "ic": 0.0598,
+    "top_net_excess": -0.96
    },
    "w_50": {
-    "dates": 42,
-    "ic": 0.0681,
-    "top_net_excess": -0.29
+    "dates": 43,
+    "ic": 0.0629,
+    "top_net_excess": -0.57
    },
    "w_100": {
-    "dates": 42,
-    "ic": 0.0728,
-    "top_net_excess": -0.08
+    "dates": 43,
+    "ic": 0.0696,
+    "top_net_excess": -0.4
    },
    "fuse_targets": {
-    "dates": 42,
-    "ic": 0.0369,
-    "top_net_excess": 0.17
+    "dates": 43,
+    "ic": 0.0327,
+    "top_net_excess": -0.14
    },
    "ens_v21": {
-    "dates": 42,
-    "ic": 0.0503,
-    "top_net_excess": -0.36
+    "dates": 43,
+    "ic": 0.0459,
+    "top_net_excess": -0.5
    }
   }
  },
  "passed": [],
- "seconds": 1222,
+ "seconds": 810,
  "conclusion": "沒有任何變體在事前定好的門檻下勝過基準：候選模型維持目前做法，正式模型維持 V21",
  "rules": "7 個挑戰者都和基準比；成本、持股、測試日、purge 全部相同；|t| ≥ 2.69（Bonferroni）、保留期也要較好、最大回撤不能差超過 5 個百分點才算通過"
 }

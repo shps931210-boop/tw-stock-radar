@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
  "method": 2,
- "generated_at": "2026-12-26T18:21:08",
+ "generated_at": "2027-01-02T17:39:56",
  "shadow": true,
  "start": "2019-08-01",
- "end": "2026-12-11",
+ "end": "2026-12-28",
  "step": 10,
- "signals": 180,
- "rows": 130453,
+ "signals": 181,
+ "rows": 131173,
  "stocks_avg": 725,
  "features": [
   "score_quality",
@@ -66,7 +66,7 @@
   "eps_q_yoy": 3.0,
   "op_q_yoy": 7.4,
   "roe": 0.0,
-  "gross_margin": 3.8,
+  "gross_margin": 3.9,
   "op_margin": 3.6,
   "debt_ratio": 0.0,
   "earnings_yield": 0.0,
@@ -82,25 +82,26 @@
    "ok": 128345,
    "thin": 1174,
    "no_bench": 720,
+   "no_exit": 720,
    "locked": 98,
    "not_traded": 68,
    "stale": 48
   },
   "20": {
-   "ok": 127471,
-   "no_exit": 1581,
-   "thin": 1161,
-   "locked": 97,
+   "ok": 128275,
+   "no_exit": 1486,
+   "thin": 1170,
+   "locked": 99,
    "stale": 75,
    "not_traded": 68
   },
   "60": {
-   "ok": 124496,
-   "no_exit": 4565,
-   "thin": 1150,
+   "ok": 125236,
+   "no_exit": 4541,
+   "thin": 1153,
    "locked": 96,
    "stale": 79,
-   "not_traded": 67
+   "not_traded": 68
   }
  },
  "models": {
@@ -164,22 +165,22 @@
      "dates": 171
     },
     "lgbm": {
-     "ic": 0.0657,
-     "ic_t": 7.64,
-     "ic_pos": 74.9,
-     "ic_sd": 0.1149,
-     "top_excess": 0.46,
-     "top_vs_all": 0.42,
-     "top_hit": 53.8,
+     "ic": 0.0659,
+     "ic_t": 7.66,
+     "ic_pos": 75.4,
+     "ic_sd": 0.115,
+     "top_excess": 0.5,
+     "top_vs_all": 0.46,
+     "top_hit": 55.0,
      "dates": 171
     },
     "ens": {
-     "ic": 0.0565,
-     "ic_t": 6.6,
-     "ic_pos": 68.4,
-     "ic_sd": 0.1141,
-     "top_excess": 0.49,
-     "top_vs_all": 0.45,
+     "ic": 0.0567,
+     "ic_t": 6.62,
+     "ic_pos": 69.0,
+     "ic_sd": 0.1142,
+     "top_excess": 0.47,
+     "top_vs_all": 0.43,
      "top_hit": 57.3,
      "dates": 171
     },
@@ -256,22 +257,22 @@
      "dates": 119
     },
     "lgbm": {
-     "ic": 0.0662,
-     "ic_t": 6.99,
-     "ic_pos": 73.1,
-     "ic_sd": 0.1088,
-     "top_excess": 0.72,
-     "top_vs_all": 0.51,
-     "top_hit": 54.6,
+     "ic": 0.0665,
+     "ic_t": 7.03,
+     "ic_pos": 73.9,
+     "ic_sd": 0.1086,
+     "top_excess": 0.74,
+     "top_vs_all": 0.53,
+     "top_hit": 55.5,
      "dates": 119
     },
     "ens": {
-     "ic": 0.0547,
-     "ic_t": 5.45,
-     "ic_pos": 66.4,
+     "ic": 0.0549,
+     "ic_t": 5.47,
+     "ic_pos": 67.2,
      "ic_sd": 0.1106,
      "top_excess": 0.79,
-     "top_vs_all": 0.59,
+     "top_vs_all": 0.58,
      "top_hit": 62.2,
      "dates": 119
     },
@@ -348,22 +349,22 @@
      "dates": 52
     },
     "lgbm": {
-     "ic": 0.0644,
+     "ic": 0.0646,
      "ic_t": 3.55,
      "ic_pos": 78.8,
-     "ic_sd": 0.1291,
-     "top_excess": -0.13,
-     "top_vs_all": 0.21,
-     "top_hit": 51.9,
+     "ic_sd": 0.1296,
+     "top_excess": -0.06,
+     "top_vs_all": 0.28,
+     "top_hit": 53.8,
      "dates": 52
     },
     "ens": {
-     "ic": 0.0608,
+     "ic": 0.0609,
      "ic_t": 3.74,
      "ic_pos": 73.1,
-     "ic_sd": 0.1227,
-     "top_excess": -0.21,
-     "top_vs_all": 0.13,
+     "ic_sd": 0.1229,
+     "top_excess": -0.25,
+     "top_vs_all": 0.09,
      "top_hit": 46.2,
      "dates": 52
     },
@@ -406,12 +407,12 @@
      "t": 3.76
     },
     "lgbm": {
-     "diff": 0.0402,
-     "t": 4.27
+     "diff": 0.0404,
+     "t": 4.3
     },
     "ens": {
-     "diff": 0.0311,
-     "t": 6.07
+     "diff": 0.0313,
+     "t": 6.11
     }
    },
    "sufficiency": {
@@ -427,90 +428,90 @@
    "rows": 124088
   },
   "20": {
-   "tests": 168,
+   "tests": 169,
    "first_test": "2019-12-26",
-   "last_test": "2026-11-13",
-   "holdout_from": "2024-10-22",
+   "last_test": "2026-11-27",
+   "holdout_from": "2024-11-06",
    "all": {
     "v21": {
-     "ic": 0.0262,
-     "ic_t": 2.4,
-     "ic_pos": 61.3,
-     "ic_sd": 0.1083,
+     "ic": 0.0252,
+     "ic_t": 2.3,
+     "ic_pos": 60.9,
+     "ic_sd": 0.1089,
      "top_excess": -0.44,
-     "top_vs_all": 0.27,
-     "top_hit": 44.0,
-     "dates": 168
+     "top_vs_all": 0.24,
+     "top_hit": 44.4,
+     "dates": 169
     },
     "ridge": {
-     "ic": 0.0975,
-     "ic_t": 8.65,
-     "ic_pos": 78.6,
-     "ic_sd": 0.126,
-     "top_excess": 0.45,
-     "top_vs_all": 1.17,
-     "top_hit": 54.8,
-     "dates": 168
+     "ic": 0.0963,
+     "ic_t": 8.53,
+     "ic_pos": 78.1,
+     "ic_sd": 0.1265,
+     "top_excess": 0.47,
+     "top_vs_all": 1.15,
+     "top_hit": 55.0,
+     "dates": 169
     },
     "logit": {
-     "ic": 0.069,
-     "ic_t": 5.81,
-     "ic_pos": 71.4,
-     "ic_sd": 0.13,
+     "ic": 0.0673,
+     "ic_t": 5.53,
+     "ic_pos": 71.0,
+     "ic_sd": 0.1315,
      "top_excess": 0.79,
-     "top_vs_all": 1.51,
-     "top_hit": 53.6,
-     "dates": 168
+     "top_vs_all": 1.47,
+     "top_hit": 53.8,
+     "dates": 169
     },
     "lgbm": {
-     "ic": 0.0978,
-     "ic_t": 9.62,
-     "ic_pos": 82.1,
-     "ic_sd": 0.1134,
-     "top_excess": 0.03,
-     "top_vs_all": 0.75,
-     "top_hit": 47.0,
-     "dates": 168
+     "ic": 0.0969,
+     "ic_t": 9.49,
+     "ic_pos": 81.7,
+     "ic_sd": 0.1138,
+     "top_excess": 0.0,
+     "top_vs_all": 0.68,
+     "top_hit": 46.7,
+     "dates": 169
     },
     "ens": {
-     "ic": 0.0793,
-     "ic_t": 8.08,
-     "ic_pos": 79.2,
-     "ic_sd": 0.1073,
-     "top_excess": 0.05,
-     "top_vs_all": 0.77,
-     "top_hit": 48.8,
-     "dates": 168
+     "ic": 0.078,
+     "ic_t": 7.85,
+     "ic_pos": 78.7,
+     "ic_sd": 0.1083,
+     "top_excess": 0.01,
+     "top_vs_all": 0.68,
+     "top_hit": 48.5,
+     "dates": 169
     },
     "prob": {
-     "hit": 58.1,
-     "base_hit": 58.5,
-     "win_rate": 41.5,
-     "brier": 0.2453,
-     "brier_base": 0.2451,
-     "skill": -0.0009,
+     "hit": 57.9,
+     "base_hit": 58.3,
+     "win_rate": 41.7,
+     "brier": 0.2457,
+     "brier_base": 0.2454,
+     "skill": -0.0012,
      "calibration": [
       {
        "bin": "(-0.001, 0.3]",
-       "n": 3799,
+       "n": 3801,
        "pred": 25.7,
        "actual": 47.8
       },
       {
        "bin": "(0.3, 0.4]",
-       "n": 34868,
+       "n": 35199,
        "pred": 36.8,
-       "actual": 40.3
+       "actual": 40.6
       },
       {
        "bin": "(0.4, 0.5]",
-       "n": 76625,
+       "n": 77083,
        "pred": 44.3,
-       "actual": 41.3
+       "actual": 41.5
       },
       {
        "bin": "(0.5, 0.6]",
-       "n": 6819,
+       "n": 6832,
        "pred": 52.0,
        "actual": 46.0
       },
@@ -525,86 +526,86 @@
    },
    "rolling": {
     "v21": {
-     "ic": 0.0246,
-     "ic_t": 1.77,
-     "ic_pos": 59.8,
-     "ic_sd": 0.1155,
-     "top_excess": 0.13,
-     "top_vs_all": 0.2,
-     "top_hit": 49.6,
-     "dates": 117
+     "ic": 0.0242,
+     "ic_t": 1.75,
+     "ic_pos": 59.3,
+     "ic_sd": 0.1151,
+     "top_excess": 0.15,
+     "top_vs_all": 0.24,
+     "top_hit": 50.0,
+     "dates": 118
     },
     "ridge": {
-     "ic": 0.0945,
-     "ic_t": 7.38,
-     "ic_pos": 78.6,
-     "ic_sd": 0.1258,
-     "top_excess": 0.92,
-     "top_vs_all": 1.0,
-     "top_hit": 59.8,
-     "dates": 117
+     "ic": 0.0958,
+     "ic_t": 7.49,
+     "ic_pos": 78.8,
+     "ic_sd": 0.1261,
+     "top_excess": 0.94,
+     "top_vs_all": 1.03,
+     "top_hit": 60.2,
+     "dates": 118
     },
     "logit": {
-     "ic": 0.0643,
-     "ic_t": 4.64,
-     "ic_pos": 71.8,
+     "ic": 0.0654,
+     "ic_t": 4.74,
+     "ic_pos": 72.0,
      "ic_sd": 0.1316,
-     "top_excess": 1.09,
-     "top_vs_all": 1.16,
-     "top_hit": 61.5,
-     "dates": 117
+     "top_excess": 1.1,
+     "top_vs_all": 1.19,
+     "top_hit": 61.9,
+     "dates": 118
     },
     "lgbm": {
-     "ic": 0.0925,
-     "ic_t": 8.58,
-     "ic_pos": 83.8,
-     "ic_sd": 0.1078,
-     "top_excess": 0.42,
-     "top_vs_all": 0.5,
-     "top_hit": 52.1,
-     "dates": 117
+     "ic": 0.0937,
+     "ic_t": 8.7,
+     "ic_pos": 83.9,
+     "ic_sd": 0.1082,
+     "top_excess": 0.4,
+     "top_vs_all": 0.49,
+     "top_hit": 51.7,
+     "dates": 118
     },
     "ens": {
-     "ic": 0.075,
-     "ic_t": 6.08,
-     "ic_pos": 76.9,
-     "ic_sd": 0.1149,
-     "top_excess": 0.45,
-     "top_vs_all": 0.53,
-     "top_hit": 55.6,
-     "dates": 117
+     "ic": 0.0756,
+     "ic_t": 6.18,
+     "ic_pos": 77.1,
+     "ic_sd": 0.1146,
+     "top_excess": 0.46,
+     "top_vs_all": 0.55,
+     "top_hit": 55.9,
+     "dates": 118
     },
     "prob": {
      "hit": 55.4,
-     "base_hit": 55.9,
-     "win_rate": 44.1,
-     "brier": 0.2505,
-     "brier_base": 0.2501,
-     "skill": -0.0016,
+     "base_hit": 56.0,
+     "win_rate": 44.0,
+     "brier": 0.2503,
+     "brier_base": 0.25,
+     "skill": -0.0014,
      "calibration": [
       {
        "bin": "(-0.001, 0.3]",
-       "n": 3748,
+       "n": 3749,
        "pred": 25.7,
        "actual": 47.9
       },
       {
        "bin": "(0.3, 0.4]",
-       "n": 23571,
+       "n": 23715,
        "pred": 36.5,
-       "actual": 43.0
+       "actual": 42.9
       },
       {
        "bin": "(0.4, 0.5]",
-       "n": 50002,
+       "n": 50618,
        "pred": 44.5,
        "actual": 44.0
       },
       {
        "bin": "(0.5, 0.6]",
-       "n": 6188,
+       "n": 6230,
        "pred": 52.0,
-       "actual": 46.4
+       "actual": 46.5
       },
       {
        "bin": "(0.6, 0.7]",
@@ -617,201 +618,201 @@
    },
    "holdout": {
     "v21": {
-     "ic": 0.0301,
-     "ic_t": 1.83,
+     "ic": 0.0275,
+     "ic_t": 1.59,
      "ic_pos": 64.7,
-     "ic_sd": 0.0906,
-     "top_excess": -1.75,
-     "top_vs_all": 0.44,
+     "ic_sd": 0.0939,
+     "top_excess": -1.8,
+     "top_vs_all": 0.22,
      "top_hit": 31.4,
      "dates": 51
     },
     "ridge": {
-     "ic": 0.1043,
-     "ic_t": 4.63,
-     "ic_pos": 78.4,
-     "ic_sd": 0.1275,
-     "top_excess": -0.64,
-     "top_vs_all": 1.55,
+     "ic": 0.0976,
+     "ic_t": 4.28,
+     "ic_pos": 76.5,
+     "ic_sd": 0.1288,
+     "top_excess": -0.6,
+     "top_vs_all": 1.42,
      "top_hit": 43.1,
      "dates": 51
     },
     "logit": {
-     "ic": 0.0798,
-     "ic_t": 3.54,
-     "ic_pos": 70.6,
-     "ic_sd": 0.127,
-     "top_excess": 0.13,
-     "top_vs_all": 2.32,
+     "ic": 0.0717,
+     "ic_t": 2.91,
+     "ic_pos": 68.6,
+     "ic_sd": 0.1326,
+     "top_excess": 0.07,
+     "top_vs_all": 2.1,
      "top_hit": 35.3,
      "dates": 51
     },
     "lgbm": {
-     "ic": 0.1102,
-     "ic_t": 4.94,
-     "ic_pos": 78.4,
-     "ic_sd": 0.1257,
-     "top_excess": -0.86,
-     "top_vs_all": 1.33,
+     "ic": 0.1041,
+     "ic_t": 4.58,
+     "ic_pos": 76.5,
+     "ic_sd": 0.1266,
+     "top_excess": -0.93,
+     "top_vs_all": 1.1,
      "top_hit": 35.3,
      "dates": 51
     },
     "ens": {
-     "ic": 0.0893,
-     "ic_t": 5.78,
-     "ic_pos": 84.3,
-     "ic_sd": 0.0877,
-     "top_excess": -0.86,
-     "top_vs_all": 1.33,
-     "top_hit": 33.3,
+     "ic": 0.0836,
+     "ic_t": 5.0,
+     "ic_pos": 82.4,
+     "ic_sd": 0.0929,
+     "top_excess": -1.03,
+     "top_vs_all": 0.99,
+     "top_hit": 31.4,
      "dates": 51
     },
     "prob": {
-     "hit": 63.9,
-     "base_hit": 64.1,
-     "win_rate": 35.9,
-     "brier": 0.2341,
-     "brier_base": 0.2342,
-     "skill": 0.0006,
+     "hit": 63.2,
+     "base_hit": 63.5,
+     "win_rate": 36.5,
+     "brier": 0.2355,
+     "brier_base": 0.2353,
+     "skill": -0.0007,
      "calibration": [
       {
        "bin": "(-0.001, 0.3]",
-       "n": 51,
+       "n": 52,
        "pred": 28.6,
-       "actual": 39.2
+       "actual": 40.4
       },
       {
        "bin": "(0.3, 0.4]",
-       "n": 11297,
+       "n": 11484,
        "pred": 37.5,
-       "actual": 34.6
+       "actual": 35.9
       },
       {
        "bin": "(0.4, 0.5]",
-       "n": 26623,
+       "n": 26465,
        "pred": 43.8,
-       "actual": 36.3
+       "actual": 36.6
       },
       {
        "bin": "(0.5, 0.6]",
-       "n": 631,
+       "n": 602,
        "pred": 51.3,
-       "actual": 42.0
+       "actual": 41.7
       }
      ]
     }
    },
    "vs_v21": {
     "ridge": {
-     "diff": 0.0712,
-     "t": 4.59
+     "diff": 0.0711,
+     "t": 4.61
     },
     "logit": {
-     "diff": 0.0428,
-     "t": 3.63
+     "diff": 0.0421,
+     "t": 3.57
     },
     "lgbm": {
-     "diff": 0.0716,
-     "t": 4.98
+     "diff": 0.0717,
+     "t": 5.01
     },
     "ens": {
-     "diff": 0.0531,
+     "diff": 0.0529,
      "t": 7.08
     }
    },
    "sufficiency": {
     "horizon": 20,
-    "test_trading_days": 1680,
-    "independent_periods": 84.0,
-    "ic_sd": 0.1083,
-    "min_detectable_ic": 0.0331,
-    "periods_needed_for_0.03": 103,
-    "years_needed_for_0.03": 8.4,
+    "test_trading_days": 1690,
+    "independent_periods": 84.5,
+    "ic_sd": 0.1089,
+    "min_detectable_ic": 0.0332,
+    "periods_needed_for_0.03": 104,
+    "years_needed_for_0.03": 8.5,
     "enough": false
    },
-   "rows": 122115
+   "rows": 122919
   },
   "60": {
-   "tests": 160,
+   "tests": 161,
    "first_test": "2020-03-04",
-   "last_test": "2026-09-11",
+   "last_test": "2026-09-29",
    "holdout_from": "2024-10-07",
    "all": {
     "v21": {
-     "ic": 0.0301,
-     "ic_t": 1.75,
-     "ic_pos": 63.7,
-     "ic_sd": 0.1067,
-     "top_excess": -1.51,
-     "top_vs_all": 1.04,
-     "top_hit": 43.1,
-     "dates": 160
+     "ic": 0.029,
+     "ic_t": 1.69,
+     "ic_pos": 63.4,
+     "ic_sd": 0.1073,
+     "top_excess": -1.56,
+     "top_vs_all": 0.96,
+     "top_hit": 42.9,
+     "dates": 161
     },
     "ridge": {
-     "ic": 0.117,
-     "ic_t": 6.64,
-     "ic_pos": 86.2,
-     "ic_sd": 0.1289,
-     "top_excess": -0.65,
-     "top_vs_all": 1.9,
-     "top_hit": 51.2,
-     "dates": 160
+     "ic": 0.1187,
+     "ic_t": 6.66,
+     "ic_pos": 86.3,
+     "ic_sd": 0.1303,
+     "top_excess": -0.58,
+     "top_vs_all": 1.94,
+     "top_hit": 51.6,
+     "dates": 161
     },
     "logit": {
-     "ic": 0.0838,
-     "ic_t": 4.5,
-     "ic_pos": 76.9,
-     "ic_sd": 0.1252,
-     "top_excess": 0.2,
-     "top_vs_all": 2.75,
-     "top_hit": 48.1,
-     "dates": 160
+     "ic": 0.0833,
+     "ic_t": 4.51,
+     "ic_pos": 77.0,
+     "ic_sd": 0.1249,
+     "top_excess": 0.16,
+     "top_vs_all": 2.69,
+     "top_hit": 47.8,
+     "dates": 161
     },
     "lgbm": {
-     "ic": 0.1131,
-     "ic_t": 6.87,
-     "ic_pos": 86.9,
-     "ic_sd": 0.1164,
-     "top_excess": -0.71,
+     "ic": 0.1145,
+     "ic_t": 6.88,
+     "ic_pos": 87.0,
+     "ic_sd": 0.1174,
+     "top_excess": -0.69,
      "top_vs_all": 1.83,
-     "top_hit": 46.9,
-     "dates": 160
+     "top_hit": 47.2,
+     "dates": 161
     },
     "ens": {
-     "ic": 0.0942,
-     "ic_t": 5.73,
-     "ic_pos": 80.0,
-     "ic_sd": 0.1088,
-     "top_excess": -0.49,
-     "top_vs_all": 2.06,
-     "top_hit": 49.4,
-     "dates": 160
+     "ic": 0.0944,
+     "ic_t": 5.77,
+     "ic_pos": 80.1,
+     "ic_sd": 0.1085,
+     "top_excess": -0.5,
+     "top_vs_all": 2.02,
+     "top_hit": 49.1,
+     "dates": 161
     },
     "prob": {
-     "hit": 61.8,
-     "base_hit": 62.9,
-     "win_rate": 37.1,
-     "brier": 0.238,
-     "brier_base": 0.2371,
+     "hit": 61.7,
+     "base_hit": 62.8,
+     "win_rate": 37.2,
+     "brier": 0.2382,
+     "brier_base": 0.2373,
      "skill": -0.0038,
      "calibration": [
       {
        "bin": "(-0.001, 0.3]",
-       "n": 12211,
+       "n": 12263,
        "pred": 24.9,
        "actual": 38.9
       },
       {
        "bin": "(0.3, 0.4]",
-       "n": 50212,
+       "n": 50718,
        "pred": 35.9,
-       "actual": 35.1
+       "actual": 35.3
       },
       {
        "bin": "(0.4, 0.5]",
-       "n": 47967,
+       "n": 48149,
        "pred": 44.1,
-       "actual": 38.3
+       "actual": 38.4
       },
       {
        "bin": "(0.5, 0.6]",
@@ -922,80 +923,80 @@
    },
    "holdout": {
     "v21": {
-     "ic": 0.0577,
-     "ic_t": 3.2,
-     "ic_pos": 75.0,
-     "ic_sd": 0.0804,
-     "top_excess": -4.05,
-     "top_vs_all": 3.15,
-     "top_hit": 35.4,
-     "dates": 48
+     "ic": 0.0535,
+     "ic_t": 2.8,
+     "ic_pos": 73.5,
+     "ic_sd": 0.0849,
+     "top_excess": -4.16,
+     "top_vs_all": 2.85,
+     "top_hit": 34.7,
+     "dates": 49
     },
     "ridge": {
-     "ic": 0.137,
-     "ic_t": 4.26,
-     "ic_pos": 83.3,
-     "ic_sd": 0.1374,
-     "top_excess": -5.19,
-     "top_vs_all": 2.0,
-     "top_hit": 35.4,
-     "dates": 48
+     "ic": 0.1422,
+     "ic_t": 4.29,
+     "ic_pos": 83.7,
+     "ic_sd": 0.1407,
+     "top_excess": -4.87,
+     "top_vs_all": 2.14,
+     "top_hit": 36.7,
+     "dates": 49
     },
     "logit": {
-     "ic": 0.114,
-     "ic_t": 3.99,
-     "ic_pos": 79.2,
-     "ic_sd": 0.1158,
-     "top_excess": -4.26,
-     "top_vs_all": 2.93,
-     "top_hit": 29.2,
-     "dates": 48
+     "ic": 0.1121,
+     "ic_t": 3.97,
+     "ic_pos": 79.6,
+     "ic_sd": 0.1154,
+     "top_excess": -4.29,
+     "top_vs_all": 2.73,
+     "top_hit": 28.6,
+     "dates": 49
     },
     "lgbm": {
-     "ic": 0.1388,
-     "ic_t": 3.95,
-     "ic_pos": 83.3,
-     "ic_sd": 0.1395,
-     "top_excess": -4.77,
-     "top_vs_all": 2.42,
-     "top_hit": 29.2,
-     "dates": 48
+     "ic": 0.143,
+     "ic_t": 4.03,
+     "ic_pos": 83.7,
+     "ic_sd": 0.1411,
+     "top_excess": -4.61,
+     "top_vs_all": 2.4,
+     "top_hit": 30.6,
+     "dates": 49
     },
     "ens": {
      "ic": 0.1254,
-     "ic_t": 6.1,
-     "ic_pos": 89.6,
-     "ic_sd": 0.0912,
-     "top_excess": -4.82,
-     "top_vs_all": 2.37,
-     "top_hit": 33.3,
-     "dates": 48
+     "ic_t": 6.22,
+     "ic_pos": 89.8,
+     "ic_sd": 0.0902,
+     "top_excess": -4.77,
+     "top_vs_all": 2.25,
+     "top_hit": 32.7,
+     "dates": 49
     },
     "prob": {
-     "hit": 71.1,
-     "base_hit": 71.3,
-     "win_rate": 28.7,
-     "brier": 0.2148,
-     "brier_base": 0.2153,
-     "skill": 0.0023,
+     "hit": 70.6,
+     "base_hit": 70.9,
+     "win_rate": 29.1,
+     "brier": 0.216,
+     "brier_base": 0.2164,
+     "skill": 0.0021,
      "calibration": [
       {
        "bin": "(-0.001, 0.3]",
-       "n": 1563,
+       "n": 1615,
        "pred": 28.0,
-       "actual": 23.9
+       "actual": 25.0
       },
       {
        "bin": "(0.3, 0.4]",
-       "n": 19348,
+       "n": 19854,
        "pred": 36.0,
-       "actual": 26.9
+       "actual": 27.6
       },
       {
        "bin": "(0.4, 0.5]",
-       "n": 15109,
+       "n": 15291,
        "pred": 43.5,
-       "actual": 31.1
+       "actual": 31.4
       },
       {
        "bin": "(0.5, 0.6]",
@@ -1008,38 +1009,38 @@
    },
    "vs_v21": {
     "ridge": {
-     "diff": 0.0868,
-     "t": 3.61
+     "diff": 0.0896,
+     "t": 3.66
     },
     "logit": {
-     "diff": 0.0536,
-     "t": 3.4
+     "diff": 0.0543,
+     "t": 3.45
     },
     "lgbm": {
-     "diff": 0.083,
-     "t": 3.73
+     "diff": 0.0855,
+     "t": 3.78
     },
     "ens": {
-     "diff": 0.064,
-     "t": 5.4
+     "diff": 0.0654,
+     "t": 5.42
     }
    },
    "sufficiency": {
     "horizon": 60,
-    "test_trading_days": 1600,
-    "independent_periods": 26.7,
-    "ic_sd": 0.1067,
-    "min_detectable_ic": 0.0579,
-    "periods_needed_for_0.03": 100,
-    "years_needed_for_0.03": 24.5,
+    "test_trading_days": 1610,
+    "independent_periods": 26.8,
+    "ic_sd": 0.1073,
+    "min_detectable_ic": 0.058,
+    "periods_needed_for_0.03": 101,
+    "years_needed_for_0.03": 24.7,
     "enough": false
    },
-   "rows": 116849
+   "rows": 117589
   }
  },
  "main": 20,
  "verdict": "不足",
- "seconds": 3080,
+ "seconds": 2027,
  "errors": {
   "horizon": 20,
   "method": "分組內的 Rank IC（各測試日分別計算再平均，Newey-West t）與模型前 20% 相對同組平均的超額報酬",
@@ -1066,284 +1067,284 @@
    {
     "dim": "市場環境",
     "bucket": "空頭（加權指數在半年線下）",
-    "rows": 30325,
-    "dates": 44,
+    "rows": 31129,
+    "dates": 45,
     "v21": {
-     "ic": 0.0061,
-     "t": 0.35,
-     "n": 44,
-     "top_vs_bucket": 0.1
+     "ic": 0.0026,
+     "t": 0.15,
+     "n": 45,
+     "top_vs_bucket": 0.0
     },
     "lgbm": {
-     "ic": 0.0734,
-     "t": 3.84,
-     "n": 44,
-     "top_vs_bucket": 0.33
+     "ic": 0.0703,
+     "t": 3.67,
+     "n": 45,
+     "top_vs_bucket": 0.25
     },
     "evidence": "IC 估計可靠（|t|≥2）"
    },
    {
     "dim": "波動",
     "bucket": "最低 20%",
-    "rows": 24489,
-    "dates": 168,
+    "rows": 24650,
+    "dates": 169,
     "v21": {
-     "ic": 0.0686,
-     "t": 5.57,
-     "n": 168,
-     "top_vs_bucket": 0.61
+     "ic": 0.07,
+     "t": 5.64,
+     "n": 169,
+     "top_vs_bucket": 0.62
     },
     "lgbm": {
-     "ic": 0.1179,
-     "t": 10.63,
-     "n": 168,
-     "top_vs_bucket": 0.75
+     "ic": 0.1169,
+     "t": 10.49,
+     "n": 169,
+     "top_vs_bucket": 0.74
     },
     "evidence": "IC 估計可靠（|t|≥2）"
    },
    {
     "dim": "波動",
     "bucket": "中低",
-    "rows": 24390,
-    "dates": 168,
+    "rows": 24551,
+    "dates": 169,
     "v21": {
-     "ic": 0.057,
+     "ic": 0.0567,
      "t": 4.74,
-     "n": 168,
-     "top_vs_bucket": 0.58
+     "n": 169,
+     "top_vs_bucket": 0.59
     },
     "lgbm": {
-     "ic": 0.0762,
-     "t": 7.62,
-     "n": 168,
-     "top_vs_bucket": 0.55
+     "ic": 0.0747,
+     "t": 7.39,
+     "n": 169,
+     "top_vs_bucket": 0.53
     },
     "evidence": "IC 估計可靠（|t|≥2）"
    },
    {
     "dim": "波動",
     "bucket": "中間",
-    "rows": 24395,
-    "dates": 168,
+    "rows": 24555,
+    "dates": 169,
     "v21": {
-     "ic": 0.0318,
-     "t": 2.55,
-     "n": 168,
-     "top_vs_bucket": 0.47
+     "ic": 0.0307,
+     "t": 2.48,
+     "n": 169,
+     "top_vs_bucket": 0.46
     },
     "lgbm": {
-     "ic": 0.0813,
-     "t": 7.56,
-     "n": 168,
-     "top_vs_bucket": 0.55
+     "ic": 0.0809,
+     "t": 7.58,
+     "n": 169,
+     "top_vs_bucket": 0.54
     },
     "evidence": "IC 估計可靠（|t|≥2）"
    },
    {
     "dim": "波動",
     "bucket": "中高",
-    "rows": 24390,
-    "dates": 168,
+    "rows": 24551,
+    "dates": 169,
     "v21": {
-     "ic": 0.0256,
-     "t": 1.91,
-     "n": 168,
+     "ic": 0.0248,
+     "t": 1.86,
+     "n": 169,
      "top_vs_bucket": 0.47
     },
     "lgbm": {
      "ic": 0.0677,
-     "t": 8.19,
-     "n": 168,
-     "top_vs_bucket": 0.55
+     "t": 8.24,
+     "n": 169,
+     "top_vs_bucket": 0.54
     },
     "evidence": "IC 估計可靠（|t|≥2）"
    },
    {
     "dim": "波動",
     "bucket": "最高 20%",
-    "rows": 24451,
-    "dates": 168,
+    "rows": 24612,
+    "dates": 169,
     "v21": {
-     "ic": 0.0277,
-     "t": 1.71,
-     "n": 168,
-     "top_vs_bucket": 1.02
+     "ic": 0.0272,
+     "t": 1.68,
+     "n": 169,
+     "top_vs_bucket": 1.01
     },
     "lgbm": {
-     "ic": 0.084,
-     "t": 7.82,
-     "n": 168,
-     "top_vs_bucket": 1.25
+     "ic": 0.0825,
+     "t": 7.62,
+     "n": 169,
+     "top_vs_bucket": 1.24
     },
     "evidence": "IC 估計可靠（|t|≥2）"
    },
    {
     "dim": "近 3 月漲幅",
     "bucket": "最低 20%",
-    "rows": 24489,
-    "dates": 168,
+    "rows": 24650,
+    "dates": 169,
     "v21": {
-     "ic": 0.0068,
-     "t": 0.46,
-     "n": 168,
-     "top_vs_bucket": 0.05
+     "ic": 0.0042,
+     "t": 0.28,
+     "n": 169,
+     "top_vs_bucket": 0.0
     },
     "lgbm": {
-     "ic": 0.092,
-     "t": 7.97,
-     "n": 168,
-     "top_vs_bucket": 0.76
+     "ic": 0.0901,
+     "t": 7.69,
+     "n": 169,
+     "top_vs_bucket": 0.7
     },
     "evidence": "IC 估計可靠（|t|≥2）"
    },
    {
     "dim": "近 3 月漲幅",
     "bucket": "中低",
-    "rows": 24390,
-    "dates": 168,
+    "rows": 24551,
+    "dates": 169,
     "v21": {
-     "ic": 0.0326,
-     "t": 2.47,
-     "n": 168,
-     "top_vs_bucket": 0.26
+     "ic": 0.0314,
+     "t": 2.38,
+     "n": 169,
+     "top_vs_bucket": 0.25
     },
     "lgbm": {
-     "ic": 0.1067,
-     "t": 7.9,
-     "n": 168,
-     "top_vs_bucket": 0.69
+     "ic": 0.1061,
+     "t": 7.88,
+     "n": 169,
+     "top_vs_bucket": 0.68
     },
     "evidence": "IC 估計可靠（|t|≥2）"
    },
    {
     "dim": "近 3 月漲幅",
     "bucket": "中間",
-    "rows": 24395,
-    "dates": 168,
+    "rows": 24555,
+    "dates": 169,
     "v21": {
-     "ic": 0.0408,
-     "t": 3.08,
-     "n": 168,
-     "top_vs_bucket": 0.3
+     "ic": 0.0406,
+     "t": 3.09,
+     "n": 169,
+     "top_vs_bucket": 0.29
     },
     "lgbm": {
      "ic": 0.0997,
-     "t": 7.15,
-     "n": 168,
-     "top_vs_bucket": 0.56
+     "t": 7.2,
+     "n": 169,
+     "top_vs_bucket": 0.57
     },
     "evidence": "IC 估計可靠（|t|≥2）"
    },
    {
     "dim": "近 3 月漲幅",
     "bucket": "中高",
-    "rows": 24390,
-    "dates": 168,
+    "rows": 24551,
+    "dates": 169,
     "v21": {
-     "ic": 0.0512,
-     "t": 4.68,
-     "n": 168,
-     "top_vs_bucket": 0.39
+     "ic": 0.0506,
+     "t": 4.65,
+     "n": 169,
+     "top_vs_bucket": 0.37
     },
     "lgbm": {
-     "ic": 0.1142,
-     "t": 8.56,
-     "n": 168,
-     "top_vs_bucket": 0.67
+     "ic": 0.1136,
+     "t": 8.55,
+     "n": 169,
+     "top_vs_bucket": 0.66
     },
     "evidence": "IC 估計可靠（|t|≥2）"
    },
    {
     "dim": "近 3 月漲幅",
     "bucket": "最高 20%",
-    "rows": 24451,
-    "dates": 168,
+    "rows": 24612,
+    "dates": 169,
     "v21": {
-     "ic": 0.0312,
-     "t": 2.45,
-     "n": 168,
-     "top_vs_bucket": 0.58
+     "ic": 0.0309,
+     "t": 2.44,
+     "n": 169,
+     "top_vs_bucket": 0.54
     },
     "lgbm": {
-     "ic": 0.0724,
-     "t": 6.56,
-     "n": 168,
-     "top_vs_bucket": 0.44
+     "ic": 0.0709,
+     "t": 6.36,
+     "n": 169,
+     "top_vs_bucket": 0.39
     },
     "evidence": "IC 估計可靠（|t|≥2）"
    },
    {
     "dim": "估值（盈餘殖利率）",
     "bucket": "最貴 20%",
-    "rows": 24489,
-    "dates": 168,
+    "rows": 24650,
+    "dates": 169,
     "v21": {
-     "ic": 0.0129,
-     "t": 0.79,
-     "n": 168,
-     "top_vs_bucket": 1.31
+     "ic": 0.011,
+     "t": 0.66,
+     "n": 169,
+     "top_vs_bucket": 1.27
     },
     "lgbm": {
-     "ic": 0.0744,
-     "t": 6.57,
-     "n": 168,
-     "top_vs_bucket": 0.86
+     "ic": 0.0729,
+     "t": 6.34,
+     "n": 169,
+     "top_vs_bucket": 0.82
     },
     "evidence": "IC 估計可靠（|t|≥2）"
    },
    {
     "dim": "估值（盈餘殖利率）",
     "bucket": "偏貴",
-    "rows": 24390,
-    "dates": 168,
+    "rows": 24551,
+    "dates": 169,
     "v21": {
-     "ic": 0.0021,
-     "t": 0.13,
-     "n": 168,
-     "top_vs_bucket": 0.87
+     "ic": 0.0001,
+     "t": 0.01,
+     "n": 169,
+     "top_vs_bucket": 0.82
     },
     "lgbm": {
-     "ic": 0.0712,
-     "t": 7.14,
-     "n": 168,
-     "top_vs_bucket": 0.44
+     "ic": 0.0697,
+     "t": 6.95,
+     "n": 169,
+     "top_vs_bucket": 0.4
     },
     "evidence": "IC 估計可靠（|t|≥2）"
    },
    {
     "dim": "估值（盈餘殖利率）",
     "bucket": "中間",
-    "rows": 24395,
-    "dates": 168,
+    "rows": 24555,
+    "dates": 169,
     "v21": {
-     "ic": 0.0034,
+     "ic": 0.0033,
      "t": 0.22,
-     "n": 168,
-     "top_vs_bucket": 0.38
+     "n": 169,
+     "top_vs_bucket": 0.35
     },
     "lgbm": {
-     "ic": 0.0881,
-     "t": 6.83,
-     "n": 168,
-     "top_vs_bucket": 0.53
+     "ic": 0.087,
+     "t": 6.71,
+     "n": 169,
+     "top_vs_bucket": 0.52
     },
     "evidence": "IC 估計可靠（|t|≥2）"
    },
    {
     "dim": "估值（盈餘殖利率）",
     "bucket": "偏便宜",
-    "rows": 24390,
-    "dates": 168,
+    "rows": 24551,
+    "dates": 169,
     "v21": {
-     "ic": 0.0112,
-     "t": 0.95,
-     "n": 168,
-     "top_vs_bucket": 0.53
+     "ic": 0.0107,
+     "t": 0.91,
+     "n": 169,
+     "top_vs_bucket": 0.52
     },
     "lgbm": {
-     "ic": 0.096,
+     "ic": 0.0957,
      "t": 7.33,
-     "n": 168,
+     "n": 169,
      "top_vs_bucket": 0.53
     },
     "evidence": "IC 估計可靠（|t|≥2）"
@@ -1351,75 +1352,75 @@
    {
     "dim": "估值（盈餘殖利率）",
     "bucket": "最便宜 20%",
-    "rows": 24451,
-    "dates": 168,
+    "rows": 24612,
+    "dates": 169,
     "v21": {
-     "ic": 0.0123,
-     "t": 0.96,
-     "n": 168,
-     "top_vs_bucket": 0.03
+     "ic": 0.0114,
+     "t": 0.88,
+     "n": 169,
+     "top_vs_bucket": 0.01
     },
     "lgbm": {
-     "ic": 0.1282,
-     "t": 9.7,
-     "n": 168,
-     "top_vs_bucket": 0.86
+     "ic": 0.1283,
+     "t": 9.77,
+     "n": 169,
+     "top_vs_bucket": 0.85
     },
     "evidence": "IC 估計可靠（|t|≥2）"
    },
    {
     "dim": "規模",
     "bucket": "最小 20%",
-    "rows": 24489,
-    "dates": 168,
+    "rows": 24650,
+    "dates": 169,
     "v21": {
-     "ic": 0.0172,
-     "t": 1.55,
-     "n": 168,
-     "top_vs_bucket": 0.14
+     "ic": 0.0166,
+     "t": 1.5,
+     "n": 169,
+     "top_vs_bucket": 0.12
     },
     "lgbm": {
-     "ic": 0.1091,
-     "t": 9.78,
-     "n": 168,
-     "top_vs_bucket": 0.39
+     "ic": 0.1089,
+     "t": 9.83,
+     "n": 169,
+     "top_vs_bucket": 0.38
     },
     "evidence": "IC 估計可靠（|t|≥2）"
    },
    {
     "dim": "規模",
     "bucket": "偏小",
-    "rows": 24390,
-    "dates": 168,
+    "rows": 24551,
+    "dates": 169,
     "v21": {
-     "ic": 0.0267,
-     "t": 2.27,
-     "n": 168,
-     "top_vs_bucket": 0.29
+     "ic": 0.0255,
+     "t": 2.17,
+     "n": 169,
+     "top_vs_bucket": 0.28
     },
     "lgbm": {
-     "ic": 0.1056,
-     "t": 8.08,
-     "n": 168,
-     "top_vs_bucket": 0.48
+     "ic": 0.1063,
+     "t": 8.15,
+     "n": 169,
+     "top_vs_bucket": 0.49
     },
     "evidence": "IC 估計可靠（|t|≥2）"
    },
    {
     "dim": "規模",
     "bucket": "中間",
-    "rows": 24395,
-    "dates": 168,
+    "rows": 24555,
+    "dates": 169,
     "v21": {
-     "ic": 0.0103,
-     "t": 0.8,
-     "n": 168,
-     "top_vs_bucket": 0.3
+     "ic": 0.0092,
+     "t": 0.72,
+     "n": 169,
+     "top_vs_bucket": 0.26
     },
     "lgbm": {
-     "ic": 0.1021,
-     "t": 6.86,
-     "n": 168,
+     "ic": 0.1011,
+     "t": 6.81,
+     "n": 169,
      "top_vs_bucket": 0.76
     },
     "evidence": "IC 估計可靠（|t|≥2）"
@@ -1427,152 +1428,152 @@
    {
     "dim": "規模",
     "bucket": "偏大",
-    "rows": 24390,
-    "dates": 168,
+    "rows": 24551,
+    "dates": 169,
     "v21": {
-     "ic": 0.0388,
-     "t": 2.62,
-     "n": 168,
-     "top_vs_bucket": 0.89
+     "ic": 0.0379,
+     "t": 2.57,
+     "n": 169,
+     "top_vs_bucket": 0.87
     },
     "lgbm": {
-     "ic": 0.0816,
-     "t": 6.51,
-     "n": 168,
-     "top_vs_bucket": 0.71
+     "ic": 0.0804,
+     "t": 6.36,
+     "n": 169,
+     "top_vs_bucket": 0.68
     },
     "evidence": "IC 估計可靠（|t|≥2）"
    },
    {
     "dim": "規模",
     "bucket": "最大 20%",
-    "rows": 24451,
-    "dates": 168,
+    "rows": 24612,
+    "dates": 169,
     "v21": {
-     "ic": 0.0315,
-     "t": 1.6,
-     "n": 168,
+     "ic": 0.0308,
+     "t": 1.57,
+     "n": 169,
      "top_vs_bucket": 0.92
     },
     "lgbm": {
-     "ic": 0.0592,
-     "t": 4.17,
-     "n": 168,
-     "top_vs_bucket": 0.37
+     "ic": 0.0573,
+     "t": 3.96,
+     "n": 169,
+     "top_vs_bucket": 0.34
     },
     "evidence": "IC 估計可靠（|t|≥2）"
    },
    {
     "dim": "產業",
     "bucket": "電子工業",
-    "rows": 21943,
-    "dates": 168,
+    "rows": 20346,
+    "dates": 169,
     "v21": {
-     "ic": 0.0357,
-     "t": 2.3,
-     "n": 168,
-     "top_vs_bucket": 0.49
-    },
-    "lgbm": {
-     "ic": 0.0832,
-     "t": 6.97,
-     "n": 168,
-     "top_vs_bucket": 0.52
-    },
-    "evidence": "IC 估計可靠（|t|≥2）"
-   },
-   {
-    "dim": "產業",
-    "bucket": "電子零組件業",
-    "rows": 15034,
-    "dates": 168,
-    "v21": {
-     "ic": 0.0315,
-     "t": 1.94,
-     "n": 168,
-     "top_vs_bucket": 0.34
-    },
-    "lgbm": {
-     "ic": 0.0878,
-     "t": 5.68,
-     "n": 168,
+     "ic": 0.0415,
+     "t": 2.49,
+     "n": 169,
      "top_vs_bucket": 0.57
     },
-    "evidence": "IC 估計可靠（|t|≥2）"
-   },
-   {
-    "dim": "產業",
-    "bucket": "半導體業",
-    "rows": 9404,
-    "dates": 168,
-    "v21": {
-     "ic": 0.0476,
-     "t": 2.45,
-     "n": 168,
-     "top_vs_bucket": 1.14
-    },
     "lgbm": {
-     "ic": 0.0824,
-     "t": 4.6,
-     "n": 168,
+     "ic": 0.0787,
+     "t": 6.3,
+     "n": 169,
      "top_vs_bucket": 0.46
     },
     "evidence": "IC 估計可靠（|t|≥2）"
    },
    {
     "dim": "產業",
-    "bucket": "電腦及週邊設備業",
-    "rows": 8907,
-    "dates": 168,
+    "bucket": "電子零組件業",
+    "rows": 15448,
+    "dates": 169,
     "v21": {
-     "ic": 0.0083,
-     "t": 0.52,
-     "n": 168,
-     "top_vs_bucket": 0.54
+     "ic": 0.0291,
+     "t": 1.83,
+     "n": 169,
+     "top_vs_bucket": 0.25
     },
     "lgbm": {
-     "ic": 0.0854,
-     "t": 4.78,
-     "n": 168,
-     "top_vs_bucket": 0.39
+     "ic": 0.0911,
+     "t": 5.76,
+     "n": 169,
+     "top_vs_bucket": 0.41
+    },
+    "evidence": "IC 估計可靠（|t|≥2）"
+   },
+   {
+    "dim": "產業",
+    "bucket": "半導體業",
+    "rows": 10129,
+    "dates": 169,
+    "v21": {
+     "ic": 0.0397,
+     "t": 2.06,
+     "n": 169,
+     "top_vs_bucket": 1.13
+    },
+    "lgbm": {
+     "ic": 0.0758,
+     "t": 4.41,
+     "n": 169,
+     "top_vs_bucket": 0.42
+    },
+    "evidence": "IC 估計可靠（|t|≥2）"
+   },
+   {
+    "dim": "產業",
+    "bucket": "電腦及週邊設備業",
+    "rows": 9069,
+    "dates": 169,
+    "v21": {
+     "ic": 0.0065,
+     "t": 0.42,
+     "n": 169,
+     "top_vs_bucket": 0.31
+    },
+    "lgbm": {
+     "ic": 0.0877,
+     "t": 5.17,
+     "n": 169,
+     "top_vs_bucket": 0.41
     },
     "evidence": "IC 估計可靠（|t|≥2）"
    },
    {
     "dim": "產業",
     "bucket": "生技醫療業",
-    "rows": 5806,
-    "dates": 168,
+    "rows": 5479,
+    "dates": 169,
     "v21": {
-     "ic": 0.0525,
-     "t": 2.49,
-     "n": 117,
-     "top_vs_bucket": 1.03
+     "ic": 0.0343,
+     "t": 1.42,
+     "n": 97,
+     "top_vs_bucket": 0.54
     },
     "lgbm": {
-     "ic": 0.0893,
-     "t": 3.6,
-     "n": 117,
-     "top_vs_bucket": 0.22
+     "ic": 0.1014,
+     "t": 4.0,
+     "n": 97,
+     "top_vs_bucket": 0.26
     },
     "evidence": "IC 估計可靠（|t|≥2）"
    },
    {
     "dim": "產業",
     "bucket": "電機機械",
-    "rows": 5282,
-    "dates": 168,
+    "rows": 5315,
+    "dates": 169,
     "v21": {
-     "ic": -0.002,
-     "t": -0.1,
-     "n": 96,
-     "top_vs_bucket": 0.22
+     "ic": -0.0011,
+     "t": -0.06,
+     "n": 97,
+     "top_vs_bucket": 0.25
     },
     "lgbm": {
-     "ic": 0.1042,
-     "t": 4.6,
-     "n": 96,
-     "top_vs_bucket": 0.22
+     "ic": 0.103,
+     "t": 4.61,
+     "n": 97,
+     "top_vs_bucket": 0.17
     },
     "evidence": "IC 估計可靠（|t|≥2）"
    }
@@ -1581,9 +1582,9 @@
    "規模・最大 20%",
    "波動・中高",
    "估值（盈餘殖利率）・偏貴",
-   "近 3 月漲幅・最高 20%",
-   "市場環境・空頭（加權指數在半年線下）"
+   "市場環境・空頭（加權指數在半年線下）",
+   "近 3 月漲幅・最高 20%"
   ]
  },
- "registered": "2026-12-26-5e269bbcf9"
+ "registered": "2027-01-02-2ad437d2bc"
 }

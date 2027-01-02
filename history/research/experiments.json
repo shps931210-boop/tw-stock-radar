@@ -1932,6 +1932,743 @@
     "EXP-20261205-007"
    ],
    "repeat_of_failed": 2
+  },
+  {
+   "id": "EXP-20270102-001",
+   "key": "89232d89ec5d",
+   "run_at": "2027-01-02T18:08:35",
+   "family": "lgbm_study",
+   "spec": "t_excess",
+   "kind": "target",
+   "goal": "G1",
+   "hypothesis": "目標一：直接預測 20 日超額報酬（每天截掉頭尾 1%）",
+   "baseline": "base（LightGBM 排名目標、全部歷史）",
+   "model_version": "2026-10-25",
+   "data_end": "2026-11-27",
+   "periods": 85,
+   "oos": {
+    "net_excess": 0.67,
+    "ic": 0.0309,
+    "mdd": -53.86,
+    "holdout": -0.22
+   },
+   "vs_baseline": {
+    "diff": 1.29,
+    "t": 1.61,
+    "n": 85
+   },
+   "baseline_oos": {
+    "net_excess": -0.62
+   },
+   "cost_pct": 0.585,
+   "t_need": 2.69,
+   "passed": false,
+   "conclusion": "方向較好但證據不足",
+   "source": "history/backtest/lgbm_study.json",
+   "related": [
+    "EXP-20261025-001",
+    "EXP-20261205-001",
+    "EXP-20261226-001"
+   ],
+   "repeat_of_failed": 3
+  },
+  {
+   "id": "EXP-20270102-002",
+   "key": "77f0c31b2c46",
+   "run_at": "2027-01-02T18:08:35",
+   "family": "lgbm_study",
+   "spec": "t_riskadj",
+   "kind": "target",
+   "goal": "G1",
+   "hypothesis": "目標三：超額報酬 ÷ 已知的一年波動率（風險調整）",
+   "baseline": "base（LightGBM 排名目標、全部歷史）",
+   "model_version": "2026-10-25",
+   "data_end": "2026-11-27",
+   "periods": 85,
+   "oos": {
+    "net_excess": -0.0,
+    "ic": 0.0183,
+    "mdd": -35.8,
+    "holdout": -1.46
+   },
+   "vs_baseline": {
+    "diff": 0.62,
+    "t": 0.75,
+    "n": 85
+   },
+   "baseline_oos": {
+    "net_excess": -0.62
+   },
+   "cost_pct": 0.585,
+   "t_need": 2.69,
+   "passed": false,
+   "conclusion": "方向較好但證據不足",
+   "source": "history/backtest/lgbm_study.json",
+   "related": [
+    "EXP-20261025-002",
+    "EXP-20261205-002",
+    "EXP-20261226-002"
+   ],
+   "repeat_of_failed": 3
+  },
+  {
+   "id": "EXP-20270102-003",
+   "key": "c10c79cf16e2",
+   "run_at": "2027-01-02T18:08:35",
+   "family": "lgbm_study",
+   "spec": "w_25",
+   "kind": "train_window",
+   "goal": "G1",
+   "hypothesis": "只用最近 25 個訊號日訓練（約 1 年）",
+   "baseline": "base（LightGBM 排名目標、全部歷史）",
+   "model_version": "2026-10-25",
+   "data_end": "2026-11-27",
+   "periods": 85,
+   "oos": {
+    "net_excess": -0.23,
+    "ic": 0.0781,
+    "mdd": -48.15,
+    "holdout": -1.01
+   },
+   "vs_baseline": {
+    "diff": 0.39,
+    "t": 0.81,
+    "n": 85
+   },
+   "baseline_oos": {
+    "net_excess": -0.62
+   },
+   "cost_pct": 0.585,
+   "t_need": 2.69,
+   "passed": false,
+   "conclusion": "方向較好但證據不足",
+   "source": "history/backtest/lgbm_study.json",
+   "related": [
+    "EXP-20261025-003",
+    "EXP-20261205-003",
+    "EXP-20261226-003"
+   ],
+   "repeat_of_failed": 3
+  },
+  {
+   "id": "EXP-20270102-004",
+   "key": "e0089db1eaab",
+   "run_at": "2027-01-02T18:08:35",
+   "family": "lgbm_study",
+   "spec": "w_50",
+   "kind": "train_window",
+   "goal": "G1",
+   "hypothesis": "只用最近 50 個訊號日訓練（約 2 年）",
+   "baseline": "base（LightGBM 排名目標、全部歷史）",
+   "model_version": "2026-10-25",
+   "data_end": "2026-11-27",
+   "periods": 85,
+   "oos": {
+    "net_excess": -0.87,
+    "ic": 0.0852,
+    "mdd": -41.22,
+    "holdout": -0.91
+   },
+   "vs_baseline": {
+    "diff": -0.25,
+    "t": -0.61,
+    "n": 85
+   },
+   "baseline_oos": {
+    "net_excess": -0.62
+   },
+   "cost_pct": 0.585,
+   "t_need": 2.69,
+   "passed": false,
+   "conclusion": "沒有比基準好",
+   "source": "history/backtest/lgbm_study.json",
+   "related": [
+    "EXP-20261025-004",
+    "EXP-20261205-004",
+    "EXP-20261226-004"
+   ],
+   "repeat_of_failed": 3
+  },
+  {
+   "id": "EXP-20270102-005",
+   "key": "94ce4045c373",
+   "run_at": "2027-01-02T18:08:35",
+   "family": "lgbm_study",
+   "spec": "w_100",
+   "kind": "train_window",
+   "goal": "G1",
+   "hypothesis": "只用最近 100 個訊號日訓練（約 4 年）",
+   "baseline": "base（LightGBM 排名目標、全部歷史）",
+   "model_version": "2026-10-25",
+   "data_end": "2026-11-27",
+   "periods": 85,
+   "oos": {
+    "net_excess": -0.39,
+    "ic": 0.0925,
+    "mdd": -46.93,
+    "holdout": -0.65
+   },
+   "vs_baseline": {
+    "diff": 0.23,
+    "t": 0.83,
+    "n": 85
+   },
+   "baseline_oos": {
+    "net_excess": -0.62
+   },
+   "cost_pct": 0.585,
+   "t_need": 2.69,
+   "passed": false,
+   "conclusion": "方向較好但證據不足",
+   "source": "history/backtest/lgbm_study.json",
+   "related": [
+    "EXP-20261025-005",
+    "EXP-20261205-005",
+    "EXP-20261226-005"
+   ],
+   "repeat_of_failed": 3
+  },
+  {
+   "id": "EXP-20270102-006",
+   "key": "b4ff2f03d901",
+   "run_at": "2027-01-02T18:08:35",
+   "family": "lgbm_study",
+   "spec": "fuse_targets",
+   "kind": "target",
+   "goal": "G1",
+   "hypothesis": "融合：三種目標預測的百分位平均",
+   "baseline": "base（LightGBM 排名目標、全部歷史）",
+   "model_version": "2026-10-25",
+   "data_end": "2026-11-27",
+   "periods": 85,
+   "oos": {
+    "net_excess": -0.87,
+    "ic": 0.0577,
+    "mdd": -50.8,
+    "holdout": -3.63
+   },
+   "vs_baseline": {
+    "diff": -0.25,
+    "t": -0.5,
+    "n": 85
+   },
+   "baseline_oos": {
+    "net_excess": -0.62
+   },
+   "cost_pct": 0.585,
+   "t_need": 2.69,
+   "passed": false,
+   "conclusion": "沒有比基準好",
+   "source": "history/backtest/lgbm_study.json",
+   "related": [
+    "EXP-20261025-006",
+    "EXP-20261205-006",
+    "EXP-20261226-006"
+   ],
+   "repeat_of_failed": 3
+  },
+  {
+   "id": "EXP-20270102-007",
+   "key": "8007256671a6",
+   "run_at": "2027-01-02T18:08:35",
+   "family": "lgbm_study",
+   "spec": "ens_v21",
+   "kind": "train_window",
+   "goal": "G1",
+   "hypothesis": "融合：基準 LightGBM 和 V21 的百分位平均",
+   "baseline": "base（LightGBM 排名目標、全部歷史）",
+   "model_version": "2026-10-25",
+   "data_end": "2026-11-27",
+   "periods": 85,
+   "oos": {
+    "net_excess": -0.44,
+    "ic": 0.078,
+    "mdd": -50.97,
+    "holdout": -1.73
+   },
+   "vs_baseline": {
+    "diff": 0.18,
+    "t": 0.4,
+    "n": 85
+   },
+   "baseline_oos": {
+    "net_excess": -0.62
+   },
+   "cost_pct": 0.585,
+   "t_need": 2.69,
+   "passed": false,
+   "conclusion": "方向較好但證據不足",
+   "source": "history/backtest/lgbm_study.json",
+   "related": [
+    "EXP-20261025-007",
+    "EXP-20261205-007",
+    "EXP-20261226-007"
+   ],
+   "repeat_of_failed": 3
+  },
+  {
+   "id": "EXP-20270102-008",
+   "key": "83e561e2bd23",
+   "run_at": "2027-01-02T18:09:10",
+   "family": "portfolio_study",
+   "spec": "top5",
+   "kind": "portfolio_rule",
+   "goal": "G1",
+   "hypothesis": "前 5 名等權重",
+   "baseline": "前 10 名等權重",
+   "model_version": "2026-10-25",
+   "data_end": "2026-11-27",
+   "periods": 85,
+   "oos": {
+    "net_excess": -0.2,
+    "t": -0.22,
+    "mdd": -52.49,
+    "total": 195.8,
+    "turnover": 82.8
+   },
+   "vs_baseline": {
+    "diff": 0.42,
+    "t": 0.97,
+    "n": 85
+   },
+   "cost_pct": 0.585,
+   "t_need": 2.89,
+   "passed": false,
+   "conclusion": "方向較好但證據不足",
+   "source": "history/backtest/portfolio_study.json",
+   "related": [
+    "EXP-20261025-008",
+    "EXP-20261205-008"
+   ],
+   "repeat_of_failed": 2
+  },
+  {
+   "id": "EXP-20270102-009",
+   "key": "f3087701fd93",
+   "run_at": "2027-01-02T18:09:10",
+   "family": "portfolio_study",
+   "spec": "top15",
+   "kind": "portfolio_rule",
+   "goal": "G1",
+   "hypothesis": "前 15 名等權重",
+   "baseline": "前 10 名等權重",
+   "model_version": "2026-10-25",
+   "data_end": "2026-11-27",
+   "periods": 85,
+   "oos": {
+    "net_excess": -0.63,
+    "t": -0.96,
+    "mdd": -34.79,
+    "total": 154.0,
+    "turnover": 76.8
+   },
+   "vs_baseline": {
+    "diff": -0.01,
+    "t": -0.04,
+    "n": 85
+   },
+   "cost_pct": 0.585,
+   "t_need": 2.89,
+   "passed": false,
+   "conclusion": "沒有比較好",
+   "source": "history/backtest/portfolio_study.json",
+   "related": [
+    "EXP-20261025-009",
+    "EXP-20261205-009"
+   ],
+   "repeat_of_failed": 2
+  },
+  {
+   "id": "EXP-20270102-010",
+   "key": "924fd1e2eb0a",
+   "run_at": "2027-01-02T18:09:10",
+   "family": "portfolio_study",
+   "spec": "top20",
+   "kind": "portfolio_rule",
+   "goal": "G1",
+   "hypothesis": "前 20 名等權重",
+   "baseline": "前 10 名等權重",
+   "model_version": "2026-10-25",
+   "data_end": "2026-11-27",
+   "periods": 85,
+   "oos": {
+    "net_excess": -0.77,
+    "t": -1.21,
+    "mdd": -31.95,
+    "total": 133.6,
+    "turnover": 73.8
+   },
+   "vs_baseline": {
+    "diff": -0.15,
+    "t": -0.53,
+    "n": 85
+   },
+   "cost_pct": 0.585,
+   "t_need": 2.89,
+   "passed": false,
+   "conclusion": "沒有比較好",
+   "source": "history/backtest/portfolio_study.json",
+   "related": [
+    "EXP-20261025-010",
+    "EXP-20261205-010"
+   ],
+   "repeat_of_failed": 2
+  },
+  {
+   "id": "EXP-20270102-011",
+   "key": "3d2b45107922",
+   "run_at": "2027-01-02T18:09:10",
+   "family": "portfolio_study",
+   "spec": "uncert",
+   "kind": "portfolio_rule",
+   "goal": "G1",
+   "hypothesis": "前 10 名，模型意見越一致權重越高（不確定性加權）",
+   "baseline": "前 10 名等權重",
+   "model_version": "2026-10-25",
+   "data_end": "2026-11-27",
+   "periods": 85,
+   "oos": {
+    "net_excess": -0.65,
+    "t": -0.85,
+    "mdd": -41.76,
+    "total": 127.0,
+    "turnover": 84.6
+   },
+   "vs_baseline": {
+    "diff": -0.03,
+    "t": -0.16,
+    "n": 85
+   },
+   "cost_pct": 0.585,
+   "t_need": 2.89,
+   "passed": false,
+   "conclusion": "沒有比較好",
+   "source": "history/backtest/portfolio_study.json",
+   "related": [
+    "EXP-20261025-011",
+    "EXP-20261205-011"
+   ],
+   "repeat_of_failed": 2
+  },
+  {
+   "id": "EXP-20270102-012",
+   "key": "bf5480a0292e",
+   "run_at": "2027-01-02T18:09:10",
+   "family": "portfolio_study",
+   "spec": "liq_w",
+   "kind": "portfolio_rule",
+   "goal": "G1",
+   "hypothesis": "前 10 名，成交金額越大權重越高（流動性加權）",
+   "baseline": "前 10 名等權重",
+   "model_version": "2026-10-25",
+   "data_end": "2026-11-27",
+   "periods": 85,
+   "oos": {
+    "net_excess": -0.38,
+    "t": -0.43,
+    "mdd": -38.55,
+    "total": 155.9,
+    "turnover": 82.5
+   },
+   "vs_baseline": {
+    "diff": 0.25,
+    "t": 0.56,
+    "n": 85
+   },
+   "cost_pct": 0.585,
+   "t_need": 2.89,
+   "passed": false,
+   "conclusion": "方向較好但證據不足",
+   "source": "history/backtest/portfolio_study.json",
+   "related": [
+    "EXP-20261025-012",
+    "EXP-20261205-012"
+   ],
+   "repeat_of_failed": 2
+  },
+  {
+   "id": "EXP-20270102-013",
+   "key": "237493e39cc6",
+   "run_at": "2027-01-02T18:09:10",
+   "family": "portfolio_study",
+   "spec": "inv_vol",
+   "kind": "portfolio_rule",
+   "goal": "G1",
+   "hypothesis": "前 10 名，波動越小權重越高（波動率風控）",
+   "baseline": "前 10 名等權重",
+   "model_version": "2026-10-25",
+   "data_end": "2026-11-27",
+   "periods": 85,
+   "oos": {
+    "net_excess": -0.81,
+    "t": -1.26,
+    "mdd": -32.97,
+    "total": 125.9,
+    "turnover": 82.5
+   },
+   "vs_baseline": {
+    "diff": -0.19,
+    "t": -0.79,
+    "n": 85
+   },
+   "cost_pct": 0.585,
+   "t_need": 2.89,
+   "passed": false,
+   "conclusion": "沒有比較好",
+   "source": "history/backtest/portfolio_study.json",
+   "related": [
+    "EXP-20261025-013",
+    "EXP-20261205-013"
+   ],
+   "repeat_of_failed": 2
+  },
+  {
+   "id": "EXP-20270102-014",
+   "key": "45d5fd366b74",
+   "run_at": "2027-01-02T18:09:10",
+   "family": "portfolio_study",
+   "spec": "vol_cut",
+   "kind": "portfolio_rule",
+   "goal": "G1",
+   "hypothesis": "先排除波動最大 20% 的股票，再取前 10 名",
+   "baseline": "前 10 名等權重",
+   "model_version": "2026-10-25",
+   "data_end": "2026-11-27",
+   "periods": 85,
+   "oos": {
+    "net_excess": -0.53,
+    "t": -0.84,
+    "mdd": -25.57,
+    "total": 202.9,
+    "turnover": 79.4
+   },
+   "vs_baseline": {
+    "diff": 0.09,
+    "t": 0.19,
+    "n": 85
+   },
+   "cost_pct": 0.585,
+   "t_need": 2.89,
+   "passed": false,
+   "conclusion": "方向較好但證據不足",
+   "source": "history/backtest/portfolio_study.json",
+   "related": [
+    "EXP-20261025-014",
+    "EXP-20261205-014"
+   ],
+   "repeat_of_failed": 2
+  },
+  {
+   "id": "EXP-20270102-015",
+   "key": "3b692cf890f8",
+   "run_at": "2027-01-02T18:09:10",
+   "family": "portfolio_study",
+   "spec": "ind_cap",
+   "kind": "portfolio_rule",
+   "goal": "G1",
+   "hypothesis": "前 10 名，同一產業最多 2 檔",
+   "baseline": "前 10 名等權重",
+   "model_version": "2026-10-25",
+   "data_end": "2026-11-27",
+   "periods": 85,
+   "oos": {
+    "net_excess": -0.7,
+    "t": -1.04,
+    "mdd": -31.59,
+    "total": 138.7,
+    "turnover": 80.9
+   },
+   "vs_baseline": {
+    "diff": -0.08,
+    "t": -0.36,
+    "n": 85
+   },
+   "cost_pct": 0.585,
+   "t_need": 2.89,
+   "passed": false,
+   "conclusion": "沒有比較好",
+   "source": "history/backtest/portfolio_study.json",
+   "related": [
+    "EXP-20261025-015",
+    "EXP-20261205-015"
+   ],
+   "repeat_of_failed": 2
+  },
+  {
+   "id": "EXP-20270102-016",
+   "key": "644c31e5edcd",
+   "run_at": "2027-01-02T18:09:10",
+   "family": "portfolio_study",
+   "spec": "eligible",
+   "kind": "portfolio_rule",
+   "goal": "G1",
+   "hypothesis": "模型排全部股票，只從可交易（流動性 D 級以上）的股票取前 10 名",
+   "baseline": "前 10 名等權重",
+   "model_version": "2026-10-25",
+   "data_end": "2026-11-27",
+   "periods": 85,
+   "oos": {
+    "net_excess": -0.64,
+    "t": -0.87,
+    "mdd": -38.34,
+    "total": 132.4,
+    "turnover": 77.3
+   },
+   "vs_baseline": {
+    "diff": -0.02,
+    "t": -0.06,
+    "n": 85
+   },
+   "cost_pct": 0.585,
+   "t_need": 2.89,
+   "passed": false,
+   "conclusion": "沒有比較好",
+   "source": "history/backtest/portfolio_study.json",
+   "related": [
+    "EXP-20261025-016",
+    "EXP-20261205-016"
+   ],
+   "repeat_of_failed": 2
+  },
+  {
+   "id": "EXP-20270102-017",
+   "key": "7e1903a9e08e",
+   "run_at": "2027-01-02T18:09:10",
+   "family": "portfolio_study",
+   "spec": "buffer",
+   "kind": "portfolio_rule",
+   "goal": "G1",
+   "hypothesis": "前 10 名，但原本持股只要還在前 30 名就續抱（降低換股）",
+   "baseline": "前 10 名等權重",
+   "model_version": "2026-10-25",
+   "data_end": "2026-11-27",
+   "periods": 85,
+   "oos": {
+    "net_excess": -0.47,
+    "t": -0.69,
+    "mdd": -35.49,
+    "total": 189.0,
+    "turnover": 57.2
+   },
+   "vs_baseline": {
+    "diff": 0.15,
+    "t": 0.59,
+    "n": 85
+   },
+   "cost_pct": 0.585,
+   "t_need": 2.89,
+   "passed": false,
+   "conclusion": "方向較好但證據不足",
+   "source": "history/backtest/portfolio_study.json",
+   "related": [
+    "EXP-20261025-017",
+    "EXP-20261205-017"
+   ],
+   "repeat_of_failed": 2
+  },
+  {
+   "id": "EXP-20270102-018",
+   "key": "ab9e551f6506",
+   "run_at": "2027-01-02T18:09:10",
+   "family": "portfolio_study",
+   "spec": "hold60",
+   "kind": "portfolio_rule",
+   "goal": "G1",
+   "hypothesis": "前 10 名，每 60 個交易日才換股",
+   "baseline": "前 10 名等權重",
+   "model_version": "2026-10-25",
+   "data_end": "2026-11-27",
+   "periods": 29,
+   "oos": {
+    "net_excess": -2.22,
+    "t": -1.26,
+    "mdd": -29.72,
+    "total": 141.0,
+    "turnover": 85.2
+   },
+   "vs_baseline": {},
+   "cost_pct": 0.585,
+   "t_need": 2.89,
+   "passed": false,
+   "conclusion": "每期 60 個交易日，和其他方式的期間長度不同：比年化報酬和總報酬，不做 t 比較",
+   "source": "history/backtest/portfolio_study.json",
+   "related": [
+    "EXP-20261025-018",
+    "EXP-20261205-018"
+   ],
+   "repeat_of_failed": 2
+  },
+  {
+   "id": "EXP-20270102-019",
+   "key": "d1534947e4f9",
+   "run_at": "2027-01-02T18:09:10",
+   "family": "portfolio_study",
+   "spec": "entry_close",
+   "kind": "portfolio_rule",
+   "goal": "G1",
+   "hypothesis": "前 10 名，改用隔天收盤買、第 20 個交易日後收盤賣",
+   "baseline": "前 10 名等權重",
+   "model_version": "2026-10-25",
+   "data_end": "2026-11-27",
+   "periods": 85,
+   "oos": {
+    "net_excess": -0.79,
+    "t": -1.15,
+    "mdd": -35.67,
+    "total": 117.7,
+    "turnover": 80.5
+   },
+   "vs_baseline": {
+    "diff": -0.17,
+    "t": -0.89,
+    "n": 85
+   },
+   "cost_pct": 0.585,
+   "t_need": 2.89,
+   "passed": false,
+   "conclusion": "沒有比較好",
+   "source": "history/backtest/portfolio_study.json",
+   "related": [
+    "EXP-20261025-019",
+    "EXP-20261205-019"
+   ],
+   "repeat_of_failed": 2
+  },
+  {
+   "id": "EXP-20270102-020",
+   "key": "0c5813163a6d",
+   "run_at": "2027-01-02T18:09:10",
+   "family": "portfolio_study",
+   "spec": "entry_t2",
+   "kind": "portfolio_rule",
+   "goal": "G1",
+   "hypothesis": "前 10 名，晚一天進場（第 2 天開盤買）",
+   "baseline": "前 10 名等權重",
+   "model_version": "2026-10-25",
+   "data_end": "2026-11-27",
+   "periods": 85,
+   "oos": {
+    "net_excess": -0.76,
+    "t": -1.14,
+    "mdd": -34.66,
+    "total": 123.1,
+    "turnover": 80.5
+   },
+   "vs_baseline": {
+    "diff": -0.14,
+    "t": -0.6,
+    "n": 85
+   },
+   "cost_pct": 0.585,
+   "t_need": 2.89,
+   "passed": false,
+   "conclusion": "沒有比較好",
+   "source": "history/backtest/portfolio_study.json",
+   "related": [
+    "EXP-20261025-020",
+    "EXP-20261205-020"
+   ],
+   "repeat_of_failed": 2
   }
  ]
 }
