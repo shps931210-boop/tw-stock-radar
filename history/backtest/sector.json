@@ -1,0 +1,503 @@
+{
+ "schema_version": 1,
+ "prereg": "docs/prereg_sector_1205.md",
+ "generated_at": "2026-12-05T22:07:30",
+ "periods": 89,
+ "bench_holdout_total": 91.1,
+ "bench_full_total": 451.2,
+ "t_need": 2.6,
+ "bench_mdd": -29.5,
+ "results": {
+  "stable": {
+   "name": "穩健型",
+   "base": {
+    "dev": {
+     "periods": 67,
+     "total": 123.88,
+     "bench_total": 188.49,
+     "avg_excess": -0.38,
+     "t_excess": -0.59,
+     "beat_0050": 44.8,
+     "mdd": -30.79,
+     "big_loss": 4.5
+    },
+    "holdout": {
+     "periods": 22,
+     "total": -11.58,
+     "bench_total": 91.06,
+     "avg_excess": -3.76,
+     "t_excess": -2.61,
+     "beat_0050": 31.8,
+     "mdd": -19.37,
+     "big_loss": 9.1
+    },
+    "halves": [
+     -0.76,
+     0.0
+    ],
+    "dev_up": -1.59,
+    "dev_down": 1.54,
+    "holdout_up": -6.99,
+    "holdout_down": 1.88,
+    "mdd": -30.8,
+    "holdout_total": -11.6,
+    "full_total": 98.0
+   },
+   "SA": {
+    "dev": {
+     "periods": 67,
+     "total": 168.31,
+     "bench_total": 188.49,
+     "avg_excess": -0.03,
+     "t_excess": -0.05,
+     "beat_0050": 49.3,
+     "mdd": -38.04,
+     "big_loss": 7.5
+    },
+    "holdout": {
+     "periods": 22,
+     "total": 25.64,
+     "bench_total": 91.06,
+     "avg_excess": -1.76,
+     "t_excess": -1.3,
+     "beat_0050": 40.9,
+     "mdd": -23.6,
+     "big_loss": 13.6
+    },
+    "halves": [
+     0.39,
+     -0.44
+    ],
+    "dev_up": -0.42,
+    "dev_down": 0.58,
+    "holdout_up": -2.05,
+    "holdout_down": -1.24,
+    "vs_base": {
+     "dev": 0.34,
+     "t": 0.66,
+     "halves": [
+      1.15,
+      -0.44
+     ],
+     "holdout": 2.0
+    },
+    "improves": false,
+    "checks": {
+     "開發段平均贏 0050 且 t ≥ 2.6": false,
+     "開發段前後兩半都贏 0050": false,
+     "保留段平均贏 0050": false
+    },
+    "passed": false,
+    "mdd": -38.0,
+    "avg_names": 8.4,
+    "tsmc_weight": 5.7,
+    "elec_weight": 82.1,
+    "holdout_total": 25.6,
+    "full_total": 237.1
+   },
+   "SB": {
+    "dev": {
+     "periods": 67,
+     "total": 155.1,
+     "bench_total": 188.49,
+     "avg_excess": -0.15,
+     "t_excess": -0.3,
+     "beat_0050": 46.3,
+     "mdd": -38.67,
+     "big_loss": 7.5
+    },
+    "holdout": {
+     "periods": 22,
+     "total": 72.55,
+     "bench_total": 91.06,
+     "avg_excess": -0.28,
+     "t_excess": -0.23,
+     "beat_0050": 45.5,
+     "mdd": -18.65,
+     "big_loss": 9.1
+    },
+    "halves": [
+     -0.11,
+     -0.19
+    ],
+    "dev_up": -0.37,
+    "dev_down": 0.2,
+    "holdout_up": -0.73,
+    "holdout_down": 0.49,
+    "vs_base": {
+     "dev": 0.23,
+     "t": 0.38,
+     "halves": [
+      0.66,
+      -0.19
+     ],
+     "holdout": 3.48
+    },
+    "improves": false,
+    "checks": {
+     "開發段平均贏 0050 且 t ≥ 2.6": false,
+     "開發段前後兩半都贏 0050": false,
+     "保留段平均贏 0050": false
+    },
+    "passed": false,
+    "mdd": -38.7,
+    "avg_names": 8.4,
+    "tsmc_weight": 8.9,
+    "elec_weight": 82.2,
+    "holdout_total": 72.6,
+    "full_total": 340.2
+   }
+  },
+  "balanced": {
+   "name": "均衡型",
+   "base": {
+    "dev": {
+     "periods": 67,
+     "total": 131.83,
+     "bench_total": 188.49,
+     "avg_excess": -0.26,
+     "t_excess": -0.27,
+     "beat_0050": 47.8,
+     "mdd": -33.16,
+     "big_loss": 4.5
+    },
+    "holdout": {
+     "periods": 22,
+     "total": -15.43,
+     "bench_total": 91.06,
+     "avg_excess": -3.84,
+     "t_excess": -2.14,
+     "beat_0050": 31.8,
+     "mdd": -29.76,
+     "big_loss": 4.5
+    },
+    "halves": [
+     -0.38,
+     -0.13
+    ],
+    "dev_up": -1.72,
+    "dev_down": 2.06,
+    "holdout_up": -6.3,
+    "holdout_down": 0.48,
+    "mdd": -33.2,
+    "holdout_total": -15.4,
+    "full_total": 96.1
+   },
+   "SA": {
+    "dev": {
+     "periods": 67,
+     "total": 139.51,
+     "bench_total": 188.49,
+     "avg_excess": -0.08,
+     "t_excess": -0.1,
+     "beat_0050": 41.8,
+     "mdd": -41.86,
+     "big_loss": 9.0
+    },
+    "holdout": {
+     "periods": 22,
+     "total": 62.15,
+     "bench_total": 91.06,
+     "avg_excess": -0.4,
+     "t_excess": -0.22,
+     "beat_0050": 54.5,
+     "mdd": -32.82,
+     "big_loss": 9.1
+    },
+    "halves": [
+     0.21,
+     -0.37
+    ],
+    "dev_up": -0.18,
+    "dev_down": 0.07,
+    "holdout_up": -0.15,
+    "holdout_down": -0.86,
+    "vs_base": {
+     "dev": 0.17,
+     "t": 0.21,
+     "halves": [
+      0.6,
+      -0.23
+     ],
+     "holdout": 3.43
+    },
+    "improves": false,
+    "checks": {
+     "開發段平均贏 0050 且 t ≥ 2.6": false,
+     "開發段前後兩半都贏 0050": false,
+     "保留段平均贏 0050": false
+    },
+    "passed": false,
+    "mdd": -41.9,
+    "avg_names": 8.4,
+    "tsmc_weight": 4.0,
+    "elec_weight": 82.1,
+    "holdout_total": 62.1,
+    "full_total": 288.4
+   },
+   "SB": {
+    "dev": {
+     "periods": 67,
+     "total": 169.09,
+     "bench_total": 188.49,
+     "avg_excess": -0.01,
+     "t_excess": -0.01,
+     "beat_0050": 53.7,
+     "mdd": -44.4,
+     "big_loss": 9.0
+    },
+    "holdout": {
+     "periods": 22,
+     "total": 76.05,
+     "bench_total": 91.06,
+     "avg_excess": -0.1,
+     "t_excess": -0.06,
+     "beat_0050": 54.5,
+     "mdd": -33.86,
+     "big_loss": 13.6
+    },
+    "halves": [
+     0.2,
+     -0.21
+    ],
+    "dev_up": 0.08,
+    "dev_down": -0.15,
+    "holdout_up": -0.01,
+    "holdout_down": -0.26,
+    "vs_base": {
+     "dev": 0.25,
+     "t": 0.28,
+     "halves": [
+      0.58,
+      -0.08
+     ],
+     "holdout": 3.74
+    },
+    "improves": false,
+    "checks": {
+     "開發段平均贏 0050 且 t ≥ 2.6": false,
+     "開發段前後兩半都贏 0050": false,
+     "保留段平均贏 0050": false
+    },
+    "passed": false,
+    "mdd": -44.4,
+    "avg_names": 8.4,
+    "tsmc_weight": 6.7,
+    "elec_weight": 82.1,
+    "holdout_total": 76.1,
+    "full_total": 373.8
+   }
+  },
+  "aggressive": {
+   "name": "積極型",
+   "base": {
+    "dev": {
+     "periods": 67,
+     "total": 355.66,
+     "bench_total": 188.49,
+     "avg_excess": 0.95,
+     "t_excess": 0.9,
+     "beat_0050": 49.3,
+     "mdd": -38.25,
+     "big_loss": 6.0
+    },
+    "holdout": {
+     "periods": 22,
+     "total": -4.3,
+     "bench_total": 91.06,
+     "avg_excess": -2.17,
+     "t_excess": -0.79,
+     "beat_0050": 45.5,
+     "mdd": -58.16,
+     "big_loss": 27.3
+    },
+    "halves": [
+     0.74,
+     1.16
+    ],
+    "dev_up": 0.59,
+    "dev_down": 1.52,
+    "holdout_up": -0.55,
+    "holdout_down": -4.99,
+    "mdd": -58.2,
+    "holdout_total": -4.3,
+    "full_total": 336.0
+   },
+   "SA": {
+    "dev": {
+     "periods": 67,
+     "total": 328.97,
+     "bench_total": 188.49,
+     "avg_excess": 0.9,
+     "t_excess": 0.87,
+     "beat_0050": 52.2,
+     "mdd": -39.68,
+     "big_loss": 7.5
+    },
+    "holdout": {
+     "periods": 22,
+     "total": 2.59,
+     "bench_total": 91.06,
+     "avg_excess": -1.98,
+     "t_excess": -0.84,
+     "beat_0050": 45.5,
+     "mdd": -47.99,
+     "big_loss": 27.3
+    },
+    "halves": [
+     0.98,
+     0.81
+    ],
+    "dev_up": 1.66,
+    "dev_down": -0.31,
+    "holdout_up": -0.03,
+    "holdout_down": -5.4,
+    "vs_base": {
+     "dev": -0.06,
+     "t": -0.06,
+     "halves": [
+      0.24,
+      -0.35
+     ],
+     "holdout": 0.18
+    },
+    "improves": false,
+    "checks": {
+     "開發段平均贏 0050 且 t ≥ 2.6": false,
+     "開發段前後兩半都贏 0050": true,
+     "保留段平均贏 0050": false
+    },
+    "passed": false,
+    "mdd": -48.0,
+    "avg_names": 8.1,
+    "tsmc_weight": 1.9,
+    "elec_weight": 84.6,
+    "holdout_total": 2.6,
+    "full_total": 340.1
+   },
+   "SB": {
+    "dev": {
+     "periods": 67,
+     "total": 166.47,
+     "bench_total": 188.49,
+     "avg_excess": -0.03,
+     "t_excess": -0.05,
+     "beat_0050": 52.2,
+     "mdd": -42.45,
+     "big_loss": 6.0
+    },
+    "holdout": {
+     "periods": 22,
+     "total": 22.43,
+     "bench_total": 91.06,
+     "avg_excess": -1.66,
+     "t_excess": -0.93,
+     "beat_0050": 45.5,
+     "mdd": -42.05,
+     "big_loss": 22.7
+    },
+    "halves": [
+     0.02,
+     -0.08
+    ],
+    "dev_up": -0.09,
+    "dev_down": 0.05,
+    "holdout_up": -0.96,
+    "holdout_down": -2.89,
+    "vs_base": {
+     "dev": -0.99,
+     "t": -1.09,
+     "halves": [
+      -0.72,
+      -1.24
+     ],
+     "holdout": 0.5
+    },
+    "improves": false,
+    "checks": {
+     "開發段平均贏 0050 且 t ≥ 2.6": false,
+     "開發段前後兩半都贏 0050": false,
+     "保留段平均贏 0050": false
+    },
+    "passed": false,
+    "mdd": -42.4,
+    "avg_names": 7.7,
+    "tsmc_weight": 5.6,
+    "elec_weight": 85.5,
+    "holdout_total": 22.4,
+    "full_total": 226.2
+   }
+  }
+ },
+ "passed": [],
+ "improves": [],
+ "last": {
+  "signal": "2026-10-29",
+  "stable_SA": {
+   "2851": 11.1,
+   "2330": 11.2,
+   "2476": 11.2,
+   "3034": 11.2,
+   "3406": 11.2,
+   "8016": 11.2,
+   "3030": 11.2,
+   "2441": 11.2,
+   "6197": 10.2
+  },
+  "stable_SB": {
+   "2834": 11.1,
+   "2330": 11.2,
+   "3034": 11.2,
+   "3406": 11.2,
+   "2412": 11.2,
+   "4904": 11.2,
+   "6526": 11.2,
+   "6278": 11.2,
+   "3044": 10.2
+  },
+  "balanced_SA": {
+   "2851": 11.1,
+   "2451": 11.2,
+   "4967": 11.2,
+   "2360": 11.2,
+   "2330": 11.2,
+   "2303": 11.2,
+   "3135": 11.2,
+   "8271": 11.2,
+   "2059": 10.2
+  },
+  "balanced_SB": {
+   "2855": 11.1,
+   "2451": 11.2,
+   "2360": 11.2,
+   "2330": 11.2,
+   "2303": 11.2,
+   "6196": 11.2,
+   "2455": 11.2,
+   "6442": 11.2,
+   "2059": 10.2
+  },
+  "aggressive_SA": {
+   "2855": 11.1,
+   "2451": 11.2,
+   "4967": 11.2,
+   "3443": 11.2,
+   "2455": 11.2,
+   "6196": 11.2,
+   "6209": 11.2,
+   "3189": 11.2,
+   "6173": 10.2
+  },
+  "aggressive_SB": {
+   "2855": 11.1,
+   "2451": 11.2,
+   "3443": 11.2,
+   "2455": 11.2,
+   "6196": 11.2,
+   "3189": 11.2,
+   "3711": 11.2,
+   "3036": 11.2,
+   "8046": 10.2
+  }
+ }
+}

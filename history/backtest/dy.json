@@ -1,0 +1,189 @@
+{
+ "schema_version": 1,
+ "prereg": "docs/prereg_dy_1210.md",
+ "generated_at": "2026-12-10T07:19:35",
+ "periods": 89,
+ "t_need": 2.3,
+ "bench_holdout_total": 91.1,
+ "bench_full_total": 451.2,
+ "results": {
+  "stable": {
+   "current": {
+    "dev": {
+     "periods": 67,
+     "total": 198.92,
+     "bench_total": 188.49,
+     "avg_excess": 0.04,
+     "t_excess": 0.09,
+     "beat_0050": 56.7,
+     "mdd": -26.2,
+     "big_loss": 4.5
+    },
+    "holdout": {
+     "periods": 22,
+     "total": 90.0,
+     "bench_total": 91.06,
+     "avg_excess": 0.04,
+     "t_excess": 0.03,
+     "beat_0050": 45.5,
+     "mdd": -14.39,
+     "big_loss": 4.5
+    },
+    "halves": [
+     0.31,
+     -0.22
+    ],
+    "dev_up": -0.54,
+    "dev_down": 0.95,
+    "holdout_up": -1.13,
+    "holdout_down": 2.08,
+    "mdd": -26.2,
+    "turnover": 11.2,
+    "holdout_total": 90.0,
+    "full_total": 467.9,
+    "avg_yield": 5.0
+   },
+   "DY": {
+    "dev": {
+     "periods": 67,
+     "total": 101.94,
+     "bench_total": 188.49,
+     "avg_excess": -0.54,
+     "t_excess": -1.24,
+     "beat_0050": 50.7,
+     "mdd": -33.79,
+     "big_loss": 6.0
+    },
+    "holdout": {
+     "periods": 22,
+     "total": 75.23,
+     "bench_total": 91.06,
+     "avg_excess": -0.26,
+     "t_excess": -0.18,
+     "beat_0050": 45.5,
+     "mdd": -15.84,
+     "big_loss": 4.5
+    },
+    "halves": [
+     -0.9,
+     -0.2
+    ],
+    "dev_up": -1.27,
+    "dev_down": 0.6,
+    "holdout_up": -1.37,
+    "holdout_down": 1.69,
+    "vs_base": {
+     "dev": -0.58,
+     "t": -2.99,
+     "halves": [
+      -1.21,
+      0.02
+     ],
+     "holdout": -0.29
+    },
+    "improves": false,
+    "checks": {
+     "開發段平均贏 0050 且 t ≥ 2.3": false,
+     "開發段前後兩半都贏 0050": false,
+     "保留段平均贏 0050": false
+    },
+    "passed": false,
+    "mdd": -33.8,
+    "turnover": 10.6,
+    "holdout_total": 75.2,
+    "full_total": 253.9,
+    "avg_yield": 5.81
+   }
+  },
+  "balanced": {
+   "current": {
+    "dev": {
+     "periods": 67,
+     "total": 169.09,
+     "bench_total": 188.49,
+     "avg_excess": -0.01,
+     "t_excess": -0.01,
+     "beat_0050": 53.7,
+     "mdd": -44.4,
+     "big_loss": 9.0
+    },
+    "holdout": {
+     "periods": 22,
+     "total": 76.05,
+     "bench_total": 91.06,
+     "avg_excess": -0.1,
+     "t_excess": -0.06,
+     "beat_0050": 54.5,
+     "mdd": -33.86,
+     "big_loss": 13.6
+    },
+    "halves": [
+     0.2,
+     -0.21
+    ],
+    "dev_up": 0.08,
+    "dev_down": -0.15,
+    "holdout_up": -0.01,
+    "holdout_down": -0.26,
+    "mdd": -44.4,
+    "turnover": 31.2,
+    "holdout_total": 76.1,
+    "full_total": 373.8,
+    "avg_yield": 3.8
+   },
+   "DY": {
+    "dev": {
+     "periods": 67,
+     "total": 108.75,
+     "bench_total": 188.49,
+     "avg_excess": -0.43,
+     "t_excess": -0.84,
+     "beat_0050": 52.2,
+     "mdd": -40.04,
+     "big_loss": 6.0
+    },
+    "holdout": {
+     "periods": 22,
+     "total": 45.4,
+     "bench_total": 91.06,
+     "avg_excess": -1.08,
+     "t_excess": -0.86,
+     "beat_0050": 54.5,
+     "mdd": -31.46,
+     "big_loss": 9.1
+    },
+    "halves": [
+     -0.66,
+     -0.21
+    ],
+    "dev_up": -0.69,
+    "dev_down": -0.02,
+    "holdout_up": -0.93,
+    "holdout_down": -1.34,
+    "vs_base": {
+     "dev": -0.43,
+     "t": -1.11,
+     "halves": [
+      -0.86,
+      -0.01
+     ],
+     "holdout": -0.98
+    },
+    "improves": false,
+    "checks": {
+     "開發段平均贏 0050 且 t ≥ 2.3": false,
+     "開發段前後兩半都贏 0050": false,
+     "保留段平均贏 0050": false
+    },
+    "passed": false,
+    "mdd": -40.0,
+    "turnover": 30.1,
+    "holdout_total": 45.4,
+    "full_total": 203.5,
+    "avg_yield": 6.55
+   }
+  }
+ },
+ "passed": [],
+ "improves": []
+}
